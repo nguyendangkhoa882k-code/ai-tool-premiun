@@ -1,0 +1,40 @@
+---
+description: Index of installed 3D/2D video style blueprints, reference folders, and workflow rules for video-tool-premium.
+---
+
+# Video Tool Premium — Installed Styles & Workflow Rules
+
+When the user asks to create a video or demo in one of the styles below, **read the corresponding Master Prompt file and inspect its `refs/` stills first** before writing any code or prompts.
+
+## Installed Style Blueprints (`styles/`)
+
+| Aliases / Style Name | Prompt / Guide File | References | Engine & Cost |
+|---|---|---|---|
+| **Rick's Clips / Stickman 3D** | `styles/stickman-3d-style/ANTIGRAVITY_PROMPT.md` (+ `Stickman-3D-Style-Bible.pdf`) | `styles/stickman-3d-style/refs/` (21 stills) | Three.js (free, procedural) |
+| **Netflix / Vox Evidence Board Documentary** | `styles/documentary-evidence-board/GEMINI_NEON_SKILL.md` | `styles/documentary-evidence-board/refs/` (25 stills) | Code / HTML / Canvas / Three.js (free) |
+| **Pixelated 3D / Slow-Mo Pixel Machine** | `styles/pixel-explainer-reels/PIXEL_EXPLAINER_PROMPT.md` | `styles/pixel-explainer-reels/refs/` (28 stills) | Code / Three.js (free) |
+| **"In This Town" Roblox / Blocky Story** | `styles/roblox-style-story-reels/BLOCKY_STORY_REELS_PROMPT.md` | `styles/roblox-style-story-reels/refs/` (36 stills) | Three.js (free) |
+| **Zack D. Films / Photoreal 3D Shorts** | `styles/photoreal-3d-explainer-shorts/PHOTOREAL_3D_SHORTS_PROMPT.md` | `styles/photoreal-3d-explainer-shorts/refs/` (45 stills) | Three.js + free PBR/HDRI/GLB (free) |
+| **Fern / Mannequin 3D Documentary** | `styles/mannequin-doc-3d/MANNEQUIN_DOC_PROMPT.md` | `styles/mannequin-doc-3d/refs/` (61 stills) | Three.js + PBR (free) |
+| **Tech Mascot Explainer Reels** | `styles/mascot-explainer-reels/MASCOT_EXPLAINER_PROMPT.md` | `styles/mascot-explainer-reels/refs/` (57 stills) | Three.js / 2.5D (free) |
+| **Zelva Studio / Ink Story Shorts** | `styles/ink-story-shorts/ANTIGRAVITY_GUIDE_INK_STORY_SHORTS.md` (supersedes `INK_STORY_SHORTS_PIPELINE.md` on conflicts) | `styles/ink-story-shorts/refs/` + `antigravity_kit/` | Three.js `previs/` + **Kie.ai** (`tools/kie.mjs`) + optional **ElevenLabs** (`tools/el.mjs`) |
+
+## Core Production Rules
+
+1. **Token-Efficient Stickman 3D Production (`shared-engine/`)**:
+   - Never copy `engine/` or `export.mjs` into new episodes. For any Stickman 3D video, read **only `shared-engine/README.md`** (~55 lines) instead of re-reading `ANTIGRAVITY_PROMPT.md` or source JS files, and place new episodes under `episodes/<slug>/` with only `script_vo.json`, optional `set.js`, and `build_film.py`.
+   - Run **one command** (`python shared-engine/pipeline/run_episode.py episodes/<slug> --qa`) to prepare VO + timeline + audio mix + **one compact 12-tile `out/qa.jpg`**, inspect that single `qa.jpg`, then export **one single social-ready MP4** (`--render --skip-prep`, 1080×1920 @ 30fps, H.264 High **CRF 20**, AAC 192k -14 LUFS). Do not generate duplicate CRF 16 master files, per-episode `preview.html`, or multi-sheet post-render contact sheets unless explicitly requested.
+   - Skip the separate 10–20s demo when the user approves a full script or asks directly for a full episode; otherwise start with a short demo for brand-new untested styles.
+2. **Never copy reference characters, logos, or stories** — replicate craft, camera grammar, lighting, typography, and pacing with original content.
+3. **Use installed Antigravity skills** together with these style blueprints:
+   - `threejs-*` for modern Three.js r186 scenes, lighting, materials, shaders, and animation
+   - `shot-director` for sealed camera moves and pacing
+   - `webapp-testing` (Playwright) to inspect rendered frames and catch clipping, dead poses, or lighting mismatches before final export
+   - `watch` and `rea-video` when reverse-engineering any new style outside `styles/` (using `prompts/REAS-prompt.md`)
+4. **API Keys & Spend Guardrails**:
+   - All API keys (`KIE_API_KEY`, `GEMINI_API_KEY`, `ELEVENLABS_API_KEY`) live in `.env` at the workspace root. Never print or commit `.env`.
+   - For `ink-story-shorts` (paid Kie.ai / ElevenLabs calls), always pass `tools/leakcheck.py` on drafts and confirm with the user before spending credits on 1080p final generations.
+5. **Default Vietnamese Voiceover (User Preference)**:
+   - For all Vietnamese videos and demos in this workspace, **always use Microsoft Edge TTS voice `vi-VN-NamMinhNeural`** via `shared-engine/pipeline/vo_namminh.py` with default **`RATE = "+6%"`** (clear, natural, unhurried storytelling pace — never `"+15%"`), `boundary="WordBoundary"`, and 2-sentence chunk caching.
+   - **Never rush narration with aggressive `atempo`:** `vo_namminh.py` enforces **`MAX_ATEMPO = 1.08`**. Keep 2m30–3m00 full Vietnamese narrative scripts around **620–700 words/syllables** so natural reading lands cleanly inside 2m30–3m00 without speeding up the voice.
+   - Never substitute Gemini TTS or another voice for Vietnamese narration unless the user explicitly asks to change it. If Edge TTS throttles transiently, retry politely with cached short chunks rather than switching voices.

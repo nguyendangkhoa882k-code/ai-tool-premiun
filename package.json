@@ -1,0 +1,19 @@
+{
+  "name": "video-tool-premium",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "3D viral shorts & documentary video workspace configured for Google Antigravity with Three.js r186, Watch, REA Video, Shot Director, and Webapp Testing.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "puppeteer-core": "^23.11.1",
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

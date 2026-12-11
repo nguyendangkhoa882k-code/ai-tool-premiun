@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:," />
+  <title>Stickman 3D Shared Render Harness</title>
+  <style>
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('/shared-engine/fonts/BeVietnamPro-ExtraBold.ttf') format('truetype');
+      font-weight: 800;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: 'Poppins';
+      src: url('/shared-engine/fonts/Poppins-ExtraBold.ttf') format('truetype');
+      font-weight: 800;
+      font-style: normal;
+      font-display: block;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      background: #000;
+      overflow: hidden;
+    }
+    canvas {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      display: block;
+    }
+    #webglCanvas, #captionCanvas { opacity: 0; pointer-events: none; }
+    #compositeCanvas { opacity: 1; }
+  </style>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/node_modules/three/build/three.module.js",
+      "three/addons/": "/node_modules/three/examples/jsm/",
+      "@engine/": "/shared-engine/engine/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="webglCanvas" width="1080" height="1920"></canvas>
+  <canvas id="captionCanvas" width="1080" height="1920"></canvas>
+  <canvas id="compositeCanvas" width="1080" height="1920"></canvas>
+
+  <script type="module">
+    import { initEngine } from '@engine/timeline.js';
+
+    const params = new URLSearchParams(location.search);
+    const filmUrl = params.get('film') || '/episode/film.json';
+
+    await document.fonts.load('800 76px "BeVietnamPro"');
+    await document.fonts.load('800 76px "Poppins"');
+    await document.fonts.ready;
+
+    const engine = await initEngine({
+      webglCanvas: document.getElementById('webglCanvas'),
+      captionCanvas: document.getElementById('captionCanvas'),
+      compositeCanvas: document.getElementById('compositeCanvas'),
+      filmUrl,
+    });
+
+    // Helper: build ONE compact QA contact sheet (up to 12 tiles) directly in Chromium with zero disk temp files!
+    engine.buildQaSheetDataUrl = (frameIndices, cols = 4, tileW = 300, tileH = 533) => {
+      const rows = Math.ceil(frameIndices.length / cols);
+      const sheet = document.createElement('canvas');
+      sheet.width = cols * tileW;
+      sheet.height = rows * tileH;
+      const ctx = sheet.getContext('2d');
+      ctx.fillStyle = '#0c0e12';
+      ctx.fillRect(0, 0, sheet.width, sheet.height);
+
+      for (let i = 0; i < frameIndices.length; i++) {
+        const f = frameIndices[i];
+        engine.renderFrame(f);
+        const cx = (i % cols) * tileW;
+        const cy = Math.floor(i / cols) * tileH;
+        ctx.drawImage(engine.compositeCanvas, cx, cy, tileW, tileH);
+
+        // Crisp timestamp + shot badge
+        const t = f / engine.fps;
+        const shot = engine.film.shots.find(s => t >= s.t0 && t < s.t1) || engine.film.shots[engine.film.shots.length - 1];
+        ctx.fillStyle = 'rgba(10, 12, 18, 0.85)';
+        ctx.fillRect(cx, cy, 190, 26);
+        ctx.fillStyle = '#ffd84a';
+        ctx.font = '700 15px monospace';
+        ctx.fillText(`${shot.id} f${String(f).padStart(4, '0')} (${t.toFixed(1)}s)`, cx + 6, cy + 18);
+      }
+      return sheet.toDataURL('image/jpeg', 0.88);
+    };
+
+    window.STICKMAN_ENGINE = engine;
+    engine.renderFrame(0);
+    window.STICKMAN_READY = true;
+  </script>
+</body>
+</html>

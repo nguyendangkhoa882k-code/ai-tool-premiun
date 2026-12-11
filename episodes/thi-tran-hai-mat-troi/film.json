@@ -1,0 +1,4676 @@
+{
+  "slug": "thi-tran-hai-mat-troi",
+  "title": "Thị trấn Hai Mặt Trời — Kẻ đánh cắp cái bóng thứ hai",
+  "setModule": "./set.js",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 178.982,
+  "vo": "audio/mix.wav",
+  "cast": {
+    "minh": {
+      "color": "#2680eb",
+      "outfit": "hoodie",
+      "hair": "tuft-brown"
+    },
+    "mayor": {
+      "color": "#232836",
+      "outfit": "jacket",
+      "hair": "side-part-black",
+      "defaultExtras": [
+        "sunglasses"
+      ]
+    },
+    "smuggler": {
+      "color": "#9e3a38",
+      "outfit": "jacket",
+      "hair": "side-part-black",
+      "defaultExtras": [
+        "sunglasses"
+      ]
+    },
+    "patrol1": {
+      "color": "#2d4b75",
+      "outfit": "jacket",
+      "hair": "side-part-black"
+    },
+    "patrol2": {
+      "color": "#2d4b75",
+      "outfit": "jacket",
+      "hair": "side-part-black"
+    },
+    "cit1": {
+      "color": "#e0912c",
+      "outfit": "hoodie",
+      "hair": "tuft-brown"
+    },
+    "cit2": {
+      "color": "#2d9c7c",
+      "outfit": "hoodie",
+      "hair": "side-part-black"
+    },
+    "cit3": {
+      "color": "#7b52b8",
+      "outfit": "jacket",
+      "hair": "tuft-brown"
+    }
+  },
+  "shots": [
+    {
+      "id": "s01_twin_suns_sky",
+      "t0": 0.0,
+      "set": "twinSunPlaza",
+      "lighting": "chamber-cold",
+      "state": {
+        "minhHasCyan": true
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            0,
+            0,
+            1.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "raised",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit1",
+          "pos": [
+            -2.8,
+            0,
+            -1.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit2",
+          "pos": [
+            2.6,
+            0,
+            -1.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "flat",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 30,
+        "from": [
+          0.0,
+          3.2,
+          6.2
+        ],
+        "to": [
+          0.0,
+          3.8,
+          10.2
+        ],
+        "lookFrom": [
+          0.0,
+          9.2,
+          -32.0
+        ],
+        "lookTo": [
+          0.0,
+          5.2,
+          -16.0
+        ]
+      },
+      "t1": 5.755
+    },
+    {
+      "id": "s02_dual_shadows_floor",
+      "t0": 5.755,
+      "set": "twinSunPlaza",
+      "lighting": "chamber-cold",
+      "state": {
+        "minhHasCyan": true
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            0.0,
+            0,
+            1.0
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit1",
+          "pos": [
+            -2.6,
+            0,
+            -0.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "flat",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit2",
+          "pos": [
+            2.6,
+            0,
+            -0.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "flat",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 34,
+        "from": [
+          0.0,
+          4.4,
+          7.2
+        ],
+        "to": [
+          0.0,
+          3.8,
+          5.6
+        ],
+        "lookFrom": [
+          0.0,
+          0.55,
+          0.4
+        ],
+        "lookTo": [
+          0.0,
+          0.45,
+          0.2
+        ]
+      },
+      "t1": 10.625
+    },
+    {
+      "id": "s03_cruel_law_patrol",
+      "t0": 10.625,
+      "set": "twinSunPlaza",
+      "lighting": "chamber-cold",
+      "state": {
+        "minhHasCyan": true,
+        "showSweep": true
+      },
+      "actors": [
+        {
+          "id": "patrol1",
+          "pos": [
+            1.6,
+            0,
+            -1.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        },
+        {
+          "id": "cit1",
+          "pos": [
+            -1.6,
+            0,
+            -1.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "o",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 38,
+        "from": [
+          -0.5,
+          2.2,
+          5.8
+        ],
+        "to": [
+          0.4,
+          2.0,
+          4.4
+        ],
+        "lookFrom": [
+          0.0,
+          1.2,
+          -1.2
+        ],
+        "lookTo": [
+          0.2,
+          1.2,
+          -1.4
+        ]
+      },
+      "t1": 18.705
+    },
+    {
+      "id": "s04_white_zone_wall",
+      "t0": 18.705,
+      "set": "twinSunPlaza",
+      "lighting": "chamber-cold",
+      "state": {
+        "minhHasCyan": true
+      },
+      "actors": [
+        {
+          "id": "patrol1",
+          "pos": [
+            5.2,
+            0,
+            -2.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 34,
+        "from": [
+          2.2,
+          2.4,
+          5.2
+        ],
+        "to": [
+          4.0,
+          2.6,
+          2.6
+        ],
+        "lookFrom": [
+          8.4,
+          2.8,
+          -4.0
+        ],
+        "lookTo": [
+          9.4,
+          3.0,
+          -4.2
+        ]
+      },
+      "t1": 22.011
+    },
+    {
+      "id": "s05_minh_shadow_fades",
+      "t0": 22.011,
+      "set": "twinSunPlaza",
+      "lighting": "chamber-alert",
+      "state": {
+        "minhHasCyan": "fading"
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            0.0,
+            0,
+            1.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "lean-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "o",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 38,
+        "from": [
+          0.4,
+          3.2,
+          5.5
+        ],
+        "to": [
+          0.2,
+          2.6,
+          4.2
+        ],
+        "lookFrom": [
+          0.1,
+          0.75,
+          0.9
+        ],
+        "lookTo": [
+          0.2,
+          0.65,
+          0.8
+        ]
+      },
+      "t1": 27.612
+    },
+    {
+      "id": "s06_missing_shadow_shock",
+      "t0": 27.612,
+      "set": "twinSunPlaza",
+      "lighting": "chamber-alert",
+      "state": {
+        "minhHasCyan": false
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            0.0,
+            0,
+            1.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "open-shout",
+              "extras": [
+                "sweat-drop",
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.25,
+        "lensFrom": 36,
+        "lensTo": 48,
+        "from": [
+          -0.5,
+          2.2,
+          4.6
+        ],
+        "to": [
+          -0.1,
+          1.8,
+          3.2
+        ],
+        "lookFrom": [
+          0.0,
+          1.25,
+          1.2
+        ],
+        "lookTo": [
+          0.0,
+          1.4,
+          1.2
+        ],
+        "handheld": true,
+        "handheldAmp": 0.03
+      },
+      "t1": 31.161
+    },
+    {
+      "id": "s07_clock_12_hours",
+      "t0": 31.161,
+      "set": "twinSunPlaza",
+      "lighting": "chamber-alert",
+      "state": {
+        "minhHasCyan": false
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            0.0,
+            0,
+            -2.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "grimace",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 36,
+        "from": [
+          0.8,
+          2.8,
+          3.6
+        ],
+        "to": [
+          0.2,
+          4.2,
+          -1.8
+        ],
+        "lookFrom": [
+          0.0,
+          6.2,
+          -12.5
+        ],
+        "lookTo": [
+          0.0,
+          8.0,
+          -13.0
+        ]
+      },
+      "t1": 39.071
+    },
+    {
+      "id": "s08_shadow_alley_enter",
+      "t0": 39.071,
+      "set": "shadowAlley",
+      "lighting": "canteen-spotlight",
+      "transitionIn": "dissolve",
+      "state": {
+        "mode": "market"
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            -0.95,
+            0,
+            0.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "think-chin"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "side",
+              "brows": "worried",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "smuggler",
+          "pos": [
+            0.95,
+            0,
+            -0.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 32,
+        "from": [
+          0.0,
+          2.5,
+          6.8
+        ],
+        "to": [
+          0.0,
+          2.1,
+          5.2
+        ],
+        "lookFrom": [
+          0.0,
+          2.2,
+          -3.0
+        ],
+        "lookTo": [
+          0.0,
+          1.6,
+          -1.6
+        ]
+      },
+      "t1": 42.319
+    },
+    {
+      "id": "s09_smuggler_spray",
+      "t0": 42.319,
+      "set": "shadowAlley",
+      "lighting": "canteen-spotlight",
+      "state": {
+        "mode": "market"
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            -1.2,
+            0,
+            -0.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "lean-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "smuggler",
+          "pos": [
+            1.1,
+            0,
+            -0.9
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 42,
+        "from": [
+          0.6,
+          1.75,
+          3.6
+        ],
+        "to": [
+          0.4,
+          1.65,
+          2.6
+        ],
+        "lookFrom": [
+          0.35,
+          1.25,
+          -1.3
+        ],
+        "lookTo": [
+          0.35,
+          1.2,
+          -1.4
+        ]
+      },
+      "t1": 45.986
+    },
+    {
+      "id": "s10_paint_fake_shadow",
+      "t0": 45.986,
+      "set": "shadowAlley",
+      "lighting": "chamber-macro",
+      "state": {
+        "mode": "market",
+        "showPaintedOnGround": true
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            -0.6,
+            0,
+            0.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "lean-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "worried",
+              "mouth": "grimace"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "smuggler",
+          "pos": [
+            1.6,
+            0,
+            -1.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 38,
+        "from": [
+          -0.2,
+          3.4,
+          4.6
+        ],
+        "to": [
+          -0.3,
+          2.8,
+          3.5
+        ],
+        "lookFrom": [
+          -0.4,
+          0.65,
+          0.0
+        ],
+        "lookTo": [
+          -0.4,
+          0.55,
+          0.0
+        ]
+      },
+      "t1": 53.573
+    },
+    {
+      "id": "s11_spotlight_caught",
+      "t0": 53.573,
+      "set": "shadowAlley",
+      "lighting": "chamber-alert",
+      "transitionIn": "flashCut",
+      "flashColor": "#fff2c2",
+      "state": {
+        "mode": "caught"
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            -1.1,
+            0,
+            0.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "o",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "patrol1",
+          "pos": [
+            -3.2,
+            0,
+            1.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 34,
+        "from": [
+          0.2,
+          3.2,
+          6.4
+        ],
+        "to": [
+          0.4,
+          2.8,
+          5.2
+        ],
+        "lookFrom": [
+          -0.2,
+          0.9,
+          0.8
+        ],
+        "lookTo": [
+          0.2,
+          0.8,
+          0.8
+        ],
+        "handheld": true,
+        "handheldAmp": 0.03
+      },
+      "t1": 60.5
+    },
+    {
+      "id": "s12_fake_shadow_frozen",
+      "t0": 60.5,
+      "set": "shadowAlley",
+      "lighting": "chamber-alert",
+      "state": {
+        "mode": "caught"
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            0.9,
+            0,
+            0.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "open-shout",
+              "extras": [
+                "sweat-drop",
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "patrol1",
+          "pos": [
+            -2.2,
+            0,
+            1.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shout-with-fist-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.2,
+        "lensFrom": 30,
+        "lensTo": 36,
+        "from": [
+          -0.2,
+          3.8,
+          7.6
+        ],
+        "to": [
+          -0.1,
+          3.4,
+          6.4
+        ],
+        "lookFrom": [
+          -0.1,
+          0.85,
+          0.7
+        ],
+        "lookTo": [
+          0.0,
+          0.75,
+          0.7
+        ],
+        "handheld": true,
+        "handheldAmp": 0.035
+      },
+      "t1": 65.71
+    },
+    {
+      "id": "s13_alley_chase",
+      "t0": 65.71,
+      "set": "shadowAlley",
+      "lighting": "chamber-alert",
+      "state": {
+        "mode": "chase"
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            0.0,
+            0,
+            1.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "grimace",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "patrol1",
+          "pos": [
+            -2.2,
+            0,
+            2.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shout-with-fist-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "patrol2",
+          "pos": [
+            -3.2,
+            0,
+            3.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 32,
+        "from": [
+          0.4,
+          2.1,
+          6.2
+        ],
+        "to": [
+          0.8,
+          1.9,
+          3.2
+        ],
+        "lookFrom": [
+          0.0,
+          1.2,
+          -0.5
+        ],
+        "lookTo": [
+          0.8,
+          1.2,
+          -3.5
+        ],
+        "handheld": true,
+        "handheldAmp": 0.05
+      },
+      "t1": 71.057
+    },
+    {
+      "id": "s14_town_hall_peek",
+      "t0": 71.057,
+      "set": "townHall",
+      "lighting": "chamber-cold",
+      "transitionIn": "dissolve",
+      "state": {},
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            -1.95,
+            0,
+            1.75
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "lean-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "side",
+              "brows": "worried",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "mayor",
+          "pos": [
+            0.4,
+            0,
+            -2.0
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 36,
+        "from": [
+          -2.2,
+          2.0,
+          5.6
+        ],
+        "to": [
+          -1.4,
+          1.9,
+          4.4
+        ],
+        "lookFrom": [
+          -0.5,
+          1.4,
+          -0.8
+        ],
+        "lookTo": [
+          0.2,
+          1.35,
+          -1.8
+        ]
+      },
+      "t1": 74.711
+    },
+    {
+      "id": "s15_mayor_sunbeams",
+      "t0": 74.711,
+      "set": "townHall",
+      "lighting": "chamber-cold",
+      "state": {},
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            -2.0,
+            0,
+            1.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "lean-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "mayor",
+          "pos": [
+            0.4,
+            0,
+            -2.0
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 40,
+        "from": [
+          0.8,
+          2.3,
+          3.2
+        ],
+        "to": [
+          0.5,
+          2.1,
+          2.1
+        ],
+        "lookFrom": [
+          0.4,
+          1.35,
+          -2.0
+        ],
+        "lookTo": [
+          0.4,
+          1.25,
+          -2.0
+        ]
+      },
+      "t1": 83.129
+    },
+    {
+      "id": "s16_three_shadows_reveal",
+      "t0": 83.129,
+      "set": "townHall",
+      "lighting": "chamber-alert",
+      "transitionIn": "flashCut",
+      "flashColor": "#8aefff",
+      "state": {},
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            0.4,
+            0,
+            -1.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.2,
+        "lensFrom": 34,
+        "lensTo": 42,
+        "from": [
+          0.5,
+          4.6,
+          3.4
+        ],
+        "to": [
+          0.4,
+          3.9,
+          2.2
+        ],
+        "lookFrom": [
+          0.4,
+          0.35,
+          -2.2
+        ],
+        "lookTo": [
+          0.4,
+          0.25,
+          -2.3
+        ],
+        "handheld": true,
+        "handheldAmp": 0.03
+      },
+      "t1": 88.847
+    },
+    {
+      "id": "s17_stolen_shadow_tuft",
+      "t0": 88.847,
+      "set": "townHall",
+      "lighting": "chamber-alert",
+      "state": {},
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            -1.95,
+            0,
+            1.75
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "o",
+              "extras": [
+                "sweat-drop",
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "mayor",
+          "pos": [
+            0.4,
+            0,
+            -1.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 44,
+        "from": [
+          -1.2,
+          2.1,
+          4.6
+        ],
+        "to": [
+          -1.5,
+          1.85,
+          3.7
+        ],
+        "lookFrom": [
+          -1.9,
+          1.45,
+          1.75
+        ],
+        "lookTo": [
+          -1.95,
+          1.5,
+          1.75
+        ]
+      },
+      "t1": 93.532
+    },
+    {
+      "id": "s18_shadow_lantern_closeup",
+      "t0": 93.532,
+      "set": "townHall",
+      "lighting": "chamber-macro",
+      "state": {},
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            0.4,
+            0,
+            -2.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 46,
+        "from": [
+          1.8,
+          2.35,
+          1.8
+        ],
+        "to": [
+          2.05,
+          1.95,
+          0.55
+        ],
+        "lookFrom": [
+          1.85,
+          1.65,
+          -2.0
+        ],
+        "lookTo": [
+          2.1,
+          1.72,
+          -2.0
+        ]
+      },
+      "t1": 100.119
+    },
+    {
+      "id": "s19_mayor_orders_patrol",
+      "t0": 100.119,
+      "set": "townHall",
+      "lighting": "chamber-alert",
+      "state": {},
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            -0.4,
+            0,
+            -1.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "angry",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "patrol1",
+          "pos": [
+            1.4,
+            0,
+            -1.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 40,
+        "from": [
+          -0.2,
+          1.85,
+          2.8
+        ],
+        "to": [
+          -0.3,
+          1.75,
+          1.9
+        ],
+        "lookFrom": [
+          0.2,
+          1.35,
+          -1.6
+        ],
+        "lookTo": [
+          0.0,
+          1.4,
+          -1.7
+        ]
+      },
+      "t1": 104.958
+    },
+    {
+      "id": "s20_minh_plan_think",
+      "t0": 104.958,
+      "set": "shadowAlley",
+      "lighting": "canteen-spotlight",
+      "transitionIn": "dissolve",
+      "state": {
+        "mode": "market"
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            0.0,
+            0,
+            0.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "think-chin"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 46,
+        "from": [
+          0.6,
+          1.75,
+          3.8
+        ],
+        "to": [
+          0.1,
+          1.65,
+          2.8
+        ],
+        "lookFrom": [
+          0.0,
+          1.4,
+          0.4
+        ],
+        "lookTo": [
+          0.0,
+          1.45,
+          0.4
+        ]
+      },
+      "t1": 119.239
+    },
+    {
+      "id": "s21_climb_sun_tower",
+      "t0": 119.239,
+      "set": "sunTower",
+      "lighting": "chamber-cold",
+      "transitionIn": "dissolve",
+      "state": {
+        "flipped": false
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            -0.8,
+            0,
+            -0.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 30,
+        "from": [
+          -0.4,
+          1.8,
+          3.8
+        ],
+        "to": [
+          0.0,
+          2.8,
+          6.2
+        ],
+        "lookFrom": [
+          0.0,
+          4.5,
+          -6.5
+        ],
+        "lookTo": [
+          0.0,
+          5.8,
+          -8.5
+        ]
+      },
+      "t1": 123.471
+    },
+    {
+      "id": "s22_artificial_blue_sun",
+      "t0": 123.471,
+      "set": "sunTower",
+      "lighting": "chamber-macro",
+      "state": {
+        "flipped": false
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            -1.2,
+            0,
+            -0.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 34,
+        "from": [
+          0.4,
+          3.6,
+          3.6
+        ],
+        "to": [
+          0.0,
+          4.6,
+          1.2
+        ],
+        "lookFrom": [
+          0.0,
+          7.0,
+          -9.2
+        ],
+        "lookTo": [
+          0.0,
+          7.5,
+          -9.2
+        ],
+        "arcDeg": 10
+      },
+      "t1": 128.356
+    },
+    {
+      "id": "s23_wire_timer_breaker",
+      "t0": 128.356,
+      "set": "sunTower",
+      "lighting": "chamber-macro",
+      "state": {
+        "flipped": false
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            -0.55,
+            0,
+            -0.75
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "lean-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0,
+          "prop": "pencil"
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 34,
+        "from": [
+          0.25,
+          2.0,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.9,
+          4.2
+        ],
+        "lookFrom": [
+          0.3,
+          1.55,
+          -1.2
+        ],
+        "lookTo": [
+          0.35,
+          1.6,
+          -1.3
+        ]
+      },
+      "t1": 133.864
+    },
+    {
+      "id": "s24_2359_plaza_trial",
+      "t0": 133.864,
+      "set": "midnightClimax",
+      "lighting": "chamber-cold",
+      "transitionIn": "dissolve",
+      "state": {
+        "phase": "before_blackout"
+      },
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            -2.2,
+            0.95,
+            -2.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        },
+        {
+          "id": "minh",
+          "pos": [
+            2.2,
+            0,
+            0.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "patrol1",
+          "pos": [
+            3.6,
+            0,
+            0.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        },
+        {
+          "id": "patrol2",
+          "pos": [
+            0.9,
+            0,
+            0.9
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "flat",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit1",
+          "pos": [
+            -3.6,
+            0,
+            2.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit2",
+          "pos": [
+            -1.6,
+            0,
+            2.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "worried",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit3",
+          "pos": [
+            0.2,
+            0,
+            3.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 30,
+        "from": [
+          0.4,
+          4.2,
+          10.6
+        ],
+        "to": [
+          0.0,
+          3.6,
+          8.2
+        ],
+        "lookFrom": [
+          0.0,
+          2.4,
+          -2.5
+        ],
+        "lookTo": [
+          -0.2,
+          2.2,
+          -2.0
+        ]
+      },
+      "t1": 141.495
+    },
+    {
+      "id": "s25_countdown_321",
+      "t0": 141.495,
+      "set": "midnightClimax",
+      "lighting": "chamber-alert",
+      "state": {
+        "phase": "before_blackout"
+      },
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            -2.2,
+            0.95,
+            -2.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shout-with-fist-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "angry",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "minh",
+          "pos": [
+            2.2,
+            0,
+            0.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 46,
+        "from": [
+          1.8,
+          1.85,
+          3.6
+        ],
+        "to": [
+          2.1,
+          1.7,
+          2.6
+        ],
+        "lookFrom": [
+          2.2,
+          1.45,
+          0.4
+        ],
+        "lookTo": [
+          2.2,
+          1.5,
+          0.4
+        ]
+      },
+      "t1": 143.107
+    },
+    {
+      "id": "s26_breaker_snap_0000",
+      "t0": 143.107,
+      "set": "sunTower",
+      "lighting": "chamber-alert",
+      "transitionIn": "flashCut",
+      "flashColor": "#ffffff",
+      "state": {
+        "flipped": true
+      },
+      "actors": [],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.05,
+        "lensFrom": 28,
+        "lensTo": 32,
+        "from": [
+          0.6,
+          2.1,
+          4.8
+        ],
+        "to": [
+          0.4,
+          2.7,
+          5.6
+        ],
+        "lookFrom": [
+          0.7,
+          2.1,
+          -2.5
+        ],
+        "lookTo": [
+          0.3,
+          4.1,
+          -5.5
+        ],
+        "handheld": true,
+        "handheldAmp": 0.055,
+        "shakeDecay": 1.2
+      },
+      "t1": 149.778
+    },
+    {
+      "id": "s27_blackout_crowd_1shadow",
+      "t0": 149.778,
+      "set": "midnightClimax",
+      "lighting": "canteen-spotlight",
+      "transitionIn": "flashCut",
+      "flashColor": "#101828",
+      "state": {
+        "phase": "blackout_reveal"
+      },
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            -2.2,
+            0.95,
+            -2.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "o",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "minh",
+          "pos": [
+            2.2,
+            0,
+            0.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        },
+        {
+          "id": "cit1",
+          "pos": [
+            -3.4,
+            0,
+            2.0
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "lean-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit2",
+          "pos": [
+            -1.2,
+            0,
+            2.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "lean-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit3",
+          "pos": [
+            0.8,
+            0,
+            2.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "patrol1",
+          "pos": [
+            3.4,
+            0,
+            0.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 32,
+        "from": [
+          0.0,
+          5.2,
+          9.2
+        ],
+        "to": [
+          -0.5,
+          4.6,
+          7.2
+        ],
+        "lookFrom": [
+          -0.6,
+          0.8,
+          1.2
+        ],
+        "lookTo": [
+          -0.8,
+          0.7,
+          0.8
+        ]
+      },
+      "t1": 154.888
+    },
+    {
+      "id": "s28_mayor_exposed_2shadows",
+      "t0": 154.888,
+      "set": "midnightClimax",
+      "lighting": "chamber-alert",
+      "state": {
+        "phase": "blackout_reveal"
+      },
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            -2.2,
+            0.95,
+            -2.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "open-shout",
+              "extras": [
+                "sweat-drop",
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit1",
+          "pos": [
+            -3.8,
+            0,
+            1.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "angry",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit2",
+          "pos": [
+            -0.6,
+            0,
+            1.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "angry",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.2,
+        "lensFrom": 34,
+        "lensTo": 44,
+        "from": [
+          -1.8,
+          4.4,
+          3.2
+        ],
+        "to": [
+          -2.0,
+          3.8,
+          1.8
+        ],
+        "lookFrom": [
+          -2.2,
+          1.25,
+          -2.4
+        ],
+        "lookTo": [
+          -2.2,
+          1.15,
+          -2.5
+        ],
+        "handheld": true,
+        "handheldAmp": 0.035
+      },
+      "t1": 162.488
+    },
+    {
+      "id": "s29_lantern_shatter_return",
+      "t0": 162.488,
+      "set": "midnightClimax",
+      "lighting": "vault-gold",
+      "transitionIn": "flashCut",
+      "flashColor": "#8cf0ff",
+      "state": {
+        "phase": "lantern_shatter"
+      },
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            -2.2,
+            0.95,
+            -2.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "grimace",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "minh",
+          "pos": [
+            2.2,
+            0,
+            0.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "patrol1",
+          "pos": [
+            3.6,
+            0,
+            0.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 32,
+        "from": [
+          -0.5,
+          2.8,
+          5.2
+        ],
+        "to": [
+          0.4,
+          3.6,
+          7.6
+        ],
+        "lookFrom": [
+          -0.5,
+          1.8,
+          -1.2
+        ],
+        "lookTo": [
+          0.8,
+          1.5,
+          -0.4
+        ],
+        "handheld": true,
+        "handheldAmp": 0.04,
+        "shakeDecay": 0.8
+      },
+      "t1": 165.786
+    },
+    {
+      "id": "s30_spirits_free_whitezone",
+      "t0": 165.786,
+      "set": "midnightClimax",
+      "lighting": "vault-gold",
+      "state": {
+        "phase": "lantern_shatter"
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            2.2,
+            0,
+            0.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit1",
+          "pos": [
+            -2.8,
+            0,
+            2.0
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit2",
+          "pos": [
+            -0.6,
+            0,
+            2.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 32,
+        "from": [
+          0.4,
+          2.8,
+          7.6
+        ],
+        "to": [
+          1.8,
+          3.6,
+          6.6
+        ],
+        "lookFrom": [
+          4.5,
+          3.8,
+          -1.5
+        ],
+        "lookTo": [
+          6.2,
+          4.4,
+          -2.2
+        ]
+      },
+      "t1": 169.168
+    },
+    {
+      "id": "s31_mayor_locked_spotlights",
+      "t0": 169.168,
+      "set": "midnightClimax",
+      "lighting": "canteen-spotlight",
+      "state": {
+        "phase": "finale"
+      },
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            -2.2,
+            0.95,
+            -2.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "grimace",
+              "extras": [
+                "sweat-drop",
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "patrol1",
+          "pos": [
+            -0.2,
+            0,
+            -1.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        },
+        {
+          "id": "patrol2",
+          "pos": [
+            -4.0,
+            0,
+            -1.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 38,
+        "from": [
+          -2.2,
+          2.4,
+          3.2
+        ],
+        "to": [
+          -2.2,
+          2.2,
+          2.0
+        ],
+        "lookFrom": [
+          -2.2,
+          1.9,
+          -2.5
+        ],
+        "lookTo": [
+          -2.2,
+          2.0,
+          -2.5
+        ]
+      },
+      "t1": 175.379
+    },
+    {
+      "id": "s32_finale_minh_twin_shadows",
+      "t0": 175.379,
+      "set": "midnightClimax",
+      "lighting": "vault-gold",
+      "state": {
+        "phase": "finale"
+      },
+      "actors": [
+        {
+          "id": "minh",
+          "pos": [
+            0.0,
+            0,
+            0.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit1",
+          "pos": [
+            -3.0,
+            0,
+            -1.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "cit2",
+          "pos": [
+            3.0,
+            0,
+            -1.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 34,
+        "from": [
+          0.0,
+          2.2,
+          4.2
+        ],
+        "to": [
+          0.0,
+          3.6,
+          7.2
+        ],
+        "lookFrom": [
+          0.0,
+          1.35,
+          0.6
+        ],
+        "lookTo": [
+          0.0,
+          1.0,
+          0.4
+        ]
+      },
+      "t1": 178.982
+    }
+  ],
+  "captions": [
+    {
+      "w": "Ở thị trấn",
+      "t0": 0.078,
+      "t1": 0.605
+    },
+    {
+      "w": "này trên bầu",
+      "t0": 0.485,
+      "t1": 1.163
+    },
+    {
+      "w": "trời lúc nào",
+      "t0": 1.043,
+      "t1": 1.544
+    },
+    {
+      "w": "cũng treo lơ",
+      "t0": 1.424,
+      "t1": 1.925
+    },
+    {
+      "w": "lửng hai mặt",
+      "t0": 1.805,
+      "t1": 2.332
+    },
+    {
+      "w": "trời một mặt",
+      "t0": 2.212,
+      "t1": 2.95
+    },
+    {
+      "w": "trời vàng phía",
+      "t0": 2.83,
+      "t1": 3.365
+    },
+    {
+      "w": "đông và một",
+      "t0": 3.245,
+      "t1": 3.789
+    },
+    {
+      "w": "mặt trời xanh",
+      "t0": 3.669,
+      "t1": 4.238,
+      "emphasis": true
+    },
+    {
+      "w": "lam phía tây",
+      "t0": 4.118,
+      "t1": 4.686
+    },
+    {
+      "w": "Chính vì thế",
+      "t0": 5.129,
+      "t1": 5.755
+    },
+    {
+      "w": "dưới chân mỗi",
+      "t0": 5.755,
+      "t1": 6.324
+    },
+    {
+      "w": "cư dân luôn",
+      "t0": 6.204,
+      "t1": 6.739
+    },
+    {
+      "w": "trải dài đúng",
+      "t0": 6.619,
+      "t1": 7.154
+    },
+    {
+      "w": "hai cái bóng",
+      "t0": 7.034,
+      "t1": 7.694,
+      "emphasis": true
+    },
+    {
+      "w": "một bóng đen",
+      "t0": 7.694,
+      "t1": 8.28,
+      "emphasis": true
+    },
+    {
+      "w": "và một bóng",
+      "t0": 8.16,
+      "t1": 8.628
+    },
+    {
+      "w": "xanh",
+      "t0": 8.508,
+      "t1": 8.848
+    },
+    {
+      "w": "Nhưng đi kèm",
+      "t0": 9.371,
+      "t1": 9.99
+    },
+    {
+      "w": "với phép màu",
+      "t0": 9.87,
+      "t1": 10.364
+    },
+    {
+      "w": "đó là một",
+      "t0": 10.244,
+      "t1": 10.745
+    },
+    {
+      "w": "đạo luật tàn",
+      "t0": 10.625,
+      "t1": 11.193
+    },
+    {
+      "w": "khốc",
+      "t0": 11.073,
+      "t1": 11.371
+    },
+    {
+      "w": "Đúng không giờ",
+      "t0": 11.814,
+      "t1": 12.407,
+      "emphasis": true
+    },
+    {
+      "w": "mỗi đêm đèn",
+      "t0": 12.287,
+      "t1": 13.068
+    },
+    {
+      "w": "pha quảng trường",
+      "t0": 12.948,
+      "t1": 13.551
+    },
+    {
+      "w": "sẽ bật sáng",
+      "t0": 13.431,
+      "t1": 13.983
+    },
+    {
+      "w": "để Đội Tuần",
+      "t0": 13.863,
+      "t1": 14.339
+    },
+    {
+      "w": "Tra kiểm tra",
+      "t0": 14.219,
+      "t1": 14.77
+    },
+    {
+      "w": "từng người một",
+      "t0": 14.65,
+      "t1": 15.228
+    },
+    {
+      "w": "Ai bị thiếu",
+      "t0": 15.766,
+      "t1": 16.258
+    },
+    {
+      "w": "mất một cái",
+      "t0": 16.138,
+      "t1": 16.623
+    },
+    {
+      "w": "bóng sẽ bị",
+      "t0": 16.503,
+      "t1": 17.013
+    },
+    {
+      "w": "coi là kẻ",
+      "t0": 16.893,
+      "t1": 17.411
+    },
+    {
+      "w": "rỗng hồn và",
+      "t0": 17.291,
+      "t1": 17.808
+    },
+    {
+      "w": "lập tức bị",
+      "t0": 17.688,
+      "t1": 18.173
+    },
+    {
+      "w": "đẩy vĩnh viễn",
+      "t0": 18.053,
+      "t1": 18.587
+    },
+    {
+      "w": "ra ngoài Vùng",
+      "t0": 18.467,
+      "t1": 18.969
+    },
+    {
+      "w": "Trắng bức tường",
+      "t0": 18.849,
+      "t1": 19.612
+    },
+    {
+      "w": "sương mù trắng",
+      "t0": 19.492,
+      "t1": 20.086
+    },
+    {
+      "w": "xóa nuốt chửng",
+      "t0": 19.966,
+      "t1": 20.527
+    },
+    {
+      "w": "mọi thứ ngoài",
+      "t0": 20.407,
+      "t1": 20.967
+    },
+    {
+      "w": "rìa thị trấn",
+      "t0": 20.847,
+      "t1": 21.492
+    },
+    {
+      "w": "Sáng nay Minh",
+      "t0": 22.011,
+      "t1": 22.843
+    },
+    {
+      "w": "bước ra khỏi",
+      "t0": 22.723,
+      "t1": 23.19
+    },
+    {
+      "w": "cửa nhà và",
+      "t0": 23.07,
+      "t1": 23.647
+    },
+    {
+      "w": "toàn thân lạnh",
+      "t0": 23.527,
+      "t1": 24.147
+    },
+    {
+      "w": "toát",
+      "t0": 24.027,
+      "t1": 24.342
+    },
+    {
+      "w": "Cậu nhìn xuống",
+      "t0": 24.784,
+      "t1": 25.361
+    },
+    {
+      "w": "mặt đường dưới",
+      "t0": 25.241,
+      "t1": 25.734
+    },
+    {
+      "w": "chân mình chỉ",
+      "t0": 25.614,
+      "t1": 26.284
+    },
+    {
+      "w": "còn duy nhất",
+      "t0": 26.164,
+      "t1": 26.699
+    },
+    {
+      "w": "một cái bóng",
+      "t0": 26.579,
+      "t1": 27.106,
+      "emphasis": true
+    },
+    {
+      "w": "đen còn cái",
+      "t0": 26.986,
+      "t1": 27.732
+    },
+    {
+      "w": "bóng xanh lam",
+      "t0": 27.612,
+      "t1": 28.207,
+      "emphasis": true
+    },
+    {
+      "w": "đã biến mất",
+      "t0": 28.087,
+      "t1": 28.562,
+      "emphasis": true
+    },
+    {
+      "w": "không một dấu",
+      "t0": 28.442,
+      "t1": 29.003
+    },
+    {
+      "w": "vết",
+      "t0": 28.883,
+      "t1": 29.163
+    },
+    {
+      "w": "Đồng hồ tháp",
+      "t0": 29.696,
+      "t1": 30.239
+    },
+    {
+      "w": "quảng trường vang",
+      "t0": 30.119,
+      "t1": 30.697
+    },
+    {
+      "w": "tiếng chuông báo",
+      "t0": 30.577,
+      "t1": 31.138
+    },
+    {
+      "w": "hiệu còn đúng",
+      "t0": 31.018,
+      "t1": 31.552
+    },
+    {
+      "w": "12 tiếng nữa",
+      "t0": 31.432,
+      "t1": 32.103,
+      "emphasis": true
+    },
+    {
+      "w": "là tới giờ",
+      "t0": 31.983,
+      "t1": 32.501
+    },
+    {
+      "w": "kiểm tra",
+      "t0": 32.381,
+      "t1": 32.874
+    },
+    {
+      "w": "Minh biết nếu",
+      "t0": 33.316,
+      "t1": 34.003
+    },
+    {
+      "w": "đi báo cảnh",
+      "t0": 33.883,
+      "t1": 34.351
+    },
+    {
+      "w": "sát cậu sẽ",
+      "t0": 34.231,
+      "t1": 34.935
+    },
+    {
+      "w": "là người đầu",
+      "t0": 34.815,
+      "t1": 35.273
+    },
+    {
+      "w": "tiên bị tống",
+      "t0": 35.153,
+      "t1": 35.722
+    },
+    {
+      "w": "thẳng vào Vùng",
+      "t0": 35.602,
+      "t1": 36.137
+    },
+    {
+      "w": "Trắng",
+      "t0": 36.017,
+      "t1": 36.374
+    },
+    {
+      "w": "Không còn lựa",
+      "t0": 36.895,
+      "t1": 37.438
+    },
+    {
+      "w": "chọn nào khác",
+      "t0": 37.318,
+      "t1": 37.895
+    },
+    {
+      "w": "Minh trùm kín",
+      "t0": 37.895,
+      "t1": 38.497
+    },
+    {
+      "w": "mũ áo rồi",
+      "t0": 38.377,
+      "t1": 38.878
+    },
+    {
+      "w": "lẻn xuống Chợ",
+      "t0": 38.758,
+      "t1": 39.31
+    },
+    {
+      "w": "Bóng Tối dưới",
+      "t0": 39.19,
+      "t1": 39.742
+    },
+    {
+      "w": "gầm cầu nơi",
+      "t0": 39.622,
+      "t1": 40.428
+    },
+    {
+      "w": "duy nhất bán",
+      "t0": 40.308,
+      "t1": 40.894
+    },
+    {
+      "w": "những món đồ",
+      "t0": 40.774,
+      "t1": 41.147
+    },
+    {
+      "w": "bị cấm",
+      "t0": 41.147,
+      "t1": 41.622
+    },
+    {
+      "w": "Một gã buôn",
+      "t0": 42.065,
+      "t1": 42.701
+    },
+    {
+      "w": "lậu đeo kính",
+      "t0": 42.581,
+      "t1": 43.141
+    },
+    {
+      "w": "râm cười khẩy",
+      "t0": 43.021,
+      "t1": 43.641
+    },
+    {
+      "w": "đưa ra một",
+      "t0": 43.521,
+      "t1": 43.988
+    },
+    {
+      "w": "bình sơn phản",
+      "t0": 43.868,
+      "t1": 44.496
+    },
+    {
+      "w": "quang xanh",
+      "t0": 44.376,
+      "t1": 44.861
+    },
+    {
+      "w": "Hắn bảo chỉ",
+      "t0": 45.384,
+      "t1": 45.97
+    },
+    {
+      "w": "cần phun một",
+      "t0": 45.85,
+      "t1": 46.36
+    },
+    {
+      "w": "hình người màu",
+      "t0": 46.24,
+      "t1": 46.749
+    },
+    {
+      "w": "xanh xuống chân",
+      "t0": 46.629,
+      "t1": 47.342
+    },
+    {
+      "w": "là đủ qua",
+      "t0": 47.222,
+      "t1": 47.765
+    },
+    {
+      "w": "mắt đèn kiểm",
+      "t0": 47.645,
+      "t1": 48.223
+    },
+    {
+      "w": "tra trong một",
+      "t0": 48.103,
+      "t1": 48.587
+    },
+    {
+      "w": "đêm",
+      "t0": 48.467,
+      "t1": 48.79
+    },
+    {
+      "w": "Minh đành rút",
+      "t0": 49.232,
+      "t1": 49.869
+    },
+    {
+      "w": "sạch toàn bộ",
+      "t0": 49.749,
+      "t1": 50.284
+    },
+    {
+      "w": "tiền tiết kiệm",
+      "t0": 50.164,
+      "t1": 50.868
+    },
+    {
+      "w": "để đổi lấy",
+      "t0": 50.748,
+      "t1": 51.241
+    },
+    {
+      "w": "bình sơn giả",
+      "t0": 51.121,
+      "t1": 51.732
+    },
+    {
+      "w": "đó",
+      "t0": 51.612,
+      "t1": 51.961
+    },
+    {
+      "w": "Nhưng vừa bước",
+      "t0": 52.49,
+      "t1": 53.084
+    },
+    {
+      "w": "ra ngã tư",
+      "t0": 52.964,
+      "t1": 53.573
+    },
+    {
+      "w": "ánh đèn pha",
+      "t0": 53.573,
+      "t1": 54.109
+    },
+    {
+      "w": "của lính tuần",
+      "t0": 53.989,
+      "t1": 54.464
+    },
+    {
+      "w": "tra bất ngờ",
+      "t0": 54.344,
+      "t1": 54.905
+    },
+    {
+      "w": "quét thẳng vào",
+      "t0": 54.785,
+      "t1": 55.311
+    },
+    {
+      "w": "lưng cậu",
+      "t0": 55.191,
+      "t1": 55.684
+    },
+    {
+      "w": "Minh hoảng hốt",
+      "t0": 56.126,
+      "t1": 56.805
+    },
+    {
+      "w": "bước nhanh về",
+      "t0": 56.685,
+      "t1": 57.203
+    },
+    {
+      "w": "phía trước quên",
+      "t0": 57.083,
+      "t1": 57.872
+    },
+    {
+      "w": "mất một chi",
+      "t0": 57.752,
+      "t1": 58.278
+    },
+    {
+      "w": "tiết chết người",
+      "t0": 58.158,
+      "t1": 58.778
+    },
+    {
+      "w": "Chân cậu đã",
+      "t0": 59.315,
+      "t1": 59.858
+    },
+    {
+      "w": "bước đi nhưng",
+      "t0": 59.738,
+      "t1": 60.51
+    },
+    {
+      "w": "cái bóng sơn",
+      "t0": 60.39,
+      "t1": 60.934,
+      "emphasis": true
+    },
+    {
+      "w": "màu xanh vẫn",
+      "t0": 60.814,
+      "t1": 61.459
+    },
+    {
+      "w": "nằm im bất",
+      "t0": 61.339,
+      "t1": 61.831,
+      "emphasis": true
+    },
+    {
+      "w": "động trên mặt",
+      "t0": 61.711,
+      "t1": 62.271
+    },
+    {
+      "w": "nhựa đường",
+      "t0": 62.151,
+      "t1": 62.636
+    },
+    {
+      "w": "Tiếng còi báo",
+      "t0": 63.078,
+      "t1": 63.681
+    },
+    {
+      "w": "động lập tức",
+      "t0": 63.561,
+      "t1": 64.121
+    },
+    {
+      "w": "rú lên inh",
+      "t0": 64.001,
+      "t1": 64.553
+    },
+    {
+      "w": "ỏi khắp khu",
+      "t0": 64.433,
+      "t1": 64.917
+    },
+    {
+      "w": "phố",
+      "t0": 64.797,
+      "t1": 65.18
+    },
+    {
+      "w": "Hai tên lính",
+      "t0": 65.71,
+      "t1": 66.287
+    },
+    {
+      "w": "tuần tra lao",
+      "t0": 66.167,
+      "t1": 66.676
+    },
+    {
+      "w": "tới như tên",
+      "t0": 66.556,
+      "t1": 67.083
+    },
+    {
+      "w": "bắn Minh chỉ",
+      "t0": 66.963,
+      "t1": 67.718
+    },
+    {
+      "w": "còn cách cắm",
+      "t0": 67.598,
+      "t1": 68.158
+    },
+    {
+      "w": "đầu chạy thục",
+      "t0": 68.038,
+      "t1": 68.514
+    },
+    {
+      "w": "mạng xuyên qua",
+      "t0": 68.394,
+      "t1": 68.979
+    },
+    {
+      "w": "những con hẻm",
+      "t0": 68.859,
+      "t1": 69.403
+    },
+    {
+      "w": "chật hẹp để",
+      "t0": 69.283,
+      "t1": 69.767
+    },
+    {
+      "w": "cắt đuôi",
+      "t0": 69.647,
+      "t1": 70.081
+    },
+    {
+      "w": "Khi lẻn vào",
+      "t0": 70.609,
+      "t1": 71.177
+    },
+    {
+      "w": "hành lang Tòa",
+      "t0": 71.057,
+      "t1": 71.593
+    },
+    {
+      "w": "Thị Chính để",
+      "t0": 71.473,
+      "t1": 71.956
+    },
+    {
+      "w": "trốn Minh bất",
+      "t0": 71.836,
+      "t1": 72.651
+    },
+    {
+      "w": "ngờ khựng lại",
+      "t0": 72.531,
+      "t1": 73.142
+    },
+    {
+      "w": "sau cây cột",
+      "t0": 73.022,
+      "t1": 73.515
+    },
+    {
+      "w": "đá",
+      "t0": 73.395,
+      "t1": 73.751
+    },
+    {
+      "w": "Phía trước là",
+      "t0": 74.194,
+      "t1": 74.831
+    },
+    {
+      "w": "ông Thị Trưởng",
+      "t0": 74.711,
+      "t1": 75.229,
+      "emphasis": true
+    },
+    {
+      "w": "quyền lực đang",
+      "t0": 75.109,
+      "t1": 75.728
+    },
+    {
+      "w": "đứng giữa luồng",
+      "t0": 75.608,
+      "t1": 76.177
+    },
+    {
+      "w": "nắng giao nhau",
+      "t0": 76.057,
+      "t1": 76.626
+    },
+    {
+      "w": "của hai mặt",
+      "t0": 76.506,
+      "t1": 76.99
+    },
+    {
+      "w": "trời",
+      "t0": 76.87,
+      "t1": 77.185
+    },
+    {
+      "w": "Minh cúi xuống",
+      "t0": 77.714,
+      "t1": 78.41
+    },
+    {
+      "w": "nhìn sàn đá",
+      "t0": 78.29,
+      "t1": 78.799
+    },
+    {
+      "w": "hoa cương dưới",
+      "t0": 78.679,
+      "t1": 79.257
+    },
+    {
+      "w": "chân ông ta",
+      "t0": 79.137,
+      "t1": 79.738
+    },
+    {
+      "w": "và tim cậu",
+      "t0": 79.738,
+      "t1": 80.349
+    },
+    {
+      "w": "như ngừng đập",
+      "t0": 80.229,
+      "t1": 80.764
+    },
+    {
+      "w": "Dưới chân ông",
+      "t0": 81.207,
+      "t1": 81.868
+    },
+    {
+      "w": "Thị Trưởng không",
+      "t0": 81.748,
+      "t1": 82.317,
+      "emphasis": true
+    },
+    {
+      "w": "phải hai cái",
+      "t0": 82.197,
+      "t1": 82.682
+    },
+    {
+      "w": "bóng mà có",
+      "t0": 82.562,
+      "t1": 83.342
+    },
+    {
+      "w": "tới ba cái",
+      "t0": 83.222,
+      "t1": 83.748
+    },
+    {
+      "w": "bóng",
+      "t0": 83.628,
+      "t1": 83.986
+    },
+    {
+      "w": "Một bóng đen",
+      "t0": 84.52,
+      "t1": 85.198,
+      "emphasis": true
+    },
+    {
+      "w": "một bóng xanh",
+      "t0": 85.198,
+      "t1": 85.758,
+      "emphasis": true
+    },
+    {
+      "w": "của ông ta",
+      "t0": 85.638,
+      "t1": 86.163
+    },
+    {
+      "w": "và một cái",
+      "t0": 86.163,
+      "t1": 86.597
+    },
+    {
+      "w": "bóng xanh thứ",
+      "t0": 86.477,
+      "t1": 87.003,
+      "emphasis": true
+    },
+    {
+      "w": "hai đang run",
+      "t0": 86.883,
+      "t1": 87.443
+    },
+    {
+      "w": "rẩy cố vùng",
+      "t0": 87.323,
+      "t1": 87.892
+    },
+    {
+      "w": "vẫy kéo ngược",
+      "t0": 87.772,
+      "t1": 88.256
+    },
+    {
+      "w": "lại mang đúng",
+      "t0": 88.136,
+      "t1": 88.967
+    },
+    {
+      "w": "dáng tóc quen",
+      "t0": 88.847,
+      "t1": 89.391
+    },
+    {
+      "w": "thuộc của chính",
+      "t0": 89.271,
+      "t1": 89.746
+    },
+    {
+      "w": "Minh",
+      "t0": 89.626,
+      "t1": 89.933
+    },
+    {
+      "w": "Lén nhìn qua",
+      "t0": 90.466,
+      "t1": 91.052
+    },
+    {
+      "w": "khe cửa căn",
+      "t0": 90.932,
+      "t1": 91.459
+    },
+    {
+      "w": "phòng mật Minh",
+      "t0": 91.339,
+      "t1": 92.077
+    },
+    {
+      "w": "chết lặng khi",
+      "t0": 91.957,
+      "t1": 92.475
+    },
+    {
+      "w": "thấy trên tay",
+      "t0": 92.355,
+      "t1": 92.882
+    },
+    {
+      "w": "ông Thị Trưởng",
+      "t0": 92.762,
+      "t1": 93.347,
+      "emphasis": true
+    },
+    {
+      "w": "là một chiếc",
+      "t0": 93.227,
+      "t1": 93.652
+    },
+    {
+      "w": "đèn lồng thủy",
+      "t0": 93.532,
+      "t1": 94.067,
+      "emphasis": true
+    },
+    {
+      "w": "tinh phát sáng",
+      "t0": 93.947,
+      "t1": 94.508
+    },
+    {
+      "w": "xanh rực",
+      "t0": 94.388,
+      "t1": 94.77
+    },
+    {
+      "w": "Hóa ra ông",
+      "t0": 95.212,
+      "t1": 95.789
+    },
+    {
+      "w": "ta đã lén",
+      "t0": 95.669,
+      "t1": 96.179
+    },
+    {
+      "w": "dùng nó để",
+      "t0": 96.059,
+      "t1": 96.577
+    },
+    {
+      "w": "hút bóng của",
+      "t0": 96.457,
+      "t1": 96.958,
+      "emphasis": true
+    },
+    {
+      "w": "những người trẻ",
+      "t0": 96.838,
+      "t1": 97.49
+    },
+    {
+      "w": "tích trữ năng",
+      "t0": 97.49,
+      "t1": 98.008
+    },
+    {
+      "w": "lượng kéo dài",
+      "t0": 97.888,
+      "t1": 98.432
+    },
+    {
+      "w": "tuổi thọ",
+      "t0": 98.312,
+      "t1": 98.821
+    },
+    {
+      "w": "Còn tàn nhẫn",
+      "t0": 99.348,
+      "t1": 99.908
+    },
+    {
+      "w": "hơn chính ông",
+      "t0": 99.788,
+      "t1": 100.501
+    },
+    {
+      "w": "ta ra lệnh",
+      "t0": 100.381,
+      "t1": 100.891
+    },
+    {
+      "w": "cho Đội Tuần",
+      "t0": 100.771,
+      "t1": 101.221
+    },
+    {
+      "w": "Tra lùng bắt",
+      "t0": 101.101,
+      "t1": 101.611
+    },
+    {
+      "w": "Minh để đẩy",
+      "t0": 101.491,
+      "t1": 102.042
+    },
+    {
+      "w": "cậu vào Vùng",
+      "t0": 101.922,
+      "t1": 102.449
+    },
+    {
+      "w": "Trắng đúng nửa",
+      "t0": 102.329,
+      "t1": 102.873
+    },
+    {
+      "w": "đêm nay bịt",
+      "t0": 102.753,
+      "t1": 103.465
+    },
+    {
+      "w": "kín mọi đầu",
+      "t0": 103.345,
+      "t1": 103.88
+    },
+    {
+      "w": "mối vĩnh viễn",
+      "t0": 103.76,
+      "t1": 104.422
+    },
+    {
+      "w": "Minh siết chặt",
+      "t0": 104.958,
+      "t1": 105.679
+    },
+    {
+      "w": "tay suy tính",
+      "t0": 105.559,
+      "t1": 106.229
+    },
+    {
+      "w": "Nếu bây giờ",
+      "t0": 106.672,
+      "t1": 107.317
+    },
+    {
+      "w": "lao ra tố",
+      "t0": 107.197,
+      "t1": 107.664
+    },
+    {
+      "w": "cáo cả thị",
+      "t0": 107.544,
+      "t1": 108.265
+    },
+    {
+      "w": "trấn sẽ chỉ",
+      "t0": 108.145,
+      "t1": 108.689
+    },
+    {
+      "w": "cười nhạo một",
+      "t0": 108.569,
+      "t1": 109.146
+    },
+    {
+      "w": "kẻ mất bóng",
+      "t0": 109.026,
+      "t1": 109.619
+    },
+    {
+      "w": "còn ông Thị",
+      "t0": 109.619,
+      "t1": 110.12
+    },
+    {
+      "w": "Trưởng chỉ cần",
+      "t0": 110.0,
+      "t1": 110.543
+    },
+    {
+      "w": "giấu chiếc đèn",
+      "t0": 110.423,
+      "t1": 110.933
+    },
+    {
+      "w": "lồng vào bóng",
+      "t0": 110.813,
+      "t1": 111.339
+    },
+    {
+      "w": "râm là sạch",
+      "t0": 111.219,
+      "t1": 111.729
+    },
+    {
+      "w": "bóng bằng chứng",
+      "t0": 111.609,
+      "t1": 112.237
+    },
+    {
+      "w": "Muốn hạ gục",
+      "t0": 112.774,
+      "t1": 113.402
+    },
+    {
+      "w": "kẻ nắm giữ",
+      "t0": 113.282,
+      "t1": 113.774
+    },
+    {
+      "w": "luật chơi cậu",
+      "t0": 113.654,
+      "t1": 114.426
+    },
+    {
+      "w": "chỉ có một",
+      "t0": 114.306,
+      "t1": 114.714
+    },
+    {
+      "w": "con đường duy",
+      "t0": 114.594,
+      "t1": 115.113
+    },
+    {
+      "w": "nhất đánh thẳng",
+      "t0": 114.993,
+      "t1": 115.824
+    },
+    {
+      "w": "vào thứ tạo",
+      "t0": 115.704,
+      "t1": 116.213
+    },
+    {
+      "w": "ra cái bóng",
+      "t0": 116.093,
+      "t1": 116.704
+    },
+    {
+      "w": "Đêm buông xuống",
+      "t0": 117.147,
+      "t1": 117.832
+    },
+    {
+      "w": "Minh không chạy",
+      "t0": 117.832,
+      "t1": 118.444
+    },
+    {
+      "w": "trốn ra khỏi",
+      "t0": 118.324,
+      "t1": 118.825
+    },
+    {
+      "w": "thị trấn mà",
+      "t0": 118.705,
+      "t1": 119.359
+    },
+    {
+      "w": "leo ngược lên",
+      "t0": 119.239,
+      "t1": 119.807
+    },
+    {
+      "w": "đỉnh Tháp Điện",
+      "t0": 119.687,
+      "t1": 120.265
+    },
+    {
+      "w": "Trung Tâm",
+      "t0": 120.145,
+      "t1": 120.612
+    },
+    {
+      "w": "Giữa tiếng máy",
+      "t0": 121.151,
+      "t1": 121.694
+    },
+    {
+      "w": "phát điện gầm",
+      "t0": 121.574,
+      "t1": 122.117
+    },
+    {
+      "w": "vang cậu phát",
+      "t0": 121.997,
+      "t1": 122.71
+    },
+    {
+      "w": "hiện sự thật",
+      "t0": 122.59,
+      "t1": 123.083
+    },
+    {
+      "w": "chấn động Mặt",
+      "t0": 122.963,
+      "t1": 123.743
+    },
+    {
+      "w": "Trời Xanh trên",
+      "t0": 123.623,
+      "t1": 124.124
+    },
+    {
+      "w": "bầu trời thực",
+      "t0": 124.004,
+      "t1": 124.514
+    },
+    {
+      "w": "chất là một",
+      "t0": 124.394,
+      "t1": 124.904
+    },
+    {
+      "w": "khối cầu nhân",
+      "t0": 124.784,
+      "t1": 125.344
+    },
+    {
+      "w": "tạo khổng lồ",
+      "t0": 125.224,
+      "t1": 125.768
+    },
+    {
+      "w": "chạy bằng nguồn",
+      "t0": 125.648,
+      "t1": 126.173
+    },
+    {
+      "w": "điện từ tòa",
+      "t0": 126.053,
+      "t1": 126.606
+    },
+    {
+      "w": "tháp này",
+      "t0": 126.486,
+      "t1": 126.91
+    },
+    {
+      "w": "Minh nhanh tay",
+      "t0": 127.433,
+      "t1": 128.104
+    },
+    {
+      "w": "nối một chiếc",
+      "t0": 127.984,
+      "t1": 128.476
+    },
+    {
+      "w": "công tắc hẹn",
+      "t0": 128.356,
+      "t1": 128.849
+    },
+    {
+      "w": "giờ thẳng vào",
+      "t0": 128.729,
+      "t1": 129.23
+    },
+    {
+      "w": "cầu dao tổng",
+      "t0": 129.11,
+      "t1": 129.804,
+      "emphasis": true
+    },
+    {
+      "w": "cài đúng mốc",
+      "t0": 129.804,
+      "t1": 130.306
+    },
+    {
+      "w": "không giờ không",
+      "t0": 130.186,
+      "t1": 130.729,
+      "emphasis": true
+    },
+    {
+      "w": "phút rồi bình",
+      "t0": 130.609,
+      "t1": 131.313
+    },
+    {
+      "w": "tĩnh bước xuống",
+      "t0": 131.193,
+      "t1": 131.694
+    },
+    {
+      "w": "quảng trường đứng",
+      "t0": 131.574,
+      "t1": 132.169
+    },
+    {
+      "w": "trước mũi đèn",
+      "t0": 132.049,
+      "t1": 132.567
+    },
+    {
+      "w": "pha chịu trói",
+      "t0": 132.447,
+      "t1": 133.108
+    },
+    {
+      "w": "23 giờ 59 phút",
+      "t0": 133.641,
+      "t1": 134.921
+    },
+    {
+      "w": "Cả thị trấn",
+      "t0": 135.364,
+      "t1": 135.983
+    },
+    {
+      "w": "đứng chật kín",
+      "t0": 135.863,
+      "t1": 136.449
+    },
+    {
+      "w": "quảng trường",
+      "t0": 136.329,
+      "t1": 136.83
+    },
+    {
+      "w": "Trên bục cao",
+      "t0": 137.277,
+      "t1": 137.938
+    },
+    {
+      "w": "ông Thị Trưởng",
+      "t0": 137.938,
+      "t1": 138.507,
+      "emphasis": true
+    },
+    {
+      "w": "cười đắc thắng",
+      "t0": 138.387,
+      "t1": 138.913
+    },
+    {
+      "w": "giơ tay ra",
+      "t0": 138.793,
+      "t1": 139.261
+    },
+    {
+      "w": "lệnh đẩy Minh",
+      "t0": 139.141,
+      "t1": 139.684
+    },
+    {
+      "w": "thẳng vào bức",
+      "t0": 139.564,
+      "t1": 140.091
+    },
+    {
+      "w": "tường sương mù",
+      "t0": 139.971,
+      "t1": 140.573
+    },
+    {
+      "w": "Vùng Trắng",
+      "t0": 140.453,
+      "t1": 140.971,
+      "emphasis": true
+    },
+    {
+      "w": "Ba hai một",
+      "t0": 141.495,
+      "t1": 142.665
+    },
+    {
+      "w": "Cạch",
+      "t0": 143.107,
+      "t1": 143.532,
+      "emphasis": true
+    },
+    {
+      "w": "Đúng giây không",
+      "t0": 143.979,
+      "t1": 144.598
+    },
+    {
+      "w": "giờ chiếc cầu",
+      "t0": 144.478,
+      "t1": 145.2
+    },
+    {
+      "w": "dao trên đỉnh",
+      "t0": 145.08,
+      "t1": 145.649
+    },
+    {
+      "w": "tháp bật sập",
+      "t0": 145.529,
+      "t1": 146.09
+    },
+    {
+      "w": "Mặt Trời Xanh",
+      "t0": 146.537,
+      "t1": 147.198,
+      "emphasis": true
+    },
+    {
+      "w": "khổng lồ trên",
+      "t0": 147.078,
+      "t1": 147.639
+    },
+    {
+      "w": "bầu trời lập",
+      "t0": 147.519,
+      "t1": 148.079
+    },
+    {
+      "w": "tức phụt tắt",
+      "t0": 147.959,
+      "t1": 148.478,
+      "emphasis": true
+    },
+    {
+      "w": "trong im lặng",
+      "t0": 148.358,
+      "t1": 148.901
+    },
+    {
+      "w": "rợn người",
+      "t0": 148.781,
+      "t1": 149.24
+    },
+    {
+      "w": "Dưới ánh sáng",
+      "t0": 149.778,
+      "t1": 150.449
+    },
+    {
+      "w": "đơn độc của",
+      "t0": 150.329,
+      "t1": 150.736
+    },
+    {
+      "w": "Mặt Trời Vàng",
+      "t0": 150.616,
+      "t1": 151.226
+    },
+    {
+      "w": "hàng nghìn cư",
+      "t0": 151.226,
+      "t1": 151.752
+    },
+    {
+      "w": "dân bàng hoàng",
+      "t0": 151.632,
+      "t1": 152.193
+    },
+    {
+      "w": "cúi xuống chân",
+      "t0": 152.073,
+      "t1": 152.742
+    },
+    {
+      "w": "toàn bộ thị",
+      "t0": 152.742,
+      "t1": 153.26
+    },
+    {
+      "w": "trấn chỉ còn",
+      "t0": 153.14,
+      "t1": 153.709
+    },
+    {
+      "w": "đúng một cái",
+      "t0": 153.589,
+      "t1": 154.09
+    },
+    {
+      "w": "bóng đen",
+      "t0": 153.97,
+      "t1": 154.446,
+      "emphasis": true
+    },
+    {
+      "w": "Duy nhất trên",
+      "t0": 154.888,
+      "t1": 155.474
+    },
+    {
+      "w": "bục cao dưới",
+      "t0": 155.354,
+      "t1": 156.092
+    },
+    {
+      "w": "chân ông Thị",
+      "t0": 155.972,
+      "t1": 156.498
+    },
+    {
+      "w": "Trưởng vẫn lù",
+      "t0": 156.378,
+      "t1": 156.922
+    },
+    {
+      "w": "lù hai cái",
+      "t0": 156.802,
+      "t1": 157.32
+    },
+    {
+      "w": "bóng với chiếc",
+      "t0": 157.2,
+      "t1": 157.997
+    },
+    {
+      "w": "bóng xanh bị",
+      "t0": 157.877,
+      "t1": 158.421,
+      "emphasis": true
+    },
+    {
+      "w": "đánh cắp bừng",
+      "t0": 158.301,
+      "t1": 158.836
+    },
+    {
+      "w": "sáng rực rỡ",
+      "t0": 158.716,
+      "t1": 159.285
+    },
+    {
+      "w": "giữa màn đêm",
+      "t0": 159.165,
+      "t1": 159.75
+    },
+    {
+      "w": "Trong cơn hoảng",
+      "t0": 160.286,
+      "t1": 160.94
+    },
+    {
+      "w": "loạn chiếc đèn",
+      "t0": 160.82,
+      "t1": 161.542
+    },
+    {
+      "w": "lồng trên tay",
+      "t0": 161.422,
+      "t1": 161.973
+    },
+    {
+      "w": "ông ta rơi",
+      "t0": 161.853,
+      "t1": 162.405
+    },
+    {
+      "w": "xuống vỡ tan",
+      "t0": 162.285,
+      "t1": 162.921,
+      "emphasis": true
+    },
+    {
+      "w": "tành",
+      "t0": 162.801,
+      "t1": 163.116
+    },
+    {
+      "w": "Bóng xanh của",
+      "t0": 163.559,
+      "t1": 164.077,
+      "emphasis": true
+    },
+    {
+      "w": "Minh lập tức",
+      "t0": 163.957,
+      "t1": 164.551
+    },
+    {
+      "w": "vút bay trở",
+      "t0": 164.431,
+      "t1": 164.949
+    },
+    {
+      "w": "về dưới chân",
+      "t0": 164.829,
+      "t1": 165.313
+    },
+    {
+      "w": "cậu kéo theo",
+      "t0": 165.193,
+      "t1": 165.906
+    },
+    {
+      "w": "hàng chục luồng",
+      "t0": 165.786,
+      "t1": 166.312
+    },
+    {
+      "w": "sáng xanh khác",
+      "t0": 166.192,
+      "t1": 166.762
+    },
+    {
+      "w": "lao vút về",
+      "t0": 166.642,
+      "t1": 167.031
+    },
+    {
+      "w": "phía Vùng Trắng",
+      "t0": 167.031,
+      "t1": 167.625,
+      "emphasis": true
+    },
+    {
+      "w": "gọi những người",
+      "t0": 167.505,
+      "t1": 168.04
+    },
+    {
+      "w": "bị oan trở",
+      "t0": 167.92,
+      "t1": 168.447
+    },
+    {
+      "w": "về",
+      "t0": 168.327,
+      "t1": 168.642
+    },
+    {
+      "w": "Đội Tuần Tra",
+      "t0": 169.168,
+      "t1": 169.754
+    },
+    {
+      "w": "lập tức xoay",
+      "t0": 169.634,
+      "t1": 170.118
+    },
+    {
+      "w": "toàn bộ đèn",
+      "t0": 169.998,
+      "t1": 170.55
+    },
+    {
+      "w": "pha khóa chặt",
+      "t0": 170.43,
+      "t1": 171.109
+    },
+    {
+      "w": "ông Thị Trưởng",
+      "t0": 170.989,
+      "t1": 171.617,
+      "emphasis": true
+    },
+    {
+      "w": "Minh đứng lặng",
+      "t0": 172.06,
+      "t1": 172.73
+    },
+    {
+      "w": "giữa quảng trường",
+      "t0": 172.61,
+      "t1": 173.195
+    },
+    {
+      "w": "với hai cái",
+      "t0": 173.075,
+      "t1": 173.534
+    },
+    {
+      "w": "bóng sắc nét",
+      "t0": 173.414,
+      "t1": 173.975
+    },
+    {
+      "w": "dưới chân ở",
+      "t0": 173.855,
+      "t1": 174.618
+    },
+    {
+      "w": "thị trấn Hai",
+      "t0": 174.498,
+      "t1": 175.033
+    },
+    {
+      "w": "Mặt Trời bóng",
+      "t0": 174.913,
+      "t1": 175.651
+    },
+    {
+      "w": "tối chưa bao",
+      "t0": 175.531,
+      "t1": 176.049
+    },
+    {
+      "w": "giờ nói dối",
+      "t0": 175.929,
+      "t1": 176.556
+    },
+    {
+      "w": "chỉ có kẻ",
+      "t0": 176.556,
+      "t1": 177.049
+    },
+    {
+      "w": "nắm giữ ánh",
+      "t0": 176.929,
+      "t1": 177.472
+    },
+    {
+      "w": "sáng mới là",
+      "t0": 177.352,
+      "t1": 177.904
+    },
+    {
+      "w": "kẻ gian dối",
+      "t0": 177.784,
+      "t1": 178.353,
+      "emphasis": true
+    },
+    {
+      "w": "nhất",
+      "t0": 178.233,
+      "t1": 178.552
+    }
+  ],
+  "quizzes": [],
+  "stamps": [
+    {
+      "text": "CÒN 12 TIẾNG",
+      "t0": 31.261,
+      "t1": 32.761,
+      "cx": 540,
+      "cy": 380,
+      "rotDeg": -6
+    },
+    {
+      "text": "BÓNG GIẢ!",
+      "t0": 60.65,
+      "t1": 62.1,
+      "cx": 540,
+      "cy": 380,
+      "rotDeg": 8
+    },
+    {
+      "text": "3 CÁI BÓNG?!",
+      "t0": 83.229,
+      "t1": 84.829,
+      "cx": 540,
+      "cy": 370,
+      "rotDeg": -7
+    },
+    {
+      "text": "00:00",
+      "t0": 143.107,
+      "t1": 144.507,
+      "cx": 540,
+      "cy": 360,
+      "rotDeg": 0
+    },
+    {
+      "text": "LỘ NGUYÊN HÌNH!",
+      "t0": 155.288,
+      "t1": 156.888,
+      "cx": 540,
+      "cy": 380,
+      "rotDeg": -6
+    }
+  ],
+  "endIris": {
+    "start": 178.132,
+    "end": 178.982,
+    "cx": 540,
+    "cy": 880
+  },
+  "qaTimes": [
+    2.88,
+    8.19,
+    20.36,
+    29.39,
+    40.7,
+    63.1,
+    72.88,
+    85.99,
+    96.83,
+    125.91,
+    131.11,
+    137.68,
+    143.61,
+    158.69,
+    163.39,
+    177.48
+  ]
+}
