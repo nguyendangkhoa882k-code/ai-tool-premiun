@@ -19,6 +19,20 @@ When the user asks to create a video or demo in one of the styles below, **read 
 | **Tech Mascot Explainer Reels** | `styles/mascot-explainer-reels/MASCOT_EXPLAINER_PROMPT.md` | `styles/mascot-explainer-reels/refs/` (57 stills) | Three.js / 2.5D (free) |
 | **Zelva Studio / Ink Story Shorts** | `styles/ink-story-shorts/ANTIGRAVITY_GUIDE_INK_STORY_SHORTS.md` (supersedes `INK_STORY_SHORTS_PIPELINE.md` on conflicts) | `styles/ink-story-shorts/refs/` + `antigravity_kit/` | Three.js `previs/` + **Kie.ai** (`tools/kie.mjs`) + optional **ElevenLabs** (`tools/el.mjs`) |
 
+## Competitor Research & AI Script-Training Pipeline (`.agents/skills/` + `playbooks/`)
+
+Before writing any new script or `episodes/<slug>/script_vo.json`, **always lock ONE `style_id` via `playbooks/INDEX.md` first** and read **ONLY** `playbooks/voice_vn.md` + that style's single self-contained playbook (`playbooks/script_<style_id>.md`) + its matching `[STYLE LOCK]` section in `playbooks/hook_rubric.md`. **Never mix script formulas across styles** (e.g., never mix `roblox-story` 2m40 fictional stories with `stickman-3d` 60s real-world paradox explainers). Keep raw competitor downloads/notes in `research/` (gitignored) and distilled rules strictly separated by style in `playbooks/`.
+
+| Task | Skill | Tool |
+|---|---|---|
+| Analyze a competitor channel (Winners ≥ 2× vs Losers < 0.5×) | `channel-analysis` | `python tools/yt.py channel / transcript / watch / comments` |
+| Find a channel's breakout video (≥ 3× rolling median) | `breakout-detector` | `python tools/yt.py channel --days 730` |
+| Dissect 1–3 reference videos (script beats + retention timing) | `video-breakdown` | `python tools/yt.py watch` / `tools/reel_fetch.py` |
+| Batch-study TikTok / IG Reels / Shorts for script patterns | `study` | `python tools/reel_fetch.py` / `tools/yt.py watch` |
+| Scan `playbooks/competitors.md` for newly viral weekly trends | `outlier-pulse` | `python tools/yt.py channel / search` |
+| Distill 15–30 winning hooks into `playbooks/hook_rubric.md` & grade hooks | `hook-machine` | `python tools/yt.py channel / transcript` |
+| Write/punch up Vietnamese scripts & `script_vo.json` from `playbooks/` | `script` | `python tools/script_check.py <file>` |
+
 ## Core Production Rules
 
 1. **Token-Efficient Stickman 3D Production (`shared-engine/`)**:
@@ -32,7 +46,7 @@ When the user asks to create a video or demo in one of the styles below, **read 
    - `webapp-testing` (Playwright) to inspect rendered frames and catch clipping, dead poses, or lighting mismatches before final export
    - `watch` and `rea-video` when reverse-engineering any new style outside `styles/` (using `prompts/REAS-prompt.md`)
 4. **API Keys & Spend Guardrails**:
-   - All API keys (`KIE_API_KEY`, `GEMINI_API_KEY`, `ELEVENLABS_API_KEY`) live in `.env` at the workspace root. Never print or commit `.env`.
+   - All API keys (`KIE_API_KEY`, `GEMINI_API_KEY`, `ELEVENLABS_API_KEY`, `YOUTUBE_API_KEY`) live in `.env` at the workspace root. Never print or commit `.env`.
    - For `ink-story-shorts` (paid Kie.ai / ElevenLabs calls), always pass `tools/leakcheck.py` on drafts and confirm with the user before spending credits on 1080p final generations.
 5. **Default Vietnamese Voiceover (User Preference)**:
    - For all Vietnamese videos and demos in this workspace, **always use Microsoft Edge TTS voice `vi-VN-NamMinhNeural`** via `shared-engine/pipeline/vo_namminh.py` with default **`RATE = "+6%"`** (clear, natural, unhurried storytelling pace — never `"+15%"`), `boundary="WordBoundary"`, and 2-sentence chunk caching.

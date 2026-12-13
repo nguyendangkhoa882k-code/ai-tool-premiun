@@ -315,3 +315,310 @@ export function createImpactBurst(pos = [0, 1.4, 0.2], color = '#231a17') {
   };
   return group;
 }
+
+// ============================================================================
+// CINEMA VFX UPGRADE HELPERS (Volumetric smoke, explosions, speed/rain streaks,
+// painted sky clouds, glowing stress fracture lines, soft ground blob shadows)
+// ============================================================================
+
+function makeSoftCloudPuffTexture(innerHex = '#f5f2eb', outerHex = '#7c8491') {
+  const S = 128;
+  const c = document.createElement('canvas');
+  c.width = S; c.height = S;
+  const ctx = c.getContext('2d');
+  const g = ctx.createRadialGradient(S * 0.46, S * 0.42, 6, S * 0.5, S * 0.5, S * 0.48);
+  g.addColorStop(0.0, innerHex);
+  g.addColorStop(0.55, outerHex);
+  g.addColorStop(1.0, 'rgba(0,0,0,0)');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, S, S);
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
+// Billowing painted smoke / steam / jet exhaust plume
+export function createSmokePlume({
+  origin = [0, 0, 0],
+  count = 18,
+  color = '#d9dce0',
+  darkColor = '#58606b',
+  spread = 0.9,
+  riseSpeed = 1.8,
+  maxScale = 2.4,
+  life = 2.2,
+  seed = 404,
+} = {}) {
+  const rand = mulberry32(seed);
+  const group = new THREE.Group();
+  group.position.set(...origin);
+  const tex = makeSoftCloudPuffTexture(color, darkColor);
+  const puffs = [];
+
+  for (let i = 0; i < count; i++) {
+    const mat = new THREE.SpriteMaterial({
+      map: tex,
+      transparent: true,
+      opacity: 0.75,
+      depthWrite: false,
+    });
+    const sp = new THREE.Sprite(mat);
+    group.add(sp);
+    puffs.push({
+      sprite: sp,
+      offset: i / count,
+      dx: (rand() - 0.5) * spread,
+      dz: (rand() - 0.5) * spread,
+      driftX: (rand() - 0.5) * 0.9,
+      baseScale: 0.55 + rand() * 0.55,
+    });
+  }
+
+  group.userData.update = (t) => {
+    for (const p of puffs) {
+      const u = ((t / life) + p.offset) % 1.0;
+      p.sprite.position.set(
+        p.dx + p.driftX * u,
+        u * riseSpeed * life,
+        p.dz
+      );
+      const sc = p.baseScale * (0.45 + easeOutCubic(u) * maxScale);
+      p.sprite.scale.setScalar(sc);
+      p.sprite.material.opacity = Math.sin(u * Math.PI) * 0.78;
+    }
+  };
+  return group;
+}
+
+// Cinema-grade mid-air or ground explosion fireball + towering volumetric smoke cloud
+export function createExplosionCloud({
+  origin = [0, 0, 0],
+  fireColor = '#ffaa2b',
+  smokeColor = '#4a3d38',
+  scale = 1.0,
+  seed = 505,
+} = {}) {
+  const rand = mulberry32(seed);
+  const group = new THREE.Group();
+  group.position.set(...origin);
+
+  const fireTex = makeSoftCloudPuffTexture('#fff6b8', fireColor);
+  const smokeTex = makeSoftCloudPuffTexture('#7d6357', smokeColor);
+
+  const core = new THREE.Sprite(new THREE.SpriteMaterial({
+    map: fireTex, transparent: true, opacity: 1.0, blending: THREE.AdditiveBlending, depthWrite: false,
+  }));
+  group.add(core);
+
+  const puffs = [];
+  for (let i = 0; i < 20; i++) {
+    const isFire = i < 7;
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: isFire ? fireTex : smokeTex,
+      transparent: true,
+      opacity: 0.0,
+      blending: isFire ? THREE.AdditiveBlending : THREE.NormalBlending,
+      depthWrite: false,
+    }));
+    const ang = rand() * Math.PI * 2;
+    const rad = (isFire ? 0.55 : 1.15) * (0.4 + rand() * 0.85);
+    group.add(sp);
+    puffs.push({
+      sprite: sp,
+      isFire,
+      vx: Math.cos(ang) * rad,
+      vy: (isFire ? 0.5 : 1.35) + rand() * 1.4,
+      vz: Math.sin(ang) * rad * 0.6,
+      maxS: (isFire ? 2.1 : 3.2) * (0.7 + rand() * 0.65) * scale,
+      delay: rand() * 0.14,
+    });
+  }
+
+  group.userData.update = (t) => {
+    const active = t >= 0;
+    group.visible = active;
+    if (!active) return;
+    const cu = clamp(t / 0.45, 0, 1);
+    core.scale.setScalar((0.8 + easeOutCubic(cu) * 4.8) * scale);
+    core.material.opacity = (1.0 - cu) * 0.95;
+
+    for (const p of puffs) {
+      const lt = Math.max(0, t - p.delay);
+      const life = p.isFire ? 0.85 : 2.6;
+      const u = clamp(lt / life, 0, 1);
+      p.sprite.visible = lt > 0 && u < 1;
+      if (!p.sprite.visible) continue;
+      const eu = easeOutCubic(u);
+      p.sprite.position.set(p.vx * eu * scale, p.vy * eu * scale, p.vz * eu * scale);
+      p.sprite.scale.setScalar(0.4 * scale + eu * p.maxS);
+      p.sprite.material.opacity = p.isFire ? (1 - u) * 0.92 : Math.sin(Math.min(u * 1.25, 1) * Math.PI) * 0.85;
+    }
+  };
+  return group;
+}
+
+// Crisp diagonal rain streaks or fast high-altitude air speed lines
+export function createStreakField({
+  count = 75,
+  bounds = [14, 10, 10],
+  center = [0, 3, 0],
+  color = '#d9eeff',
+  length = 1.4,
+  width = 0.028,
+  angleZ = -0.35,
+  speed = 18.0,
+  opacity = 0.48,
+  axis = 'x', // 'x' for horizontal jet wind streaks | 'y' for diagonal rain
+  seed = 606,
+} = {}) {
+  const rand = mulberry32(seed);
+  const group = new THREE.Group();
+  const geo = axis === 'x' ? new THREE.PlaneGeometry(length, width) : new THREE.PlaneGeometry(width, length);
+  const mat = new THREE.MeshBasicMaterial({
+    color, transparent: true, opacity, side: THREE.DoubleSide, depthWrite: false,
+  });
+  const items = [];
+  for (let i = 0; i < count; i++) {
+    const m = new THREE.Mesh(geo, mat);
+    if (axis === 'y') m.rotation.z = angleZ;
+    const base = [
+      center[0] + (rand() - 0.5) * bounds[0],
+      center[1] + (rand() - 0.5) * bounds[1],
+      center[2] + (rand() - 0.5) * bounds[2],
+    ];
+    const spd = speed * (0.75 + rand() * 0.5);
+    m.position.set(...base);
+    group.add(m);
+    items.push({ mesh: m, base, spd, phase: rand() });
+  }
+  group.userData.update = (t) => {
+    for (const it of items) {
+      if (axis === 'x') {
+        const span = bounds[0];
+        const x = center[0] + span * 0.5 - (((t * it.spd) + it.phase * span) % span);
+        it.mesh.position.set(x, it.base[1], it.base[2]);
+      } else {
+        const span = bounds[1];
+        const y = center[1] + span * 0.5 - (((t * it.spd) + it.phase * span) % span);
+        const xOff = (center[1] - y) * Math.tan(angleZ);
+        it.mesh.position.set(it.base[0] + xOff, y, it.base[2]);
+      }
+    }
+  };
+  return group;
+}
+
+// Fluffy stylized painted 3D clouds drifting across sky domes
+export function createPaintedClouds({
+  count = 14,
+  area = [34, 24],
+  yRange = [-2, 6],
+  zCenter = -12,
+  color = '#ffffff',
+  tint = '#d9e7f7',
+  scale = 1.0,
+  speed = 1.6,
+  seed = 707,
+} = {}) {
+  const rand = mulberry32(seed);
+  const group = new THREE.Group();
+  const topMat = new THREE.MeshStandardMaterial({ color, roughness: 0.92, metalness: 0.0 });
+  const botMat = new THREE.MeshStandardMaterial({ color: tint, roughness: 0.95, metalness: 0.0 });
+  const clouds = [];
+
+  for (let i = 0; i < count; i++) {
+    const cg = new THREE.Group();
+    const puffs = 4 + Math.floor(rand() * 3);
+    for (let j = 0; j < puffs; j++) {
+      const r = (0.75 + rand() * 0.95) * scale;
+      const m = new THREE.Mesh(new THREE.DodecahedronGeometry(r, 1), j % 2 === 0 ? topMat : botMat);
+      m.position.set((j - puffs * 0.5) * 0.85 * scale, (rand() - 0.3) * 0.45 * scale, (rand() - 0.5) * 0.65 * scale);
+      m.scale.set(1.25, 0.72, 0.95);
+      cg.add(m);
+    }
+    const bx = (rand() - 0.5) * area[0];
+    const by = yRange[0] + rand() * (yRange[1] - yRange[0]);
+    const bz = zCenter + (rand() - 0.5) * area[1];
+    cg.position.set(bx, by, bz);
+    group.add(cg);
+    clouds.push({ mesh: cg, bx, by, bz, spd: speed * (0.7 + rand() * 0.6) });
+  }
+
+  group.userData.update = (t) => {
+    const halfW = area[0] * 0.55;
+    for (const c of clouds) {
+      let x = c.bx - t * c.spd;
+      while (x < -halfW) x += halfW * 2;
+      c.mesh.position.set(x, c.by, c.bz);
+    }
+  };
+  return group;
+}
+
+// Glowing animated jagged stress/fracture crack branches on vertical XY plane (metal fatigue, glass crack!)
+export function createStressCracks({
+  center = [0, 0, 0],
+  color = '#ff3b2f',
+  radius = 1.4,
+  branches = 5,
+  seed = 808,
+} = {}) {
+  const rand = mulberry32(seed);
+  const group = new THREE.Group();
+  group.position.set(...center);
+  const mat = new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide });
+  const allBranches = [];
+
+  for (let b = 0; b < branches; b++) {
+    const baseAng = (b / branches) * Math.PI * 2 + (rand() - 0.5) * 0.4;
+    let x = 0, y = 0;
+    const segs = [];
+    for (let s = 0; s < 6; s++) {
+      const len = (radius / 5.5) * (0.7 + rand() * 0.6);
+      const ang = baseAng + (rand() - 0.5) * 0.7;
+      const nx = x + Math.cos(ang) * len;
+      const ny = y + Math.sin(ang) * len;
+      const w = Math.max(0.014, 0.044 - s * 0.005);
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(len * 1.05, w), mat);
+      m.position.set((x + nx) * 0.5, (y + ny) * 0.5, 0.004);
+      m.rotation.z = Math.atan2(ny - y, nx - x);
+      m.visible = false;
+      group.add(m);
+      segs.push(m);
+      x = nx; y = ny;
+    }
+    allBranches.push(segs);
+  }
+
+  group.userData.update = (progress) => {
+    const p = clamp(progress, 0, 1);
+    for (const segs of allBranches) {
+      for (let i = 0; i < segs.length; i++) {
+        segs[i].visible = p > i / segs.length;
+      }
+    }
+  };
+  return group;
+}
+
+// Soft elliptical ground contact shadow so Stickmen feel grounded on every floor
+export function createGroundBlobShadow({ radiusX = 0.52, radiusZ = 0.24, opacity = 0.36 } = {}) {
+  const S = 128;
+  const c = document.createElement('canvas');
+  c.width = S; c.height = S;
+  const ctx = c.getContext('2d');
+  const g = ctx.createRadialGradient(S / 2, S / 2, 4, S / 2, S / 2, S * 0.48);
+  g.addColorStop(0, `rgba(12, 16, 26, ${opacity})`);
+  g.addColorStop(0.65, `rgba(12, 16, 26, ${opacity * 0.45})`);
+  g.addColorStop(1, 'rgba(12, 16, 26, 0)');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, S, S);
+  const tex = new THREE.CanvasTexture(c);
+  const m = new THREE.Mesh(
+    new THREE.PlaneGeometry(radiusX * 2, radiusZ * 2),
+    new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false })
+  );
+  m.rotation.x = -Math.PI / 2;
+  m.position.y = 0.014;
+  return m;
+}

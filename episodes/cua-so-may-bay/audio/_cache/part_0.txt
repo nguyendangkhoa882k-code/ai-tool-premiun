@@ -1,0 +1,8 @@
+file 'C:/CongViec/video-tool-premium/episodes/cua-so-may-bay/audio/_cache/p0_c0_f9f7a88511.wav'
+file 'C:/CongViec/video-tool-premium/episodes/cua-so-may-bay/audio/_cache/p0_c1_ed10a072a5.wav'
+file 'C:/CongViec/video-tool-premium/episodes/cua-so-may-bay/audio/_cache/p0_c2_36e365aec6.wav'
+file 'C:/CongViec/video-tool-premium/episodes/cua-so-may-bay/audio/_cache/p0_c3_1c36c57dcc.wav'
+file 'C:/CongViec/video-tool-premium/episodes/cua-so-may-bay/audio/_cache/p0_c4_2e31475b99.wav'
+file 'C:/CongViec/video-tool-premium/episodes/cua-so-may-bay/audio/_cache/p0_c5_35d96e5b36.wav'
+file 'C:/CongViec/video-tool-premium/episodes/cua-so-may-bay/audio/_cache/p0_c6_71d2477c5a.wav'
+file 'C:/CongViec/video-tool-premium/episodes/cua-so-may-bay/audio/_cache/p0_c7_aee3c95c50.wav'

@@ -76,6 +76,83 @@ def synth_sfx(kind, rng):
         n = int(SR * 0.14); t = np.linspace(0, 0.14, n, endpoint=False)
         ph = 2 * np.pi * np.cumsum(520 * (1 + 0.45 * np.exp(-t * 28))) / SR
         return (np.sin(ph) * 0.75 + np.sin(ph * 2) * 0.25) * env_ad(n, 0.004, 3.2)
+    # ---- CINEMA FOLEY & DRAMA SFX UPGRADE ----
+    if kind == "jet_roar":
+        n = int(SR * 1.45); t = np.linspace(0, 1.45, n, endpoint=False)
+        noise = rng.standard_normal(n)
+        b1, a1 = butter(3, [85 / (SR / 2), 620 / (SR / 2)], btype='band')
+        b2, a2 = butter(3, [1400 / (SR / 2), 4800 / (SR / 2)], btype='band')
+        rumble = filtfilt(b1, a1, noise)
+        whine = filtfilt(b2, a2, noise) * 0.32 + np.sin(2 * np.pi * np.cumsum(720 + 280 * np.sin(np.pi * t / 1.45)) / SR) * 0.18
+        env = np.sin(np.pi * np.linspace(0, 1, n)) ** 1.15
+        s = (rumble / (np.max(np.abs(rumble)) + 1e-9) * 0.85 + whine / (np.max(np.abs(whine)) + 1e-9) * 0.35) * env
+        return s / (np.max(np.abs(s)) + 1e-9) * 0.90
+    if kind == "paper_rip":
+        n = int(SR * 0.48); t = np.linspace(0, 0.48, n, endpoint=False)
+        noise = rng.standard_normal(n)
+        b, a = butter(3, [1800 / (SR / 2), 9500 / (SR / 2)], btype='band')
+        f = filtfilt(b, a, noise)
+        flutter = 0.55 + 0.45 * np.abs(np.sin(2 * np.pi * (38 + 25 * t) * t))
+        s = f * flutter * env_ad(n, 0.015, 1.4)
+        return s / (np.max(np.abs(s)) + 1e-9) * 0.92
+    if kind == "metal_creak":
+        n = int(SR * 0.95); t = np.linspace(0, 0.95, n, endpoint=False)
+        f_base = 240 + 180 * np.sin(2 * np.pi * 1.4 * t) + 60 * np.sin(2 * np.pi * 19 * t)
+        ph = 2 * np.pi * np.cumsum(f_base) / SR
+        s = np.tanh(2.4 * (np.sin(ph) * 0.6 + np.sin(ph * 2.13) * 0.35 + np.sin(ph * 3.7) * 0.2)) * env_ad(n, 0.06, 1.6)
+        return s / (np.max(np.abs(s)) + 1e-9) * 0.78
+    if kind == "explosion":
+        n = int(SR * 1.85); t = np.linspace(0, 1.85, n, endpoint=False)
+        sub = np.sin(2 * np.pi * np.cumsum(30 + 95 * np.exp(-t * 5.2)) / SR) * np.exp(-t * 2.6)
+        noise = rng.standard_normal(n)
+        b, a = butter(3, [70 / (SR / 2), 1800 / (SR / 2)], btype='band')
+        crackle = filtfilt(b, a, noise) * np.exp(-t * 2.2)
+        s = sub * 0.95 + crackle / (np.max(np.abs(crackle)) + 1e-9) * 0.85
+        return np.tanh(1.6 * s) * env_ad(n, 0.005, 1.5)
+    if kind == "crowd_laugh":
+        n = int(SR * 0.90); t = np.linspace(0, 0.90, n, endpoint=False)
+        s = np.zeros(n, dtype=np.float64)
+        for off, pitch in [(0.0, 420), (0.09, 510), (0.18, 380), (0.28, 470), (0.37, 400), (0.48, 450)]:
+            i0 = int(off * SR); ln = int(0.11 * SR)
+            tt = np.linspace(0, 0.11, ln, endpoint=False)
+            ha = (np.sin(2 * np.pi * pitch * tt) + 0.4 * np.sin(2 * np.pi * pitch * 1.5 * tt) + rng.standard_normal(ln) * 0.25) * np.sin(np.pi * tt / 0.11)
+            add_clip(s, off, ha, 0.45)
+        b, a = butter(2, [350 / (SR / 2), 2600 / (SR / 2)], btype='band')
+        s = filtfilt(b, a, s) * env_ad(n, 0.03, 1.5)
+        return s / (np.max(np.abs(s)) + 1e-9) * 0.65
+    if kind == "riser":
+        n = int(SR * 1.40); t = np.linspace(0, 1.40, n, endpoint=False)
+        u = t / 1.40
+        ph = 2 * np.pi * np.cumsum(140 + 780 * (u ** 2.1)) / SR
+        noise = rng.standard_normal(n)
+        b, a = butter(2, [600 / (SR / 2), 4500 / (SR / 2)], btype='band')
+        air = filtfilt(b, a, noise) / (np.max(np.abs(noise)) + 1e-9)
+        s = (np.sin(ph) * 0.45 + air * 0.55) * (u ** 1.8) * (1 - np.maximum(0, (u - 0.94) / 0.06))
+        return s / (np.max(np.abs(s)) + 1e-9) * 0.80
+    if kind == "glass_crack":
+        n = int(SR * 0.35); t = np.linspace(0, 0.35, n, endpoint=False)
+        s = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * (26 + i * 8)) for i, f in enumerate([2400, 3850, 5200, 6900])) * 0.65
+        s += rng.standard_normal(n) * np.exp(-t * 55) * 0.7
+        return s / (np.max(np.abs(s)) + 1e-9) * 0.85
+    if kind == "camera_shutter":
+        n = int(SR * 0.16); t = np.linspace(0, 0.16, n, endpoint=False)
+        s = np.zeros(n, dtype=np.float64)
+        for off in (0.0, 0.065):
+            ln = int(0.025 * SR)
+            c = rng.standard_normal(ln) * np.exp(-np.linspace(0, 1, ln) * 14)
+            add_clip(s, off, c, 0.9)
+        b, a = butter(2, [1200 / (SR / 2), 7500 / (SR / 2)], btype='band')
+        s = filtfilt(b, a, s)
+        return s / (np.max(np.abs(s)) + 1e-9) * 0.75
+    if kind == "wind_gust":
+        n = int(SR * 1.15); noise = rng.standard_normal(n)
+        b, a = butter(3, [180 / (SR / 2), 1150 / (SR / 2)], btype='band')
+        f = filtfilt(b, a, noise) * (np.sin(np.pi * np.linspace(0, 1, n)) ** 1.3)
+        return f / (np.max(np.abs(f)) + 1e-9) * 0.72
+    if kind == "chime_reveal":
+        n = int(SR * 1.45); t = np.linspace(0, 1.45, n, endpoint=False)
+        s = (np.sin(2 * np.pi * 587.33 * t) * 0.45 + np.sin(2 * np.pi * 880.0 * t) * 0.35 + np.sin(2 * np.pi * 1174.66 * t) * 0.25 * np.exp(-t * 1.6)) * env_ad(n, 0.012, 1.8)
+        return s / (np.max(np.abs(s)) + 1e-9) * 0.82
     return synth_sfx("whoosh", rng)
 
 def make_underscore(dur, style="thriller", silence_ranges=None, lift_ranges=None):
@@ -84,7 +161,15 @@ def make_underscore(dur, style="thriller", silence_ranges=None, lift_ranges=None
     silence_ranges = silence_ranges or []
     lift_ranges = lift_ranges or []
 
-    if style == "curious":
+    if style == "cinema":
+        cycle = [
+            [146.83, 220.00, 293.66, 220.00, 261.63, 220.00, 293.66, 329.63],
+            [116.54, 174.61, 233.08, 174.61, 220.00, 174.61, 233.08, 261.63],
+            [130.81, 196.00, 261.63, 196.00, 246.94, 196.00, 261.63, 293.66],
+            [110.00, 164.81, 220.00, 164.81, 277.18, 220.00, 329.63, 277.18],
+        ]
+        drone_hz = 73.42
+    elif style == "curious":
         cycle = [
             [261.63, 392.00, 329.63, 392.00, 293.66, 440.00, 349.23, 440.00],
             [220.00, 329.63, 261.63, 329.63, 196.00, 293.66, 246.94, 293.66],

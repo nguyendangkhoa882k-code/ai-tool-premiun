@@ -1,0 +1,1912 @@
+{
+  "slug": "cua-so-may-bay",
+  "title": "Tại sao máy bay không còn cửa sổ vuông?",
+  "setModule": "./set.js",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 65.981,
+  "vo": "audio/mix.wav",
+  "cast": {
+    "eng": {
+      "color": "#2f7ad6",
+      "outfit": "engineer",
+      "hair": "tuft-brown",
+      "hat": "engineer-cap"
+    },
+    "boss": {
+      "color": "#2a2f3d",
+      "outfit": "suit-tie",
+      "tieColor": "#d9382e",
+      "hair": "side-part-black",
+      "hat": "top-hat",
+      "defaultExtras": [
+        "sunglasses"
+      ]
+    },
+    "pilot": {
+      "color": "#1f324d",
+      "outfit": "pilot",
+      "hair": "side-part-black",
+      "hat": "pilot-cap"
+    },
+    "pass1": {
+      "color": "#d6684f",
+      "outfit": "jacket",
+      "hair": "side-part-black"
+    },
+    "press": {
+      "color": "#5f7082",
+      "outfit": "suit-tie",
+      "tieColor": "#f2b830",
+      "hair": "tuft-brown"
+    }
+  },
+  "shots": [
+    {
+      "id": "s01_hook_wide_hangar",
+      "t0": 0.0,
+      "set": "hangar",
+      "lighting": "cinema-hangar",
+      "state": {
+        "mode": "default"
+      },
+      "actors": [
+        {
+          "id": "eng",
+          "pos": [
+            1.0,
+            0,
+            0.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0,
+          "prop": "blueprint"
+        },
+        {
+          "id": "boss",
+          "pos": [
+            -1.6,
+            0,
+            1.0
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 28,
+        "from": [
+          0.8,
+          1.8,
+          7.6
+        ],
+        "to": [
+          1.0,
+          2.1,
+          5.2
+        ],
+        "lookFrom": [
+          0.4,
+          2.2,
+          -1.6
+        ],
+        "lookTo": [
+          0.6,
+          2.3,
+          -1.6
+        ]
+      },
+      "t1": 1.483
+    },
+    {
+      "id": "s02_hook_ecu_square_window",
+      "t0": 1.483,
+      "set": "hangar",
+      "lighting": "cinema-hangar",
+      "state": {
+        "mode": "warn_corner"
+      },
+      "actors": [
+        {
+          "id": "eng",
+          "pos": [
+            1.8,
+            0,
+            -1.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.12,
+        "lensFrom": 40,
+        "lensTo": 56,
+        "from": [
+          1.0,
+          2.45,
+          0.2
+        ],
+        "to": [
+          0.9,
+          2.48,
+          -1.0
+        ],
+        "lookFrom": [
+          0.85,
+          2.45,
+          -3.2
+        ],
+        "lookTo": [
+          0.85,
+          2.45,
+          -3.2
+        ]
+      },
+      "t1": 5.66
+    },
+    {
+      "id": "s03_hook_warning_closeup",
+      "t0": 5.66,
+      "set": "hangar",
+      "lighting": "chamber-alert",
+      "transitionIn": "flashCut",
+      "flashColor": "#ff5a4a",
+      "state": {
+        "mode": "warn_corner"
+      },
+      "actors": [
+        {
+          "id": "eng",
+          "pos": [
+            0.0,
+            0,
+            1.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shout-with-fist-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "angry",
+              "mouth": "open-shout",
+              "extras": [
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.08,
+        "lensFrom": 42,
+        "lensTo": 54,
+        "from": [
+          0.0,
+          1.65,
+          3.8
+        ],
+        "to": [
+          0.0,
+          1.6,
+          2.7
+        ],
+        "lookFrom": [
+          0.0,
+          1.48,
+          1.2
+        ],
+        "lookTo": [
+          0.0,
+          1.48,
+          1.2
+        ],
+        "handheld": true,
+        "handheldAmp": 0.04
+      },
+      "t1": 7.513
+    },
+    {
+      "id": "s04_1952_comet_hero",
+      "t0": 7.513,
+      "set": "hangar",
+      "lighting": "cinema-sunset",
+      "state": {
+        "mode": "default"
+      },
+      "actors": [
+        {
+          "id": "boss",
+          "pos": [
+            1.8,
+            0,
+            1.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        },
+        {
+          "id": "pilot",
+          "pos": [
+            -2.2,
+            0,
+            1.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 26,
+        "from": [
+          -0.5,
+          2.2,
+          5.2
+        ],
+        "to": [
+          0.5,
+          3.2,
+          9.2
+        ],
+        "lookFrom": [
+          -0.2,
+          2.5,
+          -2.5
+        ],
+        "lookTo": [
+          0.0,
+          2.8,
+          -2.6
+        ]
+      },
+      "t1": 10.336
+    },
+    {
+      "id": "s05_luxury_cabin_window",
+      "t0": 10.336,
+      "set": "cabin",
+      "lighting": "cinema-sky",
+      "state": {},
+      "actors": [
+        {
+          "id": "pass1",
+          "pos": [
+            -0.2,
+            0.22,
+            -0.45
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "sit"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0,
+          "prop": "coffee-cup",
+          "noShadow": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 34,
+        "from": [
+          0.6,
+          1.85,
+          3.4
+        ],
+        "to": [
+          0.2,
+          1.75,
+          2.2
+        ],
+        "lookFrom": [
+          -0.1,
+          1.55,
+          -1.2
+        ],
+        "lookTo": [
+          0.0,
+          1.72,
+          -1.6
+        ]
+      },
+      "t1": 14.005
+    },
+    {
+      "id": "s06_boss_laughs_dismiss",
+      "t0": 14.005,
+      "set": "hangar",
+      "lighting": "cinema-hangar",
+      "state": {
+        "mode": "default"
+      },
+      "actors": [
+        {
+          "id": "boss",
+          "pos": [
+            0.4,
+            0,
+            1.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "laugh"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "eng",
+          "pos": [
+            -1.1,
+            0,
+            1.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "side",
+              "brows": "worried",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0,
+          "prop": "blueprint"
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 38,
+        "from": [
+          0.2,
+          1.65,
+          5.0
+        ],
+        "to": [
+          0.35,
+          1.6,
+          3.8
+        ],
+        "lookFrom": [
+          0.2,
+          1.4,
+          1.4
+        ],
+        "lookTo": [
+          0.35,
+          1.45,
+          1.4
+        ]
+      },
+      "t1": 17.706
+    },
+    {
+      "id": "s07_boss_submarine_zinger",
+      "t0": 17.706,
+      "set": "hangar",
+      "lighting": "cinema-hangar",
+      "state": {
+        "mode": "default"
+      },
+      "actors": [
+        {
+          "id": "boss",
+          "pos": [
+            0.0,
+            0,
+            1.5
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shrug-dismiss"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.1,
+        "lensFrom": 40,
+        "lensTo": 50,
+        "from": [
+          -0.2,
+          1.55,
+          4.1
+        ],
+        "to": [
+          0.0,
+          1.55,
+          3.1
+        ],
+        "lookFrom": [
+          0.0,
+          1.45,
+          1.5
+        ],
+        "lookTo": [
+          0.0,
+          1.48,
+          1.5
+        ]
+      },
+      "t1": 19.78
+    },
+    {
+      "id": "s08_banished_archive",
+      "t0": 19.78,
+      "set": "archiveRoom",
+      "lighting": "canteen-spotlight",
+      "state": {},
+      "actors": [
+        {
+          "id": "eng",
+          "pos": [
+            0.0,
+            0,
+            0.25
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "sit"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "side",
+              "brows": "worried",
+              "mouth": "line",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0,
+          "prop": "blueprint"
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 34,
+        "from": [
+          0.0,
+          1.6,
+          2.8
+        ],
+        "to": [
+          0.2,
+          2.1,
+          4.8
+        ],
+        "lookFrom": [
+          0.0,
+          1.3,
+          0.0
+        ],
+        "lookTo": [
+          0.0,
+          1.6,
+          -0.5
+        ]
+      },
+      "t1": 21.912
+    },
+    {
+      "id": "s09_maiden_flight_sky",
+      "t0": 21.912,
+      "set": "skyFlight",
+      "lighting": "cinema-sky",
+      "transitionIn": "flashCut",
+      "flashColor": "#ffffff",
+      "state": {
+        "phase": "cruise"
+      },
+      "actors": [],
+      "camera": {
+        "move": "trackWith",
+        "lens": 26,
+        "from": [
+          -6.2,
+          4.4,
+          11.2
+        ],
+        "to": [
+          3.0,
+          3.6,
+          9.6
+        ],
+        "lookFrom": [
+          0.0,
+          1.6,
+          -2.0
+        ],
+        "lookTo": [
+          0.3,
+          1.7,
+          -2.0
+        ]
+      },
+      "t1": 23.667
+    },
+    {
+      "id": "s10_speed_record_streak",
+      "t0": 23.667,
+      "set": "skyFlight",
+      "lighting": "cinema-sky",
+      "state": {
+        "phase": "cruise"
+      },
+      "actors": [],
+      "camera": {
+        "move": "pushIn",
+        "lens": 30,
+        "from": [
+          7.2,
+          3.8,
+          6.6
+        ],
+        "to": [
+          5.2,
+          2.9,
+          4.8
+        ],
+        "lookFrom": [
+          0.4,
+          1.8,
+          -2.0
+        ],
+        "lookTo": [
+          0.2,
+          1.8,
+          -2.0
+        ]
+      },
+      "t1": 24.957
+    },
+    {
+      "id": "s11_newspaper_queen_of_skies",
+      "t0": 24.957,
+      "set": "hangar",
+      "lighting": "cinema-sunset",
+      "state": {
+        "mode": "press_flash"
+      },
+      "actors": [
+        {
+          "id": "boss",
+          "pos": [
+            -0.25,
+            0,
+            1.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0,
+          "prop": "newspaper"
+        },
+        {
+          "id": "press",
+          "pos": [
+            -1.9,
+            0,
+            1.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "crouch-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.15,
+        "lensFrom": 34,
+        "lensTo": 40,
+        "from": [
+          0.1,
+          1.75,
+          5.9
+        ],
+        "to": [
+          0.15,
+          1.75,
+          4.8
+        ],
+        "lookFrom": [
+          0.0,
+          1.6,
+          1.6
+        ],
+        "lookTo": [
+          0.05,
+          1.65,
+          1.6
+        ]
+      },
+      "t1": 27.667
+    },
+    {
+      "id": "s12_clear_sky_omen",
+      "t0": 27.667,
+      "set": "skyFlight",
+      "lighting": "chamber-cold",
+      "state": {
+        "phase": "crack_buildup"
+      },
+      "actors": [],
+      "camera": {
+        "move": "pushIn",
+        "lens": 42,
+        "from": [
+          0.6,
+          2.2,
+          3.4
+        ],
+        "to": [
+          0.2,
+          2.05,
+          1.5
+        ],
+        "lookFrom": [
+          0.0,
+          2.0,
+          -1.2
+        ],
+        "lookTo": [
+          0.0,
+          2.05,
+          -0.8
+        ],
+        "handheld": true,
+        "handheldAmp": 0.04
+      },
+      "t1": 31.032
+    },
+    {
+      "id": "s13_cabin_panic_passengers",
+      "t0": 31.032,
+      "set": "cabin",
+      "lighting": "chamber-alert",
+      "state": {},
+      "actors": [
+        {
+          "id": "pass1",
+          "pos": [
+            -0.2,
+            0.22,
+            -0.45
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "open-shout",
+              "extras": [
+                "sweat-drop",
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0,
+          "noShadow": true
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.1,
+        "lensFrom": 34,
+        "lensTo": 46,
+        "from": [
+          0.2,
+          1.6,
+          2.8
+        ],
+        "to": [
+          0.0,
+          1.5,
+          1.9
+        ],
+        "lookFrom": [
+          -0.2,
+          1.3,
+          -0.5
+        ],
+        "lookTo": [
+          -0.2,
+          1.3,
+          -0.5
+        ],
+        "handheld": true,
+        "handheldAmp": 0.08
+      },
+      "t1": 32.71
+    },
+    {
+      "id": "s14_midair_breakup_explosion",
+      "t0": 32.71,
+      "set": "skyFlight",
+      "lighting": "chamber-alert",
+      "transitionIn": "flashCut",
+      "flashColor": "#ffaa33",
+      "state": {
+        "phase": "breakup"
+      },
+      "actors": [],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 28,
+        "from": [
+          0.2,
+          2.2,
+          4.2
+        ],
+        "to": [
+          1.5,
+          3.4,
+          8.6
+        ],
+        "lookFrom": [
+          0.0,
+          1.8,
+          -1.8
+        ],
+        "lookTo": [
+          0.0,
+          1.5,
+          -1.8
+        ],
+        "handheld": true,
+        "handheldAmp": 0.09,
+        "shakeDecay": 0.8
+      },
+      "t1": 34.877
+    },
+    {
+      "id": "s15_boss_shocked_hangar",
+      "t0": 34.877,
+      "set": "hangar",
+      "lighting": "chamber-alert",
+      "state": {
+        "mode": "default"
+      },
+      "actors": [
+        {
+          "id": "boss",
+          "pos": [
+            0.0,
+            0,
+            1.4
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "grimace",
+              "extras": [
+                "sweat-drop",
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 42,
+        "from": [
+          0.0,
+          1.65,
+          4.2
+        ],
+        "to": [
+          0.0,
+          1.6,
+          3.0
+        ],
+        "lookFrom": [
+          0.0,
+          1.45,
+          1.4
+        ],
+        "lookTo": [
+          0.0,
+          1.48,
+          1.4
+        ]
+      },
+      "t1": 37.077
+    },
+    {
+      "id": "s16_paper_intact_resist",
+      "t0": 37.077,
+      "set": "cutawayLab",
+      "lighting": "cinema-cutaway",
+      "state": {
+        "mode": "paper_flat"
+      },
+      "actors": [
+        {
+          "id": "eng",
+          "pos": [
+            0.0,
+            0.35,
+            -0.45
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "pull-rip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "grimace"
+            }
+          ],
+          "scale": 1.0,
+          "noShadow": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 36,
+        "from": [
+          0.0,
+          1.75,
+          4.6
+        ],
+        "to": [
+          0.0,
+          1.65,
+          3.7
+        ],
+        "lookFrom": [
+          0.0,
+          1.55,
+          0.2
+        ],
+        "lookTo": [
+          0.0,
+          1.55,
+          0.2
+        ]
+      },
+      "t1": 41.331
+    },
+    {
+      "id": "s17_paper_notch_rips_apart",
+      "t0": 41.331,
+      "set": "cutawayLab",
+      "lighting": "cinema-cutaway",
+      "transitionIn": "flashCut",
+      "flashColor": "#ff5247",
+      "state": {
+        "mode": "paper_rip"
+      },
+      "actors": [
+        {
+          "id": "eng",
+          "pos": [
+            0.0,
+            0.35,
+            -0.55
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "pull-rip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0,
+          "noShadow": true
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.25,
+        "lensFrom": 32,
+        "lensTo": 38,
+        "from": [
+          0.0,
+          1.65,
+          5.2
+        ],
+        "to": [
+          0.0,
+          1.6,
+          4.3
+        ],
+        "lookFrom": [
+          0.0,
+          1.5,
+          0.2
+        ],
+        "lookTo": [
+          0.0,
+          1.5,
+          0.2
+        ],
+        "handheld": true,
+        "handheldAmp": 0.04
+      },
+      "t1": 45.469
+    },
+    {
+      "id": "s18_altitude_10000m_sky",
+      "t0": 45.469,
+      "set": "skyFlight",
+      "lighting": "cinema-sky",
+      "state": {
+        "phase": "cruise"
+      },
+      "actors": [],
+      "camera": {
+        "move": "pushIn",
+        "lens": 30,
+        "from": [
+          -3.2,
+          1.4,
+          4.8
+        ],
+        "to": [
+          -1.2,
+          1.9,
+          3.0
+        ],
+        "lookFrom": [
+          0.0,
+          1.8,
+          -2.0
+        ],
+        "lookTo": [
+          0.4,
+          1.9,
+          -2.0
+        ]
+      },
+      "t1": 47.247
+    },
+    {
+      "id": "s19_xray_fuselage_breathes",
+      "t0": 47.247,
+      "set": "cutawayLab",
+      "lighting": "cinema-cutaway",
+      "state": {
+        "mode": "xray_pressure"
+      },
+      "actors": [],
+      "camera": {
+        "move": "pushIn",
+        "lens": 34,
+        "from": [
+          0.0,
+          1.95,
+          6.2
+        ],
+        "to": [
+          0.0,
+          1.95,
+          5.0
+        ],
+        "lookFrom": [
+          0.0,
+          1.95,
+          0.0
+        ],
+        "lookTo": [
+          0.0,
+          1.95,
+          0.0
+        ]
+      },
+      "t1": 50.334
+    },
+    {
+      "id": "s20_xray_90deg_stress_hotspot",
+      "t0": 50.334,
+      "set": "cutawayLab",
+      "lighting": "cinema-cutaway",
+      "state": {
+        "mode": "xray_pressure"
+      },
+      "actors": [],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.15,
+        "lensFrom": 38,
+        "lensTo": 52,
+        "from": [
+          0.6,
+          2.4,
+          4.4
+        ],
+        "to": [
+          0.9,
+          2.65,
+          3.1
+        ],
+        "lookFrom": [
+          0.85,
+          2.65,
+          0.1
+        ],
+        "lookTo": [
+          0.9,
+          2.7,
+          0.1
+        ]
+      },
+      "t1": 53.279
+    },
+    {
+      "id": "s21_xray_silent_fatigue_crack",
+      "t0": 53.279,
+      "set": "cutawayLab",
+      "lighting": "chamber-alert",
+      "transitionIn": "flashCut",
+      "flashColor": "#ff3b30",
+      "state": {
+        "mode": "xray_crack"
+      },
+      "actors": [],
+      "camera": {
+        "move": "pushIn",
+        "lens": 30,
+        "from": [
+          0.0,
+          2.35,
+          7.6
+        ],
+        "to": [
+          0.25,
+          2.45,
+          6.2
+        ],
+        "lookFrom": [
+          0.0,
+          2.3,
+          0.1
+        ],
+        "lookTo": [
+          0.25,
+          2.35,
+          0.1
+        ],
+        "handheld": true,
+        "handheldAmp": 0.04
+      },
+      "t1": 56.055
+    },
+    {
+      "id": "s22_xray_oval_smooth_flow",
+      "t0": 56.055,
+      "set": "cutawayLab",
+      "lighting": "cinema-cutaway",
+      "transitionIn": "flashCut",
+      "flashColor": "#52ffda",
+      "state": {
+        "mode": "xray_oval"
+      },
+      "actors": [],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 30,
+        "from": [
+          0.0,
+          2.25,
+          6.6
+        ],
+        "to": [
+          0.0,
+          2.25,
+          7.8
+        ],
+        "lookFrom": [
+          0.0,
+          2.25,
+          0.0
+        ],
+        "lookTo": [
+          0.0,
+          2.25,
+          0.0
+        ]
+      },
+      "t1": 60.186
+    },
+    {
+      "id": "s23_hangar_oval_redesign_hero",
+      "t0": 60.186,
+      "set": "hangar",
+      "lighting": "cinema-sunset",
+      "state": {
+        "mode": "oval_redesign"
+      },
+      "actors": [
+        {
+          "id": "eng",
+          "pos": [
+            0.8,
+            0,
+            0.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0,
+          "prop": "wrench"
+        },
+        {
+          "id": "pilot",
+          "pos": [
+            -1.2,
+            0,
+            1.0
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "flat",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 32,
+        "from": [
+          0.4,
+          2.1,
+          6.2
+        ],
+        "to": [
+          0.2,
+          2.1,
+          4.8
+        ],
+        "lookFrom": [
+          0.2,
+          1.9,
+          -1.2
+        ],
+        "lookTo": [
+          0.2,
+          2.0,
+          -1.4
+        ]
+      },
+      "t1": 62.431
+    },
+    {
+      "id": "s24_golden_sunset_finale_jet",
+      "t0": 62.431,
+      "set": "skyFlight",
+      "lighting": "cinema-sunset",
+      "transitionIn": "dissolve",
+      "dissolveFrames": 8,
+      "state": {
+        "phase": "sunset_oval"
+      },
+      "actors": [],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 28,
+        "from": [
+          1.8,
+          2.0,
+          3.8
+        ],
+        "to": [
+          3.8,
+          2.8,
+          7.6
+        ],
+        "lookFrom": [
+          0.0,
+          1.8,
+          -2.0
+        ],
+        "lookTo": [
+          -0.4,
+          1.9,
+          -2.2
+        ]
+      },
+      "t1": 65.981
+    }
+  ],
+  "captions": [
+    {
+      "w": "Chàng kỹ sư",
+      "t0": 0.094,
+      "t1": 0.87
+    },
+    {
+      "w": "trẻ chỉ thẳng",
+      "t0": 0.75,
+      "t1": 1.481
+    },
+    {
+      "w": "vào cửa sổ",
+      "t0": 1.361,
+      "t1": 1.993
+    },
+    {
+      "w": "vuông của chiếc",
+      "t0": 1.873,
+      "t1": 2.526
+    },
+    {
+      "w": "máy bay hiện",
+      "t0": 2.406,
+      "t1": 3.104
+    },
+    {
+      "w": "đại nhất thế",
+      "t0": 2.984,
+      "t1": 3.604
+    },
+    {
+      "w": "giới",
+      "t0": 3.484,
+      "t1": 3.948
+    },
+    {
+      "w": "Cậu phán một",
+      "t0": 4.571,
+      "t1": 5.313
+    },
+    {
+      "w": "câu cất cánh",
+      "t0": 5.193,
+      "t1": 6.19
+    },
+    {
+      "w": "là nổ tung",
+      "t0": 6.07,
+      "t1": 6.791,
+      "emphasis": true
+    },
+    {
+      "w": "Chuyện là",
+      "t0": 7.513,
+      "t1": 8.023
+    },
+    {
+      "w": "năm 1952 hãng",
+      "t0": 7.903,
+      "t1": 9.767,
+      "emphasis": true
+    },
+    {
+      "w": "máy bay Anh",
+      "t0": 9.647,
+      "t1": 10.301
+    },
+    {
+      "w": "muốn khoang",
+      "t0": 10.181,
+      "t1": 10.657
+    },
+    {
+      "w": "khách sang như",
+      "t0": 10.537,
+      "t1": 11.268
+    },
+    {
+      "w": "phòng khách nên",
+      "t0": 11.148,
+      "t1": 11.912,
+      "emphasis": true
+    },
+    {
+      "w": "thiết kế cửa",
+      "t0": 11.792,
+      "t1": 12.434
+    },
+    {
+      "w": "sổ vuông thật",
+      "t0": 12.314,
+      "t1": 13.002
+    },
+    {
+      "w": "rộng",
+      "t0": 12.882,
+      "t1": 13.29
+    },
+    {
+      "w": "Nghe cậu phản",
+      "t0": 14.005,
+      "t1": 14.781
+    },
+    {
+      "w": "đối sếp lớn",
+      "t0": 14.661,
+      "t1": 15.67
+    },
+    {
+      "w": "cười khẩy Cậu",
+      "t0": 15.55,
+      "t1": 16.526
+    },
+    {
+      "w": "định biến máy",
+      "t0": 16.406,
+      "t1": 17.026
+    },
+    {
+      "w": "bay hạng sang",
+      "t0": 16.906,
+      "t1": 17.637
+    },
+    {
+      "w": "thành tàu ngầm",
+      "t0": 17.517,
+      "t1": 18.204,
+      "emphasis": true
+    },
+    {
+      "w": "cửa tròn à",
+      "t0": 18.084,
+      "t1": 18.793
+    },
+    {
+      "w": "Họ đẩy cậu",
+      "t0": 19.524,
+      "t1": 20.333
+    },
+    {
+      "w": "xuống kho hồ",
+      "t0": 20.213,
+      "t1": 20.836
+    },
+    {
+      "w": "sơ",
+      "t0": 20.836,
+      "t1": 21.289
+    },
+    {
+      "w": "Chuyến bay đầu",
+      "t0": 21.912,
+      "t1": 22.565
+    },
+    {
+      "w": "tiên cất cánh",
+      "t0": 22.445,
+      "t1": 23.21
+    },
+    {
+      "w": "êm ru phá",
+      "t0": 23.09,
+      "t1": 23.965
+    },
+    {
+      "w": "mọi kỷ lục",
+      "t0": 23.845,
+      "t1": 24.498
+    },
+    {
+      "w": "tốc độ báo",
+      "t0": 24.378,
+      "t1": 25.277
+    },
+    {
+      "w": "chí tung hô",
+      "t0": 25.157,
+      "t1": 25.866
+    },
+    {
+      "w": "đây là nữ",
+      "t0": 25.746,
+      "t1": 26.299
+    },
+    {
+      "w": "hoàng bầu trời",
+      "t0": 26.179,
+      "t1": 26.932
+    },
+    {
+      "w": "Nhưng chưa đầy",
+      "t0": 27.667,
+      "t1": 28.443
+    },
+    {
+      "w": "hai năm sau",
+      "t0": 28.323,
+      "t1": 29.145
+    },
+    {
+      "w": "điều kinh hoàng",
+      "t0": 29.145,
+      "t1": 29.944
+    },
+    {
+      "w": "xảy ra",
+      "t0": 29.824,
+      "t1": 30.41
+    },
+    {
+      "w": "Hai chiếc máy",
+      "t0": 31.032,
+      "t1": 31.697
+    },
+    {
+      "w": "bay đang bay",
+      "t0": 31.577,
+      "t1": 32.208
+    },
+    {
+      "w": "giữa trời quang",
+      "t0": 32.088,
+      "t1": 32.83
+    },
+    {
+      "w": "đột ngột xé",
+      "t0": 32.71,
+      "t1": 33.331
+    },
+    {
+      "w": "toạc làm đôi",
+      "t0": 33.211,
+      "t1": 33.953
+    },
+    {
+      "w": "rồi rơi xuống",
+      "t0": 33.833,
+      "t1": 34.531
+    },
+    {
+      "w": "biển không hề",
+      "t0": 34.411,
+      "t1": 35.409
+    },
+    {
+      "w": "có bão hay",
+      "t0": 35.289,
+      "t1": 35.843
+    },
+    {
+      "w": "bom đạn",
+      "t0": 35.723,
+      "t1": 36.353
+    },
+    {
+      "w": "Thật ra thì",
+      "t0": 37.077,
+      "t1": 37.888
+    },
+    {
+      "w": "thử kéo đứt",
+      "t0": 37.888,
+      "t1": 38.586
+    },
+    {
+      "w": "một tờ giấy",
+      "t0": 38.466,
+      "t1": 39.153,
+      "emphasis": true
+    },
+    {
+      "w": "phẳng xem rất",
+      "t0": 39.033,
+      "t1": 40.008
+    },
+    {
+      "w": "khó",
+      "t0": 39.888,
+      "t1": 40.42
+    },
+    {
+      "w": "Nhưng chỉ cần",
+      "t0": 41.042,
+      "t1": 41.762
+    },
+    {
+      "w": "khía một góc",
+      "t0": 41.642,
+      "t1": 42.284
+    },
+    {
+      "w": "nhọn nhỏ xíu",
+      "t0": 42.164,
+      "t1": 43.109
+    },
+    {
+      "w": "kéo nhẹ là",
+      "t0": 43.109,
+      "t1": 43.818
+    },
+    {
+      "w": "rách toạc ngay",
+      "t0": 43.698,
+      "t1": 44.385,
+      "emphasis": true
+    },
+    {
+      "w": "lập tức",
+      "t0": 44.265,
+      "t1": 44.741
+    },
+    {
+      "w": "Ở độ cao",
+      "t0": 45.469,
+      "t1": 46.122
+    },
+    {
+      "w": "mười nghìn mét",
+      "t0": 46.002,
+      "t1": 46.714,
+      "emphasis": true
+    },
+    {
+      "w": "thân máy bay",
+      "t0": 46.714,
+      "t1": 47.367
+    },
+    {
+      "w": "phồng lên rồi",
+      "t0": 47.247,
+      "t1": 47.989
+    },
+    {
+      "w": "xẹp xuống theo",
+      "t0": 47.869,
+      "t1": 48.601
+    },
+    {
+      "w": "áp suất sau",
+      "t0": 48.481,
+      "t1": 49.079
+    },
+    {
+      "w": "mỗi chuyến bay",
+      "t0": 48.959,
+      "t1": 49.712
+    },
+    {
+      "w": "Bốn góc vuông",
+      "t0": 50.334,
+      "t1": 51.087
+    },
+    {
+      "w": "chín mươi độ",
+      "t0": 50.967,
+      "t1": 51.532,
+      "emphasis": true
+    },
+    {
+      "w": "gom toàn bộ",
+      "t0": 51.412,
+      "t1": 52.099
+    },
+    {
+      "w": "lực căng vào",
+      "t0": 51.979,
+      "t1": 52.61
+    },
+    {
+      "w": "đúng một điểm",
+      "t0": 52.49,
+      "t1": 53.279
+    },
+    {
+      "w": "tạo vết nứt",
+      "t0": 53.279,
+      "t1": 53.988,
+      "emphasis": true
+    },
+    {
+      "w": "âm thầm cho",
+      "t0": 53.868,
+      "t1": 54.544
+    },
+    {
+      "w": "tới lúc vỡ",
+      "t0": 54.424,
+      "t1": 55.055
+    },
+    {
+      "w": "tung",
+      "t0": 54.935,
+      "t1": 55.333
+    },
+    {
+      "w": "Khi bo tròn",
+      "t0": 56.055,
+      "t1": 56.819,
+      "emphasis": true
+    },
+    {
+      "w": "cửa sổ lực",
+      "t0": 56.699,
+      "t1": 57.731
+    },
+    {
+      "w": "chạy mượt vòng",
+      "t0": 57.611,
+      "t1": 58.287
+    },
+    {
+      "w": "quanh không còn",
+      "t0": 58.167,
+      "t1": 58.886
+    },
+    {
+      "w": "chỗ tụ lại",
+      "t0": 58.766,
+      "t1": 59.565
+    },
+    {
+      "w": "Và từ năm 1954",
+      "t0": 60.186,
+      "t1": 62.007,
+      "emphasis": true
+    },
+    {
+      "w": "đến nay không",
+      "t0": 61.887,
+      "t1": 62.74
+    },
+    {
+      "w": "một chiếc máy",
+      "t0": 62.62,
+      "t1": 63.173
+    },
+    {
+      "w": "bay chở khách",
+      "t0": 63.053,
+      "t1": 63.685
+    },
+    {
+      "w": "nào còn dám",
+      "t0": 63.565,
+      "t1": 64.286
+    },
+    {
+      "w": "làm cửa sổ",
+      "t0": 64.166,
+      "t1": 64.841
+    },
+    {
+      "w": "vuông nữa",
+      "t0": 64.721,
+      "t1": 65.371
+    }
+  ],
+  "quizzes": [],
+  "stamps": [
+    {
+      "text": "NỔ TUNG!",
+      "t0": 5.76,
+      "t1": 6.96,
+      "cx": 540,
+      "cy": 380,
+      "rotDeg": -7
+    },
+    {
+      "text": "1952",
+      "t0": 7.513,
+      "t1": 8.813,
+      "cx": 540,
+      "cy": 360,
+      "rotDeg": 0
+    },
+    {
+      "text": "10.000 MÉT",
+      "t0": 45.569,
+      "t1": 46.869,
+      "cx": 540,
+      "cy": 360,
+      "rotDeg": 0
+    },
+    {
+      "text": "TỪ 1954 ĐẾN NAY",
+      "t0": 60.186,
+      "t1": 61.786,
+      "cx": 540,
+      "cy": 370,
+      "rotDeg": -3
+    }
+  ],
+  "endIris": {
+    "start": 65.331,
+    "end": 65.981,
+    "cx": 540,
+    "cy": 880
+  },
+  "qaTimes": [
+    0.74,
+    3.57,
+    12.17,
+    15.86,
+    20.85,
+    22.79,
+    26.31,
+    33.36,
+    42.03,
+    54.67,
+    58.12,
+    64.78
+  ]
+}

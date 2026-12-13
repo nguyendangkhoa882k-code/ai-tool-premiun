@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { getFaceTexture } from './faces.js';
 import { evaluateRig } from './poses.js';
 import { clamp, hashString } from '../prng.js';
+import { createGroundBlobShadow } from '../fx/fx.js';
 
 const INK_COLOR = '#231a17';
 
@@ -126,6 +127,62 @@ function makeBodyTexture(spec) {
     ctx.closePath();
     ctx.fillStyle = 'rgba(0,0,0,0.08)';
     ctx.fill();
+    ctx.stroke();
+  } else if (spec.outfit === 'suit-tie') {
+    // Executive blazer lapels + crisp red/gold tie
+    ctx.fillStyle = spec.tieColor || '#c9332b';
+    ctx.beginPath();
+    ctx.moveTo(S * 0.46, S * 0.22);
+    ctx.lineTo(S * 0.54, S * 0.22);
+    ctx.lineTo(S * 0.56, S * 0.66);
+    ctx.lineTo(S * 0.50, S * 0.78);
+    ctx.lineTo(S * 0.44, S * 0.66);
+    ctx.closePath();
+    ctx.fill();
+    ctx.lineWidth = 8;
+    ctx.stroke();
+    // Suit lapels + gold pocket square
+    ctx.beginPath();
+    ctx.moveTo(S * 0.34, S * 0.10); ctx.lineTo(S * 0.43, S * 0.46); ctx.lineTo(S * 0.28, S * 0.34);
+    ctx.moveTo(S * 0.66, S * 0.10); ctx.lineTo(S * 0.57, S * 0.46); ctx.lineTo(S * 0.72, S * 0.34);
+    ctx.stroke();
+    ctx.fillStyle = '#ffd84a';
+    ctx.fillRect(S * 0.64, S * 0.48, S * 0.12, S * 0.05);
+  } else if (spec.outfit === 'engineer') {
+    // Suspenders + ruler/pen breast pocket (classic Rick's Clips engineer!)
+    ctx.fillStyle = '#4a3525';
+    ctx.fillRect(S * 0.32, S * 0.12, S * 0.07, S * 0.80);
+    ctx.fillRect(S * 0.61, S * 0.12, S * 0.07, S * 0.80);
+    ctx.lineWidth = 7;
+    ctx.strokeRect(S * 0.32, S * 0.12, S * 0.07, S * 0.80);
+    ctx.strokeRect(S * 0.61, S * 0.12, S * 0.07, S * 0.80);
+    // Brass suspender buttons + ruler sticking out of pocket
+    ctx.fillStyle = '#ffd644';
+    ctx.beginPath();
+    ctx.arc(S * 0.355, S * 0.64, 14, 0, Math.PI * 2);
+    ctx.arc(S * 0.645, S * 0.64, 14, 0, Math.PI * 2);
+    ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#f5c542';
+    ctx.fillRect(S * 0.62, S * 0.28, S * 0.06, S * 0.18);
+  } else if (spec.outfit === 'pilot') {
+    // Captain double-breasted coat + gold wing emblem
+    ctx.fillStyle = '#ffd644';
+    ctx.fillRect(S * 0.24, S * 0.30, S * 0.18, S * 0.05);
+    ctx.fillRect(S * 0.58, S * 0.30, S * 0.18, S * 0.05);
+    ctx.lineWidth = 8;
+    for (const by of [0.46, 0.62, 0.78]) {
+      for (const bx of [0.42, 0.58]) {
+        ctx.beginPath(); ctx.arc(S * bx, S * by, 10, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      }
+    }
+  } else if (spec.outfit === 'lab-coat') {
+    // Crisp white lab coat opening + dark inner shirt + pocket pen
+    ctx.fillStyle = '#2d3a4f';
+    ctx.fillRect(S * 0.43, S * 0.22, S * 0.14, S * 0.72);
+    ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.moveTo(S * 0.43, S * 0.22); ctx.lineTo(S * 0.43, S * 0.94);
+    ctx.moveTo(S * 0.57, S * 0.22); ctx.lineTo(S * 0.57, S * 0.94);
     ctx.stroke();
   } else {
     // Jacket buttons & pocket
@@ -305,6 +362,76 @@ function buildHairGroup(hairType) {
   return g;
 }
 
+// Built-in 2D head-locked hats (always sit cleanly above eyebrows, move/tilt seamlessly with headGroup!)
+function buildHatGroup(hatType) {
+  const g = new THREE.Group();
+  if (!hatType) return g;
+  const inkMat = new THREE.MeshBasicMaterial({ color: INK_COLOR, side: THREE.DoubleSide });
+  const addShape = (shape, fillHex, zOff = 0) => {
+    const geo = new THREE.ShapeGeometry(shape, 20);
+    const out = new THREE.Mesh(geo, inkMat);
+    out.scale.set(1.07, 1.09, 1);
+    out.position.z = zOff - 0.002;
+    const fill = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: fillHex, side: THREE.DoubleSide }));
+    fill.position.z = zOff;
+    g.add(out, fill);
+  };
+
+  if (hatType === 'top-hat') {
+    const brim = new THREE.Shape();
+    brim.absellipse(0, 0.26, 0.40, 0.065, 0, Math.PI * 2, false, 0);
+    addShape(brim, '#272b36', 0.002);
+    const cyl = new THREE.Shape();
+    cyl.moveTo(-0.24, 0.26); cyl.lineTo(-0.27, 0.64); cyl.lineTo(0.27, 0.64); cyl.lineTo(0.24, 0.26); cyl.closePath();
+    addShape(cyl, '#272b36', 0.004);
+    const band = new THREE.Shape();
+    band.moveTo(-0.245, 0.28); band.lineTo(-0.25, 0.36); band.lineTo(0.25, 0.36); band.lineTo(0.245, 0.28); band.closePath();
+    addShape(band, '#d93d32', 0.006);
+  } else if (hatType === 'engineer-cap') {
+    const dome = new THREE.Shape();
+    dome.moveTo(-0.30, 0.22); dome.bezierCurveTo(-0.32, 0.46, 0.32, 0.46, 0.30, 0.22); dome.closePath();
+    addShape(dome, '#3a6ea5', 0.002);
+    const visor = new THREE.Shape();
+    visor.moveTo(-0.26, 0.22); visor.quadraticCurveTo(0.08, 0.17, 0.40, 0.22); visor.quadraticCurveTo(0.16, 0.29, -0.26, 0.25); visor.closePath();
+    addShape(visor, '#1e3c5e', 0.005);
+    const stripe = new THREE.Shape();
+    stripe.moveTo(-0.06, 0.24); stripe.lineTo(-0.04, 0.41); stripe.lineTo(0.04, 0.41); stripe.lineTo(0.06, 0.24); stripe.closePath();
+    addShape(stripe, '#e8f1fa', 0.004);
+  } else if (hatType === 'hard-hat') {
+    const dome = new THREE.Shape();
+    dome.moveTo(-0.32, 0.22); dome.bezierCurveTo(-0.33, 0.50, 0.33, 0.50, 0.32, 0.22); dome.closePath();
+    addShape(dome, '#f5c211', 0.002);
+    const brim = new THREE.Shape();
+    brim.absellipse(0.04, 0.22, 0.38, 0.055, 0, Math.PI * 2, false, 0);
+    addShape(brim, '#e5a50a', 0.005);
+  } else if (hatType === 'pilot-cap') {
+    const crown = new THREE.Shape();
+    crown.moveTo(-0.28, 0.24); crown.lineTo(-0.35, 0.44); crown.quadraticCurveTo(0, 0.50, 0.35, 0.44); crown.lineTo(0.28, 0.24); crown.closePath();
+    addShape(crown, '#1d2d44', 0.002);
+    const visor = new THREE.Shape();
+    visor.absellipse(0, 0.22, 0.32, 0.055, 0, Math.PI * 2, false, 0);
+    addShape(visor, '#11161f', 0.005);
+    const badge = new THREE.Shape();
+    badge.absellipse(0, 0.34, 0.09, 0.055, 0, Math.PI * 2, false, 0);
+    addShape(badge, '#ffd644', 0.006);
+  } else if (hatType === 'beanie-red') {
+    const dome = new THREE.Shape();
+    dome.moveTo(-0.30, 0.22); dome.bezierCurveTo(-0.31, 0.48, 0.31, 0.48, 0.30, 0.22); dome.closePath();
+    addShape(dome, '#d93848', 0.002);
+    const cuff = new THREE.Shape();
+    cuff.absellipse(0, 0.22, 0.32, 0.065, 0, Math.PI * 2, false, 0);
+    addShape(cuff, '#f05464', 0.005);
+    const pom = new THREE.Shape();
+    pom.absellipse(0, 0.47, 0.09, 0.09, 0, Math.PI * 2, false, 0);
+    addShape(pom, '#fff2d6', 0.006);
+  } else if (hatType === 'crown') {
+    const cr = new THREE.Shape();
+    cr.moveTo(-0.26, 0.24); cr.lineTo(-0.28, 0.50); cr.lineTo(-0.12, 0.37); cr.lineTo(0, 0.55); cr.lineTo(0.12, 0.37); cr.lineTo(0.28, 0.50); cr.lineTo(0.26, 0.24); cr.closePath();
+    addShape(cr, '#ffd644', 0.004);
+  }
+  return g;
+}
+
 // Create a small held prop attached to the character's right hand
 function buildHeldProp(propType) {
   const g = new THREE.Group();
@@ -356,6 +483,46 @@ function buildHeldProp(propType) {
     const t2 = new THREE.Mesh(new THREE.PlaneGeometry(0.045, 0.026), goldMat);
     t2.position.set(0.040, -0.06, 0.002);
     g.add(outline, fill, t1, t2);
+  } else if (propType === 'newspaper') {
+    // Classic Rick's Clips front-page newspaper held up to camera!
+    const c = document.createElement('canvas');
+    c.width = 256; c.height = 320;
+    const ctx = c.getContext('2d');
+    ctx.fillStyle = '#f5ebd6'; ctx.fillRect(0, 0, 256, 320);
+    ctx.strokeStyle = '#231a17'; ctx.lineWidth = 10; ctx.strokeRect(6, 6, 244, 308);
+    ctx.fillStyle = '#231a17'; ctx.textAlign = 'center';
+    ctx.font = '800 22px "BeVietnamPro", sans-serif';
+    ctx.fillText('TIN HÀNG KHÔNG', 128, 42);
+    ctx.fillRect(20, 56, 216, 4);
+    ctx.fillStyle = '#b82520';
+    ctx.font = '900 32px "BeVietnamPro", sans-serif';
+    ctx.fillText('NỮ HOÀNG', 128, 102);
+    ctx.fillText('BẦU TRỜI!', 128, 140);
+    ctx.fillStyle = '#3d5a80'; ctx.fillRect(28, 162, 200, 96);
+    ctx.fillStyle = '#ffffff'; ctx.fillRect(58, 196, 140, 26);
+    ctx.fillStyle = '#555'; ctx.fillRect(28, 272, 200, 10); ctx.fillRect(28, 290, 150, 10);
+    const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+    const page = new THREE.Mesh(new THREE.PlaneGeometry(0.42, 0.52), new THREE.MeshBasicMaterial({ map: tex, side: THREE.DoubleSide }));
+    page.position.set(0.06, 0.14, 0.01);
+    g.add(page);
+  } else if (propType === 'blueprint') {
+    const roll = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.045, 0.045, 0.42, 10),
+      new THREE.MeshStandardMaterial({ color: '#2b6cb0', roughness: 0.7 })
+    );
+    roll.rotation.z = 0.65;
+    roll.position.set(0.06, 0.10, 0.01);
+    g.add(roll);
+  } else if (propType === 'wrench') {
+    const bar = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.34, 0.03), new THREE.MeshStandardMaterial({ color: '#9aa5b4', metalness: 0.7, roughness: 0.3 }));
+    bar.position.y = 0.12;
+    const jaw = new THREE.Mesh(new THREE.TorusGeometry(0.065, 0.024, 8, 12, Math.PI * 1.45), new THREE.MeshStandardMaterial({ color: '#9aa5b4', metalness: 0.7, roughness: 0.3 }));
+    jaw.position.y = 0.30;
+    g.add(bar, jaw);
+  } else if (propType === 'coffee-cup') {
+    const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.045, 0.11, 12), new THREE.MeshStandardMaterial({ color: '#f7f5f0', roughness: 0.5 }));
+    cup.position.set(0.02, 0.06, 0.01);
+    g.add(cup);
   } else if (propType === 'ticket') {
     // Flashy red-gold "VIP SHORTCUT" ticket held by Tùng
     const back = new THREE.Mesh(new THREE.PlaneGeometry(0.24, 0.14), inkMat);
@@ -472,12 +639,20 @@ export class StickmanCharacter {
     this.faceMesh.position.set(0, -0.01, 0.012);
     this.faceMesh.renderOrder = 3;
 
-    // Hair sits above face
+    // Hair sits above face; optional 2D hat locks cleanly atop headGroup!
     this.hairGroup = buildHairGroup(spec.hair || 'tuft-brown');
     this.hairGroup.position.set(0, 0, 0.016);
     this.hairGroup.traverse(o => { if (o.isMesh) o.renderOrder = 4; });
 
-    this.headGroup.add(this.headOutline, this.headFill, this.headShadow, this.faceMesh, this.hairGroup);
+    this.hatGroup = buildHatGroup(spec.hat || null);
+    this.hatGroup.position.set(0, 0, 0.020);
+    this.hatGroup.traverse(o => { if (o.isMesh) o.renderOrder = 5; });
+
+    this.headGroup.add(this.headOutline, this.headFill, this.headShadow, this.faceMesh, this.hairGroup, this.hatGroup);
+
+    // Automatic soft ground contact shadow under every Stickman's feet
+    this.groundShadow = createGroundBlobShadow({ radiusX: 0.48, radiusZ: 0.22, opacity: 0.34 });
+    this.root.add(this.groundShadow);
 
     // ---- LIMBS GROUP (attached inside bodyGroup so arms/legs stay seamlessly locked to tilted/squashed torso!) ----
     this.limbsGroup = new THREE.Group();
@@ -586,6 +761,9 @@ export class StickmanCharacter {
         this.feet[name].position.set(p2[0] + dir * 0.035, p2[1], 0.002);
       }
     }
+
+    // Ground contact shadow toggle (disable for airborne/sitting high props)
+    if (this.groundShadow) this.groundShadow.visible = !actorSpec.noShadow;
 
     // Held prop
     this.setHeldProp(actorSpec.prop || null);

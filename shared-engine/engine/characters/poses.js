@@ -111,6 +111,95 @@ export const POSES = {
     leftLeg: [-0.11, 0.64, -0.18, 0.32, -0.22, 0.03],
     rightLeg: [0.11, 0.64, 0.18, 0.32, 0.22, 0.03],
   },
+  // ---- CINEMA ACTING & DYNAMIC POSES ----
+  walk: {
+    bodyOffset: [0, 0.01],
+    bodyTilt: 0.05,
+    squash: 1.01,
+    headOffset: [0.02, 0.01],
+    headTilt: -0.02,
+    leftArm: [-0.24, 1.14, -0.38, 0.92, -0.42, 0.74],
+    rightArm: [0.24, 1.14, 0.38, 0.92, 0.42, 0.74],
+    leftLeg: [-0.11, 0.64, -0.18, 0.34, -0.22, 0.04],
+    rightLeg: [0.11, 0.64, 0.18, 0.34, 0.22, 0.04],
+  },
+  run: {
+    bodyOffset: [0.04, 0.03],
+    bodyTilt: 0.16,
+    squash: 1.05,
+    headOffset: [0.04, 0.02],
+    headTilt: -0.08,
+    leftArm: [-0.24, 1.14, -0.46, 1.04, -0.28, 1.24],
+    rightArm: [0.24, 1.14, 0.48, 0.96, 0.56, 0.80],
+    leftLeg: [-0.11, 0.64, -0.24, 0.38, -0.34, 0.10],
+    rightLeg: [0.11, 0.64, 0.26, 0.36, 0.34, 0.06],
+  },
+  laugh: {
+    bodyOffset: [-0.03, 0.02],
+    bodyTilt: -0.14,
+    squash: 1.04,
+    headOffset: [-0.03, 0.04],
+    headTilt: 0.18,
+    leftArm: [-0.24, 1.14, -0.44, 0.98, -0.18, 0.86],
+    rightArm: [0.24, 1.14, 0.46, 1.02, 0.18, 0.88],
+    leftLeg: [-0.11, 0.64, -0.16, 0.32, -0.20, 0.03],
+    rightLeg: [0.11, 0.64, 0.16, 0.32, 0.20, 0.03],
+  },
+  sit: {
+    bodyOffset: [0, -0.18],
+    bodyTilt: -0.03,
+    squash: 0.96,
+    headOffset: [0, 0],
+    headTilt: 0.02,
+    leftArm: [-0.24, 1.12, -0.38, 0.92, -0.22, 0.80],
+    rightArm: [0.24, 1.12, 0.38, 0.94, 0.24, 0.84],
+    leftLeg: [-0.11, 0.64, -0.26, 0.58, -0.24, 0.22],
+    rightLeg: [0.11, 0.64, 0.26, 0.58, 0.24, 0.22],
+  },
+  'crouch-inspect': {
+    bodyOffset: [0.06, -0.18],
+    bodyTilt: 0.18,
+    squash: 0.94,
+    headOffset: [0.06, -0.04],
+    headTilt: -0.14,
+    leftArm: [-0.24, 1.10, -0.38, 0.88, -0.14, 0.68],
+    rightArm: [0.24, 1.10, 0.50, 1.02, 0.68, 0.96],
+    leftLeg: [-0.11, 0.64, -0.24, 0.42, -0.18, 0.18],
+    rightLeg: [0.11, 0.64, 0.24, 0.44, 0.22, 0.18],
+  },
+  'pull-rip': {
+    bodyOffset: [0, 0.01],
+    bodyTilt: 0.02,
+    squash: 1.03,
+    headOffset: [0, -0.01],
+    headTilt: -0.04,
+    leftArm: [-0.24, 1.14, -0.46, 1.12, -0.56, 1.16],
+    rightArm: [0.24, 1.14, 0.46, 1.12, 0.56, 1.16],
+    leftLeg: [-0.11, 0.64, -0.18, 0.32, -0.22, 0.03],
+    rightLeg: [0.11, 0.64, 0.18, 0.32, 0.22, 0.03],
+  },
+  'shrug-dismiss': {
+    bodyOffset: [0, 0.01],
+    bodyTilt: -0.06,
+    squash: 1.02,
+    headOffset: [-0.01, 0.02],
+    headTilt: 0.12,
+    leftArm: [-0.24, 1.14, -0.48, 1.08, -0.58, 1.24],
+    rightArm: [0.24, 1.14, 0.48, 1.08, 0.60, 1.26],
+    leftLeg: [-0.11, 0.64, -0.14, 0.32, -0.16, 0.03],
+    rightLeg: [0.11, 0.64, 0.16, 0.32, 0.18, 0.03],
+  },
+  'panic-brace': {
+    bodyOffset: [0, -0.04],
+    bodyTilt: -0.08,
+    squash: 0.96,
+    headOffset: [0, -0.02],
+    headTilt: -0.10,
+    leftArm: [-0.24, 1.14, -0.48, 1.32, -0.30, 1.56],
+    rightArm: [0.24, 1.14, 0.48, 1.32, 0.30, 1.56],
+    leftLeg: [-0.11, 0.64, -0.22, 0.34, -0.26, 0.03],
+    rightLeg: [0.11, 0.64, 0.22, 0.34, 0.26, 0.03],
+  },
 };
 
 function lerpArr(a, b, t) {
@@ -153,10 +242,35 @@ export function evaluateRig(actorSpec, localTime, fps = 30, charSeed = 1) {
     rig = interpolatePose(poseA, poseB, u);
   }
 
-  // Idle breathing (±1.5% squash at 0.4 Hz) + subtle head bob (seeded per character)
+  // Idle breathing (±1.5% squash at 0.4 Hz) + dynamic locomotion/acting cycles!
   const breath = Math.sin(localTime * Math.PI * 2 * 0.4 + charSeed * 1.7);
   rig.squash *= 1 + breath * 0.015;
   rig.headOffset[1] += breath * 0.008;
+
+  const pName = curr.pose || 'stand';
+  if (pName === 'walk' || pName === 'run') {
+    const freq = pName === 'run' ? 4.2 : 2.3;
+    const amp = pName === 'run' ? 0.24 : 0.13;
+    const ph = localTime * Math.PI * 2 * freq + charSeed;
+    const sw = Math.sin(ph);
+    const bounce = Math.abs(Math.cos(ph)) * (pName === 'run' ? 0.075 : 0.035);
+    rig.bodyOffset[1] += bounce;
+    rig.leftLeg[4] += sw * amp;
+    rig.leftLeg[5] += Math.max(0, sw) * amp * 0.45;
+    rig.rightLeg[4] -= sw * amp;
+    rig.rightLeg[5] += Math.max(0, -sw) * amp * 0.45;
+    rig.leftArm[4] -= sw * amp * 0.85;
+    rig.rightArm[4] += sw * amp * 0.85;
+  } else if (pName === 'laugh') {
+    const ch = Math.sin(localTime * 19.0 + charSeed);
+    rig.bodyOffset[1] += Math.abs(ch) * 0.028;
+    rig.headTilt += ch * 0.07;
+    rig.squash *= 1 + ch * 0.03;
+  } else if (pName === 'pull-rip') {
+    const pull = clamp(localTime / 0.8, 0, 1);
+    rig.leftArm[4] -= pull * 0.14;
+    rig.rightArm[4] += pull * 0.14;
+  }
 
   return rig;
 }

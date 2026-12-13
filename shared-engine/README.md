@@ -24,15 +24,16 @@ Create any new 1080×1920 @ 30fps episode under `episodes/<slug>/` with **only 3
 3. `build_film.py` — import `find_phrase_t0`, `group_captions` from `shared-engine/pipeline/vo_namminh.py` (`sys.path`), read `audio/word_timings.json`, write `film.json` (`"vo": "audio/mix.wav"`, `"setModule": "./set.js"` or `"set": "testChamber"`) and `audio/sfx_events.json`.
 
 ## Built-in Vocabulary (no need to read engine source!)
-- **Poses (`poses.js`):** `stand`, `startled-wake`, `hand-on-hip`, `think-chin`, `inspect-hands`, `look-up-awe`, `point-up`, `lean-inspect`, `point-left`, `shout-with-fist-up`
+- **Poses (`poses.js`):** `stand`, `startled-wake`, `hand-on-hip`, `think-chin`, `inspect-hands`, `look-up-awe`, `point-up`, `lean-inspect`, `point-left`, `shout-with-fist-up`, **`walk`, `run`, `laugh`, `sit`, `crouch-inspect`, `pull-rip`, `shrug-dismiss`, `panic-brace`**
 - **Faces (`faces.js`):**
   - `eyes`: `dot`, `smug`, `wide`, `happy`, `squint`, `side`, `sleep`
   - `brows`: `flat`, `raised`, `angry`, `worried`, `one-up`
   - `mouth`: `line`, `smirk`, `o`, `open-shout`, `grin-teeth`, `grimace`, `talk-a`, `talk-o`
   - `extras`: `glasses`, `sunglasses`, `sweat-drop`, `blush`, `stress-lines`
-- **Held Props (`Character.js`):** `golden-key`, `arrow-key`, `ticket`, `pencil`
-- **Outfits / Hair (`cast`):** `outfit`: `hoodie` | `jacket`; `hair`: `tuft-brown` | `side-part-black`
-- **Lighting Presets (`post.js`):** `chamber-cold`, `chamber-alert`, `chamber-macro`, `canteen-spotlight`, `vault-gold`
+- **Held Props (`Character.js`):** `golden-key`, `arrow-key`, `ticket`, `pencil`, **`newspaper`, `blueprint`, `wrench`, `coffee-cup`**
+- **Outfits / Hair / Hats (`cast`):** `outfit`: `hoodie` | `jacket` | **`suit-tie` | `engineer` | `pilot` | `lab-coat`**; `hair`: `tuft-brown` | `side-part-black`; `hat`: **`top-hat` | `engineer-cap` | `hard-hat` | `pilot-cap` | `beanie-red` | `crown`**
+- **Lighting Presets (`post.js`):** `chamber-cold`, `chamber-alert`, `chamber-macro`, `canteen-spotlight`, `vault-gold`, **`cinema-sunset`, `cinema-sky`, `cinema-hangar`, `cinema-cutaway`**
+- **Cinema VFX (`@engine/fx/fx.js`):** `createGodRayMesh`, `createParticleField`, `createFloorCracks`, `createDebrisBurst`, `createImpactBurst`, **`createSmokePlume`, `createExplosionCloud`, `createStreakField`, `createPaintedClouds`, `createStressCracks`, `createGroundBlobShadow`**
 - **Camera Moves (`camera.js`):** `pushIn`, `revealPullback`, `trackWith`, `snapZoom` (`triggerAt`, `handheld`, `shakeAfter`, `shakeDecay`, `handheldAmp`, `arcDeg`, `lens`/`lensFrom`/`lensTo`)
 - **Transitions:** `cut`, `flashCut` (`flashColor`), `dissolve` (`dissolveFrames`)
 - **Overlays in `film.json`:**
@@ -40,7 +41,7 @@ Create any new 1080×1920 @ 30fps episode under `episodes/<slug>/` with **only 3
   - `stamps`: `[{ text, t0, t1, cx, cy, rotDeg }]`
   - `truthTally`: `{ t0, t1, title, rows: [{ dot, name, quote, res, ok }] }`
   - `endIris`: `{ start, end, cx, cy }`
-- **SFX (`audio/sfx_events.json`):** `boom`, `whoosh`, `tick`, `tick_low`, `quiz_beep`, `quiz_beep_urgent`, `buzzer`, `slam`, `intercom`, `metal`, `glint`, `scratch`, `fanfare`, `pop`; `music_style`: `thriller` | `curious`
+- **SFX (`audio/sfx_events.json`):** `boom`, `whoosh`, `tick`, `tick_low`, `quiz_beep`, `quiz_beep_urgent`, `buzzer`, `slam`, `intercom`, `metal`, `glint`, `scratch`, `fanfare`, `pop`, **`jet_roar`, `paper_rip`, `metal_creak`, `explosion`, `crowd_laugh`, `riser`, `glass_crack`, `camera_shutter`, `wind_gust`, `chime_reveal`**; `music_style`: `thriller` | `curious` | **`cinema`** (`clock_ticks: false` recommended for cinema narrative!)
 
 ## Commands (Two-Step Low-Token Workflow)
 ```powershell
