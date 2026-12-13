@@ -326,7 +326,7 @@ Both references follow the same **"absurd rule → broken → weird consequence 
 5. **Camera moves + transitions**: a 20 s test reel using every move and every transition type.
 6. **Captions + VO + SFX**.
 7. **Full film** from `film.json`.
-8. **QA pass:** export a contact sheet (1 frame every 0.5 s with a timestamp) and check each frame against this checklist:
+3. **QA pass & v2 Critique Agent:** export a contact sheet (1 frame every 0.5 s with a timestamp — or `out/qa.jpg` when using `shared-engine/`) and run the **Critique Agent** (`.agents/skills/critique-video/SKILL.md` / `.claude/agents/video-critic.md`) side by side with `refs/`:
    - [ ] new shot every 1.2–3.5 s; camera moving in every frame
    - [ ] faces readable at 25 % zoom, never covered by a caption
    - [ ] expression changes on key words
@@ -335,8 +335,17 @@ Both references follow the same **"absurd rule → broken → weird consequence 
    - [ ] the mechanism section has one distinct visual per clause
    - [ ] the button ties back to the hook; the final shot is wide and moving
    - [ ] captions: one word, correct timing (±1 frame), 70 % height, white with black stroke
-   - [ ] no black frames, no popping LODs, no z-fighting, no shadow acne
-   Fix everything that fails and re-export. Report what you checked.
+   - [ ] no black frames, no popping LODs, no z-fighting, no shadow acne, **no limb/prop clipping (hands or objects passing through each other)**
+   Fix everything that fails (citing exact timestamps) and re-export. Report what you checked.
+
+---
+
+## 14.5. V2 UPGRADE — RICK'S CLIPS ERA 3 LIGHTING & REALISM (from REAS v2)
+
+For Rick's Clips' newer Era 3 look (higher realism in the 3D world while keeping 2D flat ink stickmen — refs `fRiuArwaa5E`, `NpRAk-5VKlo`, `R-mWVMM-LAs`):
+- **Push 3D environmental realism further:** use higher-frequency procedural PBR roughness/bump maps (`CanvasTexture` wood grain, brushed steel, masonry, concrete noise), physically motivated key/rim/fill lighting (`PCFSoftShadowMap` 2048+, subtle volumetric god rays, realistic specular response on metal/glass), and sharper architectural prop modeling — while keeping the **2D stickman characters flat, high-contrast, and screen-space outlined** so the 2D-in-3D contrast pops immediately.
+- **15-second Demo-First Gate (for brand-new custom sets):** render a 15 s demo first, inspect with the Critique Agent against `refs/`, verify lighting contrast and zero clipping, and only then render the full film. (When producing via `shared-engine/`, follow the low-token `--qa` → inspect `out/qa.jpg` → `--render --skip-prep` loop in `shared-engine/README.md`.)
+- **Cross-tool note:** Works identically in both Antigravity and Claude Code; use multi-agent parallelism only when building a brand-new set/demo from scratch, then drop back to single-agent execution for routine episodes to conserve tokens.
 
 ---
 

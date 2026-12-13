@@ -227,7 +227,9 @@ project/
 
 ---
 
-## 9. QA checklist
+## 9. QA checklist & v2 Critique Agent (render a 15 s demo first, check side by side with `refs/`)
+
+Run the **Critique Agent** (`.agents/skills/critique-video/SKILL.md` / `.claude/agents/video-critic.md`) before final export:
 
 - [ ] The caption sits at 16–22% of the height; words appear exactly when spoken; past words are grey, the current word white bold; one blue selection box with two handles per page.
 - [ ] The mascot stays in the bottom ~27%, changes pose every ≤1.4 s, each pose matches the phrase, lip-syncs, blinks, and swaps with a 2–3-frame dissolve.

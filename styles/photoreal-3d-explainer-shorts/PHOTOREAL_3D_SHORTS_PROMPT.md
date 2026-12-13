@@ -310,9 +310,11 @@ Prefer **CC0**. **CC-BY** is fine with credit. Log every asset in `CREDITS.md` w
 | SFX | Freesound (CC0 filter), Pixabay sound effects | Check per file |
 | Music | Pixabay Music, YouTube Audio Library | Per their licences |
 
-**Pipeline:**
-1. Convert FBX/OBJ to glTF/GLB with Blender (headless `blender -b -P convert.py`) or `FBX2glTF`.
-2. Compress with `gltf-transform optimize --compress draco --texture-compress ktx2`.
+**Pipeline (v2 Mixamo-First, Zero Manual Blender Required):**
+1. **Always use pre-rigged, pre-textured characters & mocap clips** rather than hand-coding primitive box/capsule humans:
+   - Pull base characters + walking/reaching/sitting/slumping animations from **Mixamo** (`mixamo.com` — load via Three.js `FBXLoader` directly or convert to GLB via `FBX2glTF` / headless Blender), and pair with CC0/CC-BY textured environment props from **Poly Haven / ambientCG / Sketchfab / Poly Pizza**.
+   - Never fall back to flat procedural mannequin primitives for Zack D. Films shots — realistic walking weight and clean PBR clothing are what separate studio-grade output from AI slop.
+2. When converting FBX/OBJ to glTF/GLB, optimize with `gltf-transform optimize --compress draco --texture-compress ktx2` (or load FBX directly via `three/addons/loaders/FBXLoader.js` + `THREE.AnimationMixer` for rapid iteration).
 3. Keep textures ≤ 2K, except hero props at 4K.
 
 **Custom props with text** (price tags, letters, signs, screens) are built in code: a rounded-box/plane mesh with a `CanvasTexture`, plus a paper roughness map and a slight bend. These carry the story, so the text must be crisp, high-contrast and **spelled correctly**.
@@ -329,7 +331,9 @@ Prefer **CC0**. **CC-BY** is fine with credit. Log every asset in `CREDITS.md` w
 
 ---
 
-## 12. QA checklist (render these stills and compare side by side with the refs)
+## 12. QA checklist & v2 Critique Agent (render a 10–20 s demo first, compare side by side with `refs/`)
+
+Run the **Critique Agent** (`.agents/skills/critique-video/SKILL.md` / `.claude/agents/video-critic.md`) before rendering the full reel:
 1. Frame 0: is it already an action shot with the first caption ("You're about to buy" style), with no title card?
 2. Word count 78–95, speech ≈ 2.6–2.75 words/s; the video ends ≤ 0.9 s after the last word, or there's a deliberate silent gag of ≤ 4.5 s.
 3. Average shot ≈ 1.2 s (story mode) or 3–8 s flights (scale mode); no shot without camera motion.
@@ -341,6 +345,7 @@ Prefer **CC0**. **CC-BY** is fine with credit. Log every asset in `CREDITS.md` w
 9. Music ~12 dB under VO, SFX on every action and whip.
 10. No reference branding, no real-person likeness, and every asset listed in `CREDITS.md` with its licence.
 11. Output 1080×1920 at 29.97 fps, with audio sync checked at 3 random words (±1 frame).
+12. **Zero Clipping & Zero Unintended Combat/Collision Gate (v2 Upgrade):** On the 10–20 s demo, inspect character interactions, walking paths, and prop grabs. No limbs, bodies, or props may pass through each other, and characters must never randomly collide or trigger awkward animation loops. Fix with exact timestamped adjustments before full export.
 
 ---
 

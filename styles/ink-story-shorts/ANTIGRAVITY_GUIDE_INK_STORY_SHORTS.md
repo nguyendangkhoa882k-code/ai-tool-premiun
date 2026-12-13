@@ -1,4 +1,4 @@
-# INK STORY SHORTS: complete replication guide (for Antigravity / Gemini)
+# INK STORY SHORTS: complete replication guide (Antigravity + Claude Code)
 
 **What this file is.** The single source of truth for producing vertical story shorts that match the reference channel 1:1 in style, camera and pacing, with our own stories and characters. It was written after a full day of building, failing and fixing with the user. Every rule here exists because something went wrong without it.
 
@@ -39,14 +39,14 @@
 | Character sheets | **Nano Banana Pro** (`nano-banana-pro`, 16:9, 2K) or GPT Flare | The porter sheet was made with Nano Banana Pro from approved frames. |
 | Video | **Seedance 2.5** on kie.ai, model `bytedance/seedance-2-5`, `omni_reference_task_type: "reference"` | Draft at 480p first (`draft: true`), then finish to 1080p. |
 | 1080p finish | `bytedance/seedance-2-5-draft` with `draft_task_id` | Draft ids are valid 7 days. |
-| Narrator voice and SFX | **ElevenLabs** TTS (`eleven_multilingual_v2`) and Sound Effects | Key in `D:\B-Documents\claude brain\video-creator\.env` (`ELEVENLABS_API_KEY`). |
+| Narrator voice and SFX | **ElevenLabs** TTS (`eleven_multilingual_v2`) and Sound Effects (or Edge TTS `vi-VN-NamMinhNeural` for Vietnamese per `AGENTS.md`) | Key in workspace root `.env` (`ELEVENLABS_API_KEY`). |
 | Word timings | faster-whisper `small.en` | `pilot/T01/audio/words.py` |
 | Previs | three.js r170 + headless Chrome (puppeteer-core) | `previs/` (§8) |
 | Edit, captions, mix | ffmpeg via `tools/finish.py` | Poppins Bold is in `tools/fonts/`. |
 
-**Keys.**
-- kie.ai: `KIE_API_KEY` in `D:\B-Documents\claude brain\ink-story-shorts\.env`. Never print it.
-- ElevenLabs: see the table above.
+**Keys (portable workspace paths):**
+- kie.ai: `KIE_API_KEY` in workspace root `.env` (or `styles/ink-story-shorts/.env`). Never print it.
+- ElevenLabs: `ELEVENLABS_API_KEY` in workspace root `.env`.
 
 **Dead ends (don't retry them):**
 - **Midjourney via kie.ai** (`/api/v1/mj/generate`): every task was accepted, then failed with `successFlag 3` and no error, on v7, 8 and 8.1 at every speed. kie's MJ docs are offline (404).
@@ -90,7 +90,7 @@ So drafts must be judged hard before finishing.
 | v2 | https://youtube.com/shorts/J7AQB3W_VWY | `refs/videos/J7AQB3W_VWY.mp4` | 90.6 s | Sultan and dogs fable. 4K, blue-moon palette. |
 | v3 | https://youtube.com/shorts/4dQZZ1sYVwY | `refs/videos/4dQZZ1sYVwY.mp4` | 85.4 s | School and sea heroism story. 1080p. |
 
-**Reference folder:** `D:\B-Documents\claude brain\ink-story-shorts\antigravity_kit\`
+**Reference folder:** `styles/ink-story-shorts/antigravity_kit/`
 
 | Folder | What it is | How to use it |
 |---|---|---|
@@ -543,9 +543,14 @@ AVOID: any text, letters, signs with writing, subtitles, logos, watermarks; grey
 
 ---
 
-## 14. The QC gate (must PASS before any Seedance run and before any 1080p spend)
+## 14. The QC gate & v2 Critique / Multi-Agent Workflow (must PASS before any Seedance run and before any 1080p spend)
 
-The Claude-side agent is `ink-shot-qc` (`C:\Users\owner\.claude\agents\ink-shot-qc.md`). Antigravity runs the same procedure by hand. Don't skip a step, and don't approve anything you haven't opened at full size.
+Use the workspace Critique Agent (`.agents/skills/critique-video/SKILL.md` on Antigravity, or `.claude/agents/video-critic.md` on Claude Code). Don't skip a step, and don't approve anything you haven't opened at full size.
+
+**V2 Multi-Agent 15-Second Demo Rule:**
+- For any new story/location, start with a **15-second demo** (e.g., protagonist walking through a richly populated environment with **camera angle changes every ~3 seconds**).
+- You may spawn **multiple agents in parallel** during the initial previs + keyframe generation + QC review stage to cut wall-clock time while preserving 100% quality, then revert to single-agent execution once the look is locked to save tokens.
+- **Expect iteration on Seedance 2.5 draft 1:** If draft 1 drifts away from the crisp 2D ligne-claire ink texture (looking too 3D-rendered or washed out, as documented in `07_FAILURES_do_not_copy/`), immediately tighten the `@ImageN` style refs from `02_style_environments/` + `06_APPROVED_example_M01/` and run draft 2 before ever approving 1080p spend.
 
 ### 14.1 Before Seedance: keyframe coverage
 

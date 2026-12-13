@@ -212,9 +212,9 @@ On the downbeat:
 
 ---
 
-## 10. QA (check your own render, fix and re-render on any fail)
+## 10. QA & v2 Critique Agent (render a 10–15 s demo first, check side by side with `refs/`)
 
-Export a contact sheet (1 frame per beat) and a 4× zoom crop, then check:
+Run the **Critique Agent** (`.agents/skills/critique-video/SKILL.md` / `.claude/agents/video-critic.md`) on a contact sheet (1 frame per beat) and a 4× zoom crop, then check:
 - [ ] The pixel grid is exactly 4 px everywhere (3D, text, UI); no soft or anti-aliased edges.
 - [ ] Toon bands + Bayer dithering + palette are visible, and 1 px dark outlines are on all silhouettes.
 - [ ] The video opens at REAL SPEED with the title within beat 1, and the dive steps one notch per beat.

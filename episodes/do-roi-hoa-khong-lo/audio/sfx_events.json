@@ -1,0 +1,182 @@
+{
+  "duration": 177.981,
+  "music_style": "cinema",
+  "clock_ticks": false,
+  "quizzes": [],
+  "shot_starts": [
+    5.119,
+    10.078,
+    15.047,
+    21.119,
+    30.451,
+    41.087,
+    50.801,
+    58.132,
+    66.002,
+    75.176,
+    83.092,
+    92.176,
+    97.685,
+    109.963,
+    113.853,
+    127.952,
+    132.579,
+    140.972,
+    148.887,
+    157.095,
+    166.877
+  ],
+  "silence_ranges": [
+    [
+      113.853,
+      127.652
+    ],
+    [
+      166.477,
+      167.077
+    ]
+  ],
+  "lift_ranges": [
+    [
+      140.972,
+      161.095
+    ]
+  ],
+  "events": [
+    {
+      "at": 0.85,
+      "sfx": "slam",
+      "gain": 0.92
+    },
+    {
+      "at": 0.95,
+      "sfx": "boom",
+      "gain": 0.78
+    },
+    {
+      "at": 5.219,
+      "sfx": "boom",
+      "gain": 0.82
+    },
+    {
+      "at": 15.047,
+      "sfx": "whoosh",
+      "gain": 0.85
+    },
+    {
+      "at": 15.397,
+      "sfx": "crowd_laugh",
+      "gain": 0.72
+    },
+    {
+      "at": 21.769,
+      "sfx": "slam",
+      "gain": 0.88
+    },
+    {
+      "at": 22.469,
+      "sfx": "glass_crack",
+      "gain": 0.82
+    },
+    {
+      "at": 30.651,
+      "sfx": "pop",
+      "gain": 0.68
+    },
+    {
+      "at": 51.101,
+      "sfx": "crowd_laugh",
+      "gain": 0.65
+    },
+    {
+      "at": 58.282,
+      "sfx": "chime_reveal",
+      "gain": 0.68
+    },
+    {
+      "at": 66.202,
+      "sfx": "glint",
+      "gain": 0.62
+    },
+    {
+      "at": 75.176,
+      "sfx": "wind_gust",
+      "gain": 0.88
+    },
+    {
+      "at": 75.426,
+      "sfx": "boom",
+      "gain": 0.85
+    },
+    {
+      "at": 83.092,
+      "sfx": "metal_creak",
+      "gain": 0.9
+    },
+    {
+      "at": 90.635,
+      "sfx": "tick_low",
+      "gain": 0.88
+    },
+    {
+      "at": 92.276,
+      "sfx": "slam",
+      "gain": 0.82
+    },
+    {
+      "at": 109.963,
+      "sfx": "metal_creak",
+      "gain": 0.95
+    },
+    {
+      "at": 110.363,
+      "sfx": "riser",
+      "gain": 0.85
+    },
+    {
+      "at": 114.353,
+      "sfx": "paper_rip",
+      "gain": 0.82
+    },
+    {
+      "at": 127.952,
+      "sfx": "pop",
+      "gain": 0.92
+    },
+    {
+      "at": 140.972,
+      "sfx": "slam",
+      "gain": 1.0
+    },
+    {
+      "at": 141.072,
+      "sfx": "boom",
+      "gain": 0.95
+    },
+    {
+      "at": 148.987,
+      "sfx": "metal_creak",
+      "gain": 0.85
+    },
+    {
+      "at": 149.707,
+      "sfx": "whoosh",
+      "gain": 0.82
+    },
+    {
+      "at": 149.837,
+      "sfx": "chime_reveal",
+      "gain": 0.88
+    },
+    {
+      "at": 157.095,
+      "sfx": "fanfare",
+      "gain": 0.72
+    },
+    {
+      "at": 167.177,
+      "sfx": "crowd_laugh",
+      "gain": 0.65
+    }
+  ]
+}

@@ -288,9 +288,11 @@ Both sample scripts follow the same shape. Write every script like this:
 
 ---
 
-## 11. QA PASS (run on your own render before delivering; fix and re-render on any fail)
+## 11. QA PASS & V2 CRITIQUE AGENT (run on a 15 s demo first, then on the full render; fix on any fail)
 
-Make a contact sheet (1 frame every 2 s) and check:
+Run the **Critique Agent** (`.agents/skills/critique-video/SKILL.md` / `.claude/agents/video-critic.md`) on a contact sheet (1 frame every 2 s) side by side with `refs/`:
+- [ ] **15-second Demo-First Gate:** Before rendering a long documentary, always render a **15-second demo** (e.g., cold open + first evidence reveal), compare 1:1 against `refs/`, and fix any gap in photo authenticity, camera motion, or typography.
+- [ ] **Magnates Media / Real Photo Authenticity:** Whenever the story features real historical/business figures (e.g., CEOs, founders, public officials) or real landmarks, **source genuine public-domain / Wikimedia Commons / user-supplied archival photos** (graded to desaturated warm monochrome with paper border and pin) rather than generic synthetic portraits or placeholders. Never generate fake AI likenesses of real people; if no licensed real photo is available, use verified newspaper/memo cards or clear silhouettes.
 - [ ] The opening frame is a `YEAR_CARD` with a rolling year; the last frames are the red title, then black.
 - [ ] Every place the VO names gets a pin **on that word** (±3 frames). Every person named gets a tag or card.
 - [ ] The key phrase of each document is underlined/circled **on the spoken word**.

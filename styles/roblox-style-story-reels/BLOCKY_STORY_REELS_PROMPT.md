@@ -376,7 +376,9 @@ Each shot in `film.json` names a shot code from §7. The code gives default came
 
 ---
 
-## 13. QA checklist (render stills at these points and compare side by side with the refs)
+## 13. QA checklist & v2 Critique Agent (render a 15 s demo first, compare side by side with `refs/`)
+
+Run the **Critique Agent** (`.agents/skills/critique-video/SKILL.md` / `.claude/agents/video-critic.md`) before final export:
 
 1. Frame 0: is it `HOME_WIDE` with the sign, both sides visible, and caption "In this" with "this" yellow? (compare ref 01)
 2. Does the hook line finish by ≤ 2.2 s, and does a chant drop or world switch land by ≤ 5.0 s?
@@ -390,6 +392,7 @@ Each shot in `film.json` names a shot code from §7. The code gives default came
 10. Does the twist start by 82% of runtime, end on a face or CTA, and leave the joke unexplained?
 11. Are there no real logos or brand names, and none of the reference creator's names or chants?
 12. Is the output 1080×1920 at 30 fps, with audio in sync (check 3 random word onsets against caption swaps, within ±1 frame)?
+13. **Zero Clipping / Interpenetration Gate (v2 Upgrade — MANDATORY):** Inspect handshakes, hugs, arm swings, crowd marches, and prop handoffs frame by frame. **No two hands, limbs, torsos, or props may pass through each other.** Whenever clipping appears in the 15 s demo, log the exact timestamp (`MM:SS.f`), adjust limb pivot offsets / actor spacing (`minCenterDist >= torsoWidth + armClearance`), and re-verify before full render.
 
 ---
 

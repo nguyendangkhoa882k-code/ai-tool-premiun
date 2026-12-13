@@ -102,7 +102,10 @@ Each chapter card is preceded by **~1–2 s of black** and lives on the red grid
 - **Proportions:** a realistic adult or teen, 7–7.5 heads tall, natural shoulders and **fully articulated realistic hands** (the hands are on screen constantly in macro inserts, refs 27, 28, 56).
 - **Head:** a smooth elongated egg. Keep a **faint nose ridge, brow and chin plane**, with no eyes, no lips and no ears (or very soft ear bumps). The neck is a clean cylinder that blends into the collar.
 - **No joint seams**: it reads as one continuous moulded body.
-- **Source pipeline:** MakeHuman / MPFB2 (CC0) base mesh → in Blender headless, delete the eyes and eyebrows, apply a smooth or remesh modifier to the head and sculpt it into the egg → rig with Mixamo (or keep the MPFB rig) → export GLB with Draco. Alternatively, use a free mannequin from Sketchfab (CC0/CC-BY) and log it in `CREDITS.md`.
+- **Source pipeline (v2 Upgrade — Real Mannequin Asset Swap Gate):**
+  - **Preferred fast path:** Download a clean, anatomically proportional free mannequin / clothed base mesh from **itch.io** (e.g., stylized/realistic rigged mannequin packs) or **Sketchfab** (CC0 / CC-BY) and override its skin material with `mannequinSkin` (§4.2) while keeping real PBR fabric textures on garments. Log every download in `CREDITS.md`.
+  - **Alternative path:** MakeHuman / MPFB2 (CC0) base mesh → remove eyes/brows, remesh smooth egg head → rig with Mixamo → export GLB with Draco.
+  - **Hard rule from v2 Demo QA:** Environments (wardrobes, desks, vases, practical lamps) look great built procedurally, **but procedural primitives for the mannequin head/hands almost always look uncanny.** Always inspect the mannequin closely in a 15 s demo first; if proportions or joints look off, immediately swap in a real downloaded mannequin mesh from **itch.io** or Sketchfab before rendering the film.
 
 ### 4.2 Skin material (`MeshPhysicalMaterial`)
 ```js
@@ -380,8 +383,11 @@ project/
 
 ---
 
-## 12. QA checklist (Gemini must verify every item with rendered stills)
+## 12. QA checklist & v2 Critique Agent (render a 15 s demo first; verify every item side by side with `refs/`)
 
+Run the **Critique Agent** (`.agents/skills/critique-video/SKILL.md` / `.claude/agents/video-critic.md`) before final export:
+
+- [ ] **Mannequin Asset Gate (v2):** Inspect the mannequin silhouette, head curve, and hands at 100% zoom on the 15 s demo. If it looks awkward or primitive, swap in a rigged mannequin mesh from **itch.io** or **Sketchfab** before proceeding.
 - [ ] Every person is a glossy faceless mannequin **with crisp specular highlights and visible environment reflections** on the head.
 - [ ] Every garment shows a fabric texture at 100% zoom (weave or twill, plus folds).
 - [ ] No surface uses a flat colour without a texture (outside registers C, D and E).

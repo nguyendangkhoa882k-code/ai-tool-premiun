@@ -1,0 +1,3277 @@
+{
+  "slug": "do-roi-hoa-khong-lo",
+  "title": "Đồ Rơi Hóa Khổng Lồ",
+  "setModule": "./set.js",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 177.981,
+  "vo": "audio/mix.wav",
+  "cast": {
+    "nam": {
+      "color": "#2b7de9",
+      "outfit": "hoodie",
+      "hair": "tuft-brown"
+    },
+    "grandpa": {
+      "color": "#c97a38",
+      "outfit": "engineer",
+      "hat": "engineer-cap",
+      "defaultExtras": [
+        "glasses"
+      ]
+    },
+    "mayor": {
+      "color": "#262c3d",
+      "outfit": "suit-tie",
+      "hat": "top-hat"
+    },
+    "dad": {
+      "color": "#457d58",
+      "outfit": "jacket",
+      "hair": "side-part-black",
+      "defaultExtras": [
+        "glasses"
+      ]
+    },
+    "quan": {
+      "color": "#d63b47",
+      "outfit": "jacket",
+      "hair": "side-part-black",
+      "defaultExtras": [
+        "sunglasses"
+      ]
+    },
+    "tung": {
+      "color": "#7b52b8",
+      "outfit": "hoodie",
+      "hair": "tuft-brown"
+    },
+    "helper1": {
+      "color": "#e07b28",
+      "outfit": "engineer",
+      "hat": "hard-hat"
+    },
+    "helper2": {
+      "color": "#3d8299",
+      "outfit": "jacket",
+      "hair": "side-part-black"
+    }
+  },
+  "shots": [
+    {
+      "id": "s01_intro_lollipop",
+      "t0": 0.0,
+      "set": "townSquare",
+      "lighting": "cinema-sky",
+      "state": {
+        "mode": "intro_lollipop"
+      },
+      "actors": [
+        {
+          "id": "tung",
+          "pos": [
+            -1.35,
+            0,
+            0.45
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "nam",
+          "pos": [
+            1.35,
+            0,
+            0.55
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.85,
+        "lensFrom": 34,
+        "lensTo": 27,
+        "from": [
+          0.0,
+          2.1,
+          6.4
+        ],
+        "to": [
+          0.1,
+          2.9,
+          8.8
+        ],
+        "lookFrom": [
+          -0.2,
+          1.5,
+          -0.2
+        ],
+        "lookTo": [
+          -0.15,
+          2.35,
+          -0.6
+        ],
+        "handheld": true,
+        "handheldAmp": 0.05,
+        "shakeDecay": 0.7
+      },
+      "t1": 5.119
+    },
+    {
+      "id": "s02_drop_twice_rule",
+      "t0": 5.119,
+      "set": "townSquare",
+      "lighting": "vault-gold",
+      "transitionIn": "flashCut",
+      "flashColor": "#ffe082",
+      "state": {
+        "mode": "intro_rule_2"
+      },
+      "actors": [
+        {
+          "id": "tung",
+          "pos": [
+            -1.65,
+            0,
+            1.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "open-shout",
+              "extras": [
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "nam",
+          "pos": [
+            1.65,
+            0,
+            1.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 26,
+        "from": [
+          0.0,
+          2.4,
+          7.6
+        ],
+        "to": [
+          0.2,
+          3.6,
+          10.6
+        ],
+        "lookFrom": [
+          -0.1,
+          2.5,
+          -0.3
+        ],
+        "lookTo": [
+          0.0,
+          3.2,
+          -1.0
+        ]
+      },
+      "t1": 10.078
+    },
+    {
+      "id": "s03_mayor_drop_500k",
+      "t0": 10.078,
+      "set": "townSquare",
+      "lighting": "cinema-sky",
+      "state": {
+        "mode": "mayor_drop"
+      },
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            0.0,
+            0.55,
+            -1.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shrug-dismiss"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "nam",
+          "pos": [
+            -1.9,
+            0,
+            1.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "raised",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "tung",
+          "pos": [
+            1.9,
+            0,
+            1.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "raised",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 34,
+        "from": [
+          0.0,
+          2.4,
+          6.2
+        ],
+        "to": [
+          0.1,
+          2.2,
+          4.7
+        ],
+        "lookFrom": [
+          0.0,
+          1.9,
+          -1.0
+        ],
+        "lookTo": [
+          0.1,
+          1.95,
+          -1.0
+        ]
+      },
+      "t1": 15.047
+    },
+    {
+      "id": "s04_mayor_giant_bill",
+      "t0": 15.047,
+      "set": "townSquare",
+      "lighting": "canteen-spotlight",
+      "transitionIn": "flashCut",
+      "flashColor": "#b8f2ff",
+      "state": {
+        "mode": "mayor_giant_bill"
+      },
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            0.0,
+            0.55,
+            -1.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "o",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "nam",
+          "pos": [
+            -1.65,
+            0,
+            1.7
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "laugh"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "tung",
+          "pos": [
+            1.65,
+            0,
+            1.7
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "laugh"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 26,
+        "from": [
+          0.0,
+          2.2,
+          5.2
+        ],
+        "to": [
+          0.3,
+          3.4,
+          9.2
+        ],
+        "lookFrom": [
+          0.0,
+          2.6,
+          -2.5
+        ],
+        "lookTo": [
+          0.0,
+          3.8,
+          -5.0
+        ],
+        "handheld": true,
+        "handheldAmp": 0.04,
+        "shakeDecay": 0.75
+      },
+      "t1": 21.119
+    },
+    {
+      "id": "s05_dad_pepper_bowling",
+      "t0": 21.119,
+      "set": "dadKitchen",
+      "lighting": "vault-gold",
+      "state": {},
+      "actors": [
+        {
+          "id": "dad",
+          "pos": [
+            -1.2,
+            0,
+            -0.35
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "worried",
+              "mouth": "grimace",
+              "extras": [
+                "sweat-drop",
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "nam",
+          "pos": [
+            0.15,
+            0,
+            1.35
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "startled-wake"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "worried",
+              "mouth": "grimace",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 29,
+        "from": [
+          -0.2,
+          2.2,
+          5.0
+        ],
+        "to": [
+          0.25,
+          2.45,
+          6.8
+        ],
+        "lookFrom": [
+          0.05,
+          1.55,
+          -0.8
+        ],
+        "lookTo": [
+          0.35,
+          1.65,
+          -0.9
+        ],
+        "handheld": true,
+        "handheldAmp": 0.05,
+        "shakeDecay": 0.8
+      },
+      "t1": 30.451
+    },
+    {
+      "id": "s06_eraser_tunnel",
+      "t0": 30.451,
+      "set": "schoolAndWorkshop",
+      "lighting": "cinema-sky",
+      "state": {
+        "mode": "eraser_tunnel"
+      },
+      "actors": [
+        {
+          "id": "tung",
+          "pos": [
+            0.0,
+            0,
+            -0.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "walk"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "side",
+              "brows": "worried",
+              "mouth": "grimace",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "nam",
+          "pos": [
+            1.3,
+            0,
+            1.35
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "dot",
+              "brows": "raised",
+              "mouth": "line"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 28,
+        "from": [
+          0.3,
+          2.4,
+          8.2
+        ],
+        "to": [
+          0.2,
+          2.15,
+          6.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.75,
+          -1.0
+        ],
+        "lookTo": [
+          0.15,
+          1.7,
+          -0.8
+        ]
+      },
+      "t1": 41.087
+    },
+    {
+      "id": "s07_nam_sticky_gloves",
+      "t0": 41.087,
+      "set": "schoolAndWorkshop",
+      "lighting": "chamber-cold",
+      "state": {
+        "mode": "nam_bully"
+      },
+      "actors": [
+        {
+          "id": "nam",
+          "pos": [
+            -0.68,
+            0,
+            0.85
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "inspect-hands"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "side",
+              "brows": "worried",
+              "mouth": "line",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "quan",
+          "pos": [
+            0.95,
+            0,
+            0.45
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "one-up",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true,
+          "prop": "pencil"
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 32,
+        "from": [
+          0.0,
+          1.9,
+          6.6
+        ],
+        "to": [
+          -0.05,
+          1.8,
+          5.5
+        ],
+        "lookFrom": [
+          0.0,
+          1.25,
+          0.65
+        ],
+        "lookTo": [
+          -0.05,
+          1.2,
+          0.7
+        ]
+      },
+      "t1": 50.801
+    },
+    {
+      "id": "s08_quan_mocks_nam",
+      "t0": 50.801,
+      "set": "schoolAndWorkshop",
+      "lighting": "canteen-spotlight",
+      "state": {
+        "mode": "nam_bully"
+      },
+      "actors": [
+        {
+          "id": "nam",
+          "pos": [
+            -0.78,
+            0,
+            0.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "side",
+              "brows": "worried",
+              "mouth": "grimace"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "quan",
+          "pos": [
+            0.78,
+            0,
+            0.65
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "laugh"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "smug",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true,
+          "prop": "pencil"
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.25,
+        "lensFrom": 30,
+        "lensTo": 34,
+        "from": [
+          0.0,
+          1.9,
+          6.8
+        ],
+        "to": [
+          0.0,
+          1.85,
+          5.8
+        ],
+        "lookFrom": [
+          0.0,
+          1.25,
+          0.7
+        ],
+        "lookTo": [
+          0.0,
+          1.25,
+          0.7
+        ]
+      },
+      "t1": 58.132
+    },
+    {
+      "id": "s09_grandpa_workshop",
+      "t0": 58.132,
+      "set": "schoolAndWorkshop",
+      "lighting": "vault-gold",
+      "transitionIn": "dissolve",
+      "dissolveFrames": 10,
+      "state": {
+        "mode": "grandpa_workshop"
+      },
+      "actors": [
+        {
+          "id": "nam",
+          "pos": [
+            -1.05,
+            0,
+            0.8
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "grandpa",
+          "pos": [
+            1.05,
+            0,
+            0.65
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true,
+          "prop": "wrench"
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 34,
+        "from": [
+          0.0,
+          2.0,
+          5.8
+        ],
+        "to": [
+          0.0,
+          1.85,
+          4.5
+        ],
+        "lookFrom": [
+          0.0,
+          1.35,
+          0.2
+        ],
+        "lookTo": [
+          0.0,
+          1.35,
+          0.1
+        ]
+      },
+      "t1": 66.002
+    },
+    {
+      "id": "s10_tiny_pillow_closeup",
+      "t0": 66.002,
+      "set": "schoolAndWorkshop",
+      "lighting": "vault-gold",
+      "state": {
+        "mode": "tiny_pillow_close"
+      },
+      "actors": [
+        {
+          "id": "nam",
+          "pos": [
+            -1.25,
+            0,
+            0.45
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "lean-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "grandpa",
+          "pos": [
+            1.25,
+            0,
+            0.35
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "point-left"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "flat",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 42,
+        "from": [
+          0.0,
+          2.1,
+          3.6
+        ],
+        "to": [
+          0.0,
+          1.75,
+          2.15
+        ],
+        "lookFrom": [
+          0.0,
+          1.3,
+          -0.25
+        ],
+        "lookTo": [
+          0.0,
+          1.32,
+          -0.28
+        ]
+      },
+      "t1": 75.176
+    },
+    {
+      "id": "s11_storm_clock_tower",
+      "t0": 75.176,
+      "set": "clockTowerStorm",
+      "lighting": "chamber-cold",
+      "transitionIn": "flashCut",
+      "flashColor": "#cde6ff",
+      "state": {
+        "mode": "tower_crisis"
+      },
+      "actors": [
+        {
+          "id": "grandpa",
+          "pos": [
+            0.0,
+            6.2,
+            -1.65
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "open-shout",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 28,
+        "from": [
+          0.0,
+          6.9,
+          4.8
+        ],
+        "to": [
+          1.0,
+          5.9,
+          9.8
+        ],
+        "lookFrom": [
+          0.0,
+          6.8,
+          -2.5
+        ],
+        "lookTo": [
+          0.0,
+          6.4,
+          -2.8
+        ],
+        "handheld": true,
+        "handheldAmp": 0.05
+      },
+      "t1": 83.092
+    },
+    {
+      "id": "s12_grandpa_clinging_20s",
+      "t0": 83.092,
+      "set": "clockTowerStorm",
+      "lighting": "chamber-alert",
+      "state": {
+        "mode": "beam_crack"
+      },
+      "actors": [
+        {
+          "id": "grandpa",
+          "pos": [
+            0.0,
+            6.18,
+            -1.55
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "grimace",
+              "extras": [
+                "sweat-drop",
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 36,
+        "from": [
+          -0.7,
+          7.0,
+          3.8
+        ],
+        "to": [
+          -0.35,
+          6.75,
+          2.5
+        ],
+        "lookFrom": [
+          0.0,
+          6.75,
+          -1.6
+        ],
+        "lookTo": [
+          0.0,
+          6.7,
+          -1.7
+        ],
+        "handheld": true,
+        "handheldAmp": 0.05
+      },
+      "t1": 92.176
+    },
+    {
+      "id": "s13_firetruck_blocked",
+      "t0": 92.176,
+      "set": "clockTowerStorm",
+      "lighting": "chamber-alert",
+      "transitionIn": "flashCut",
+      "flashColor": "#ff6b6b",
+      "state": {
+        "mode": "truck_blocked"
+      },
+      "actors": [
+        {
+          "id": "helper1",
+          "pos": [
+            0.35,
+            0,
+            2.25
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shout-with-fist-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "angry",
+              "mouth": "open-shout",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.15,
+        "lensFrom": 24,
+        "lensTo": 27,
+        "from": [
+          0.1,
+          2.9,
+          10.6
+        ],
+        "to": [
+          0.05,
+          2.65,
+          9.0
+        ],
+        "lookFrom": [
+          0.0,
+          1.9,
+          0.2
+        ],
+        "lookTo": [
+          0.0,
+          1.95,
+          0.1
+        ],
+        "handheld": true,
+        "handheldAmp": 0.04
+      },
+      "t1": 97.685
+    },
+    {
+      "id": "s14_mattress_panic",
+      "t0": 97.685,
+      "set": "clockTowerStorm",
+      "lighting": "chamber-cold",
+      "state": {
+        "mode": "mattress_panic"
+      },
+      "actors": [
+        {
+          "id": "helper1",
+          "pos": [
+            -1.1,
+            0,
+            1.35
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "o",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "helper2",
+          "pos": [
+            0.0,
+            0,
+            1.35
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "grimace",
+              "extras": [
+                "sweat-drop"
+              ]
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        },
+        {
+          "id": "quan",
+          "pos": [
+            1.15,
+            0,
+            1.75
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shout-with-fist-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "open-shout",
+              "extras": [
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 28,
+        "from": [
+          0.1,
+          2.15,
+          8.4
+        ],
+        "to": [
+          0.1,
+          2.0,
+          7.1
+        ],
+        "lookFrom": [
+          0.05,
+          1.35,
+          1.45
+        ],
+        "lookTo": [
+          0.05,
+          1.35,
+          1.55
+        ],
+        "handheld": true,
+        "handheldAmp": 0.04
+      },
+      "t1": 109.963
+    },
+    {
+      "id": "s15_beam_cracks_10s",
+      "t0": 109.963,
+      "set": "clockTowerStorm",
+      "lighting": "chamber-alert",
+      "state": {
+        "mode": "beam_crack"
+      },
+      "actors": [
+        {
+          "id": "grandpa",
+          "pos": [
+            0.0,
+            6.14,
+            -1.55
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "open-shout",
+              "extras": [
+                "stress-lines"
+              ]
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.1,
+        "lensFrom": 34,
+        "lensTo": 44,
+        "from": [
+          0.5,
+          6.9,
+          3.4
+        ],
+        "to": [
+          0.2,
+          6.7,
+          2.2
+        ],
+        "lookFrom": [
+          0.0,
+          6.7,
+          -1.6
+        ],
+        "lookTo": [
+          0.0,
+          6.7,
+          -1.6
+        ],
+        "handheld": true,
+        "handheldAmp": 0.06
+      },
+      "t1": 113.853
+    },
+    {
+      "id": "s16_rip_gloves_drop1",
+      "t0": 113.853,
+      "set": "clockTowerStorm",
+      "lighting": "chamber-macro",
+      "state": {
+        "mode": "rip_gloves"
+      },
+      "actors": [
+        {
+          "id": "nam",
+          "pos": [
+            0.0,
+            0,
+            3.0
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "pull-rip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "grimace"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 36,
+        "from": [
+          0.15,
+          1.85,
+          6.8
+        ],
+        "to": [
+          0.0,
+          1.65,
+          5.5
+        ],
+        "lookFrom": [
+          0.0,
+          1.15,
+          2.8
+        ],
+        "lookTo": [
+          0.0,
+          1.05,
+          2.8
+        ]
+      },
+      "t1": 127.952
+    },
+    {
+      "id": "s17_drop1_real_pillow",
+      "t0": 127.952,
+      "set": "clockTowerStorm",
+      "lighting": "vault-gold",
+      "transitionIn": "flashCut",
+      "flashColor": "#fff2b2",
+      "state": {
+        "mode": "drop1_pillow"
+      },
+      "actors": [
+        {
+          "id": "nam",
+          "pos": [
+            0.0,
+            0,
+            3.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "crouch-inspect"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "snapZoom",
+        "triggerAt": 0.1,
+        "lensFrom": 34,
+        "lensTo": 40,
+        "from": [
+          0.4,
+          1.9,
+          6.2
+        ],
+        "to": [
+          0.2,
+          1.6,
+          4.9
+        ],
+        "lookFrom": [
+          0.0,
+          0.9,
+          2.7
+        ],
+        "lookTo": [
+          0.0,
+          0.8,
+          2.6
+        ]
+      },
+      "t1": 132.579
+    },
+    {
+      "id": "s18_run_under_tower_drop2",
+      "t0": 132.579,
+      "set": "clockTowerStorm",
+      "lighting": "chamber-alert",
+      "state": {
+        "mode": "run_and_drop2"
+      },
+      "actors": [
+        {
+          "id": "nam",
+          "pos": [
+            0.0,
+            0,
+            2.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "run"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "squint",
+              "brows": "angry",
+              "mouth": "open-shout"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "grandpa",
+          "pos": [
+            0.0,
+            6.18,
+            -1.55
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "panic-brace"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "worried",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "trackWith",
+        "lens": 30,
+        "from": [
+          2.2,
+          2.4,
+          5.2
+        ],
+        "to": [
+          1.8,
+          2.2,
+          2.4
+        ],
+        "lookFrom": [
+          0.0,
+          1.4,
+          1.5
+        ],
+        "lookTo": [
+          0.0,
+          1.4,
+          -0.5
+        ],
+        "handheld": true,
+        "handheldAmp": 0.05
+      },
+      "t1": 140.972
+    },
+    {
+      "id": "s19_drop2_mega_pillow_boom",
+      "t0": 140.972,
+      "set": "clockTowerStorm",
+      "lighting": "cinema-sunset",
+      "transitionIn": "flashCut",
+      "flashColor": "#ffffff",
+      "state": {
+        "mode": "drop2_mega"
+      },
+      "actors": [
+        {
+          "id": "nam",
+          "pos": [
+            -1.45,
+            0,
+            2.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shout-with-fist-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "quan",
+          "pos": [
+            1.45,
+            0,
+            2.2
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 25,
+        "from": [
+          0.0,
+          2.4,
+          6.8
+        ],
+        "to": [
+          0.1,
+          3.5,
+          10.6
+        ],
+        "lookFrom": [
+          0.0,
+          1.4,
+          -0.4
+        ],
+        "lookTo": [
+          0.0,
+          1.75,
+          -0.6
+        ],
+        "handheld": true,
+        "handheldAmp": 0.06,
+        "shakeDecay": 0.75
+      },
+      "t1": 148.887
+    },
+    {
+      "id": "s20_grandpa_lands_softly",
+      "t0": 148.887,
+      "set": "clockTowerStorm",
+      "lighting": "vault-gold",
+      "state": {
+        "mode": "grandpa_saved"
+      },
+      "actors": [
+        {
+          "id": "grandpa",
+          "pos": [
+            0.0,
+            5.4,
+            -0.85
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "stand"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "nam",
+          "pos": [
+            -2.3,
+            0,
+            1.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shout-with-fist-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 28,
+        "from": [
+          0.0,
+          4.6,
+          7.0
+        ],
+        "to": [
+          0.0,
+          2.8,
+          7.6
+        ],
+        "lookFrom": [
+          0.0,
+          3.6,
+          -0.85
+        ],
+        "lookTo": [
+          0.0,
+          1.6,
+          -0.85
+        ],
+        "handheld": true,
+        "handheldAmp": 0.04
+      },
+      "t1": 157.095
+    },
+    {
+      "id": "s21_crowd_cheers_grandpa_hug",
+      "t0": 157.095,
+      "set": "clockTowerStorm",
+      "lighting": "cinema-sunset",
+      "transitionIn": "dissolve",
+      "dissolveFrames": 10,
+      "state": {
+        "mode": "crowd_cheer"
+      },
+      "actors": [
+        {
+          "id": "nam",
+          "pos": [
+            -0.65,
+            0,
+            1.6
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "grandpa",
+          "pos": [
+            0.65,
+            0,
+            1.55
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "laugh"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        },
+        {
+          "id": "quan",
+          "pos": [
+            2.15,
+            0,
+            1.85
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "look-up-awe"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "wide",
+              "brows": "raised",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        },
+        {
+          "id": "helper1",
+          "pos": [
+            -2.15,
+            0,
+            1.9
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "shout-with-fist-up"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        }
+      ],
+      "camera": {
+        "move": "pushIn",
+        "lens": 32,
+        "from": [
+          0.0,
+          2.2,
+          7.4
+        ],
+        "to": [
+          0.0,
+          2.0,
+          5.8
+        ],
+        "lookFrom": [
+          0.0,
+          1.45,
+          1.2
+        ],
+        "lookTo": [
+          0.0,
+          1.45,
+          1.2
+        ]
+      },
+      "t1": 166.877
+    },
+    {
+      "id": "s22_finale_mayor_public_bed",
+      "t0": 166.877,
+      "set": "townSquare",
+      "lighting": "cinema-sunset",
+      "transitionIn": "dissolve",
+      "dissolveFrames": 12,
+      "state": {
+        "mode": "finale_bed"
+      },
+      "actors": [
+        {
+          "id": "mayor",
+          "pos": [
+            0.0,
+            1.4,
+            -0.35
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "sit"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "sleep",
+              "brows": "flat",
+              "mouth": "o"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "nam",
+          "pos": [
+            -1.5,
+            0,
+            2.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "laugh"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "grin-teeth"
+            }
+          ],
+          "scale": 1.0
+        },
+        {
+          "id": "grandpa",
+          "pos": [
+            1.5,
+            0,
+            2.1
+          ],
+          "poses": [
+            {
+              "at": 0,
+              "pose": "hand-on-hip"
+            }
+          ],
+          "faces": [
+            {
+              "at": 0,
+              "eyes": "happy",
+              "brows": "raised",
+              "mouth": "smirk"
+            }
+          ],
+          "scale": 1.0,
+          "flipX": true
+        }
+      ],
+      "camera": {
+        "move": "revealPullback",
+        "lens": 28,
+        "from": [
+          0.0,
+          2.3,
+          6.4
+        ],
+        "to": [
+          0.0,
+          3.2,
+          9.6
+        ],
+        "lookFrom": [
+          0.0,
+          2.0,
+          -0.4
+        ],
+        "lookTo": [
+          0.0,
+          2.3,
+          -0.6
+        ]
+      },
+      "t1": 177.981
+    }
+  ],
+  "captions": [
+    {
+      "w": "Ở thị trấn",
+      "t0": 0.094,
+      "t1": 0.755
+    },
+    {
+      "w": "này bất cứ",
+      "t0": 0.635,
+      "t1": 1.484
+    },
+    {
+      "w": "món đồ nào",
+      "t0": 1.364,
+      "t1": 2.048
+    },
+    {
+      "w": "rơi khỏi tay",
+      "t0": 1.928,
+      "t1": 2.579
+    },
+    {
+      "w": "chạm đất sẽ",
+      "t0": 2.459,
+      "t1": 3.109
+    },
+    {
+      "w": "lập tức phóng",
+      "t0": 2.989,
+      "t1": 3.694
+    },
+    {
+      "w": "to gấp mười",
+      "t0": 3.574,
+      "t1": 4.269
+    },
+    {
+      "w": "lần",
+      "t0": 4.149,
+      "t1": 4.5
+    },
+    {
+      "w": "Rơi thêm lần",
+      "t0": 5.119,
+      "t1": 5.857
+    },
+    {
+      "w": "nữa nó lại",
+      "t0": 5.737,
+      "t1": 6.664
+    },
+    {
+      "w": "to gấp mười",
+      "t0": 6.544,
+      "t1": 7.161
+    },
+    {
+      "w": "lần nữa và",
+      "t0": 7.041,
+      "t1": 8.001
+    },
+    {
+      "w": "vĩnh viễn không",
+      "t0": 7.881,
+      "t1": 8.608
+    },
+    {
+      "w": "thu nhỏ lại",
+      "t0": 8.488,
+      "t1": 9.149
+    },
+    {
+      "w": "được",
+      "t0": 9.029,
+      "t1": 9.359
+    },
+    {
+      "w": "Hôm khai xuân",
+      "t0": 10.078,
+      "t1": 10.906
+    },
+    {
+      "w": "ông Thị Trưởng",
+      "t0": 10.906,
+      "t1": 11.634
+    },
+    {
+      "w": "muốn khoe giàu",
+      "t0": 11.514,
+      "t1": 12.197
+    },
+    {
+      "w": "nên cố tình",
+      "t0": 12.077,
+      "t1": 12.772
+    },
+    {
+      "w": "thả tờ năm",
+      "t0": 12.652,
+      "t1": 13.368
+    },
+    {
+      "w": "trăm nghìn giữa",
+      "t0": 13.248,
+      "t1": 13.944
+    },
+    {
+      "w": "quảng trường",
+      "t0": 13.824,
+      "t1": 14.429
+    },
+    {
+      "w": "Nó phình thành",
+      "t0": 15.047,
+      "t1": 15.94
+    },
+    {
+      "w": "tấm biển tiền",
+      "t0": 15.82,
+      "t1": 16.515
+    },
+    {
+      "w": "rộng bằng sân",
+      "t0": 16.395,
+      "t1": 17.1
+    },
+    {
+      "w": "bóng bay lên",
+      "t0": 16.98,
+      "t1": 17.962
+    },
+    {
+      "w": "trùm kín Tòa",
+      "t0": 17.842,
+      "t1": 18.548
+    },
+    {
+      "w": "Thị Chính khiến",
+      "t0": 18.428,
+      "t1": 19.2
+    },
+    {
+      "w": "chẳng ngân hàng",
+      "t0": 19.08,
+      "t1": 19.73
+    },
+    {
+      "w": "nào chịu nhận",
+      "t0": 19.61,
+      "t1": 20.394
+    },
+    {
+      "w": "Sáng Chủ nhật",
+      "t0": 21.119,
+      "t1": 21.981
+    },
+    {
+      "w": "bố tôi rán",
+      "t0": 21.981,
+      "t1": 22.73
+    },
+    {
+      "w": "trứng mà làm",
+      "t0": 22.61,
+      "t1": 23.327
+    },
+    {
+      "w": "rơi đúng một",
+      "t0": 23.207,
+      "t1": 23.791
+    },
+    {
+      "w": "hạt tiêu",
+      "t0": 23.671,
+      "t1": 24.255,
+      "emphasis": true
+    },
+    {
+      "w": "Nó phình to",
+      "t0": 24.873,
+      "t1": 25.624
+    },
+    {
+      "w": "bằng quả bóng",
+      "t0": 25.624,
+      "t1": 26.285
+    },
+    {
+      "w": "bowling lăn vỡ",
+      "t0": 26.165,
+      "t1": 27.324
+    },
+    {
+      "w": "toang tủ lạnh",
+      "t0": 27.204,
+      "t1": 27.887,
+      "emphasis": true
+    },
+    {
+      "w": "khiến cả nhà",
+      "t0": 27.767,
+      "t1": 28.44
+    },
+    {
+      "w": "vừa ăn sáng",
+      "t0": 28.32,
+      "t1": 29.047
+    },
+    {
+      "w": "vừa chảy nước",
+      "t0": 28.927,
+      "t1": 29.545
+    },
+    {
+      "w": "mắt",
+      "t0": 29.425,
+      "t1": 29.733
+    },
+    {
+      "w": "Còn ở trường",
+      "t0": 30.451,
+      "t1": 31.134
+    },
+    {
+      "w": "tôi luật gắt",
+      "t0": 31.014,
+      "t1": 32.007
+    },
+    {
+      "w": "nhất là cấm",
+      "t0": 31.887,
+      "t1": 32.714
+    },
+    {
+      "w": "gọt bút bằng",
+      "t0": 32.594,
+      "t1": 33.277
+    },
+    {
+      "w": "tay ướt",
+      "t0": 33.157,
+      "t1": 33.72
+    },
+    {
+      "w": "Hôm trước thằng",
+      "t0": 34.337,
+      "t1": 35.131
+    },
+    {
+      "w": "Tùng đánh rơi",
+      "t0": 35.011,
+      "t1": 35.672
+    },
+    {
+      "w": "mẩu cục tẩy",
+      "t0": 35.552,
+      "t1": 36.336,
+      "emphasis": true
+    },
+    {
+      "w": "bằng móng tay",
+      "t0": 36.216,
+      "t1": 36.965
+    },
+    {
+      "w": "Giờ cả trường",
+      "t0": 37.585,
+      "t1": 38.379
+    },
+    {
+      "w": "phải đục đường",
+      "t0": 38.259,
+      "t1": 38.865
+    },
+    {
+      "w": "hầm xuyên qua",
+      "t0": 38.745,
+      "t1": 39.451
+    },
+    {
+      "w": "cục tẩy để",
+      "t0": 39.331,
+      "t1": 40.015,
+      "emphasis": true
+    },
+    {
+      "w": "đi học",
+      "t0": 39.895,
+      "t1": 40.357
+    },
+    {
+      "w": "Còn tôi á",
+      "t0": 41.087,
+      "t1": 41.947
+    },
+    {
+      "w": "Tôi là Nam",
+      "t0": 42.564,
+      "t1": 43.415
+    },
+    {
+      "w": "đứa hậu đậu",
+      "t0": 43.415,
+      "t1": 44.143
+    },
+    {
+      "w": "nhất thị trấn",
+      "t0": 44.023,
+      "t1": 44.861
+    },
+    {
+      "w": "Cứ cầm đồ",
+      "t0": 45.482,
+      "t1": 46.253
+    },
+    {
+      "w": "là tay tôi",
+      "t0": 46.133,
+      "t1": 46.684
+    },
+    {
+      "w": "lại run nên",
+      "t0": 46.564,
+      "t1": 47.557
+    },
+    {
+      "w": "đi đâu tôi",
+      "t0": 47.437,
+      "t1": 47.977
+    },
+    {
+      "w": "cũng phải đeo",
+      "t0": 47.857,
+      "t1": 48.463
+    },
+    {
+      "w": "đôi găng cao",
+      "t0": 48.343,
+      "t1": 49.026
+    },
+    {
+      "w": "su dính keo",
+      "t0": 48.906,
+      "t1": 49.579
+    },
+    {
+      "w": "kềnh càng",
+      "t0": 49.459,
+      "t1": 50.076
+    },
+    {
+      "w": "Thằng Quân nhà",
+      "t0": 50.801,
+      "t1": 51.474
+    },
+    {
+      "w": "giàu hay xoay",
+      "t0": 51.354,
+      "t1": 51.982
+    },
+    {
+      "w": "bút bằng hai",
+      "t0": 51.862,
+      "t1": 52.545
+    },
+    {
+      "w": "ngón tay rồi",
+      "t0": 52.425,
+      "t1": 53.065
+    },
+    {
+      "w": "cười khẩy Nam",
+      "t0": 52.945,
+      "t1": 54.07
+    },
+    {
+      "w": "Tay Keo",
+      "t0": 53.95,
+      "t1": 54.534
+    },
+    {
+      "w": "Cả đời cậu",
+      "t0": 55.151,
+      "t1": 55.857
+    },
+    {
+      "w": "chỉ dám ôm",
+      "t0": 55.737,
+      "t1": 56.387
+    },
+    {
+      "w": "mấy thứ vụn",
+      "t0": 56.267,
+      "t1": 56.951
+    },
+    {
+      "w": "vặt thôi",
+      "t0": 56.831,
+      "t1": 57.415
+    },
+    {
+      "w": "Chỉ có ông",
+      "t0": 58.132,
+      "t1": 58.727
+    },
+    {
+      "w": "nội tôi không",
+      "t0": 58.607,
+      "t1": 59.345
+    },
+    {
+      "w": "bao giờ chê",
+      "t0": 59.225,
+      "t1": 59.986
+    },
+    {
+      "w": "Ông làm thợ",
+      "t0": 60.604,
+      "t1": 61.331
+    },
+    {
+      "w": "sửa mái tối",
+      "t0": 61.211,
+      "t1": 62.127
+    },
+    {
+      "w": "nào về cũng",
+      "t0": 62.007,
+      "t1": 62.647
+    },
+    {
+      "w": "làm cho tôi",
+      "t0": 62.527,
+      "t1": 63.155
+    },
+    {
+      "w": "vài món đồ",
+      "t0": 63.035,
+      "t1": 63.618
+    },
+    {
+      "w": "tí hon đựng",
+      "t0": 63.498,
+      "t1": 64.27
+    },
+    {
+      "w": "trong chiếc hộp",
+      "t0": 64.15,
+      "t1": 64.79
+    },
+    {
+      "w": "thiếc cũ",
+      "t0": 64.67,
+      "t1": 65.276
+    },
+    {
+      "w": "Trong hộp có",
+      "t0": 66.002,
+      "t1": 66.675
+    },
+    {
+      "w": "chiếc gối bông",
+      "t0": 66.555,
+      "t1": 67.304,
+      "emphasis": true
+    },
+    {
+      "w": "trắng ông tự",
+      "t0": 67.184,
+      "t1": 67.879
+    },
+    {
+      "w": "khâu dài đúng",
+      "t0": 67.759,
+      "t1": 68.84
+    },
+    {
+      "w": "một đốt ngón",
+      "t0": 68.72,
+      "t1": 69.393
+    },
+    {
+      "w": "tay",
+      "t0": 69.273,
+      "t1": 69.647
+    },
+    {
+      "w": "Ông cười bảo",
+      "t0": 70.264,
+      "t1": 71.137
+    },
+    {
+      "w": "Đồ nhỏ cỡ",
+      "t0": 71.137,
+      "t1": 71.864
+    },
+    {
+      "w": "này cháu có",
+      "t0": 71.744,
+      "t1": 72.583
+    },
+    {
+      "w": "làm rơi cũng",
+      "t0": 72.463,
+      "t1": 73.146
+    },
+    {
+      "w": "chẳng phá hỏng",
+      "t0": 73.026,
+      "t1": 73.71
+    },
+    {
+      "w": "nổi nhà ai",
+      "t0": 73.59,
+      "t1": 74.229
+    },
+    {
+      "w": "đâu",
+      "t0": 74.109,
+      "t1": 74.45
+    },
+    {
+      "w": "Chiều thứ Bảy",
+      "t0": 75.176,
+      "t1": 76.094
+    },
+    {
+      "w": "cơn dông bất",
+      "t0": 76.094,
+      "t1": 76.855
+    },
+    {
+      "w": "ngờ ập xuống",
+      "t0": 76.735,
+      "t1": 77.484
+    },
+    {
+      "w": "quảng trường",
+      "t0": 77.364,
+      "t1": 77.982
+    },
+    {
+      "w": "Ông nội tôi",
+      "t0": 78.599,
+      "t1": 79.316,
+      "emphasis": true
+    },
+    {
+      "w": "đang gia cố",
+      "t0": 79.196,
+      "t1": 79.682
+    },
+    {
+      "w": "mái tháp đồng",
+      "t0": 79.682,
+      "t1": 80.354
+    },
+    {
+      "w": "hồ bốn tầng",
+      "t0": 80.234,
+      "t1": 80.984
+    },
+    {
+      "w": "thì gió giật",
+      "t0": 80.864,
+      "t1": 81.384
+    },
+    {
+      "w": "đứt dây giàn",
+      "t0": 81.384,
+      "t1": 82.056
+    },
+    {
+      "w": "giáo",
+      "t0": 81.936,
+      "t1": 82.376
+    },
+    {
+      "w": "Khung gỗ sập",
+      "t0": 83.092,
+      "t1": 83.875
+    },
+    {
+      "w": "xuống trong chớp",
+      "t0": 83.755,
+      "t1": 84.482
+    },
+    {
+      "w": "mắt ông chỉ",
+      "t0": 84.362,
+      "t1": 85.201
+    },
+    {
+      "w": "kịp bám một",
+      "t0": 85.081,
+      "t1": 85.741
+    },
+    {
+      "w": "tay vào thanh",
+      "t0": 85.621,
+      "t1": 86.261
+    },
+    {
+      "w": "xà mục bên",
+      "t0": 86.141,
+      "t1": 86.781
+    },
+    {
+      "w": "mép mái",
+      "t0": 86.661,
+      "t1": 87.278
+    },
+    {
+      "w": "Thanh gỗ kêu",
+      "t0": 87.895,
+      "t1": 88.756
+    },
+    {
+      "w": "răng rắc chói",
+      "t0": 88.636,
+      "t1": 89.33
+    },
+    {
+      "w": "tai",
+      "t0": 89.21,
+      "t1": 89.618
+    },
+    {
+      "w": "Chỉ còn hai",
+      "t0": 90.238,
+      "t1": 91.02
+    },
+    {
+      "w": "mươi giây",
+      "t0": 90.9,
+      "t1": 91.451
+    },
+    {
+      "w": "Xe thang cứu",
+      "t0": 92.176,
+      "t1": 92.948
+    },
+    {
+      "w": "hỏa hú còi",
+      "t0": 92.828,
+      "t1": 93.545
+    },
+    {
+      "w": "lao tới nhưng",
+      "t0": 93.425,
+      "t1": 94.331
+    },
+    {
+      "w": "lại kẹt cứng",
+      "t0": 94.331,
+      "t1": 94.982,
+      "emphasis": true
+    },
+    {
+      "w": "ngay sau cục",
+      "t0": 94.862,
+      "t1": 95.478
+    },
+    {
+      "w": "tẩy khổng lồ",
+      "t0": 95.358,
+      "t1": 96.075
+    },
+    {
+      "w": "ở ngã tư",
+      "t0": 95.955,
+      "t1": 96.583
+    },
+    {
+      "w": "trường học",
+      "t0": 96.463,
+      "t1": 96.97
+    },
+    {
+      "w": "Hai thanh niên",
+      "t0": 97.685,
+      "t1": 98.391
+    },
+    {
+      "w": "vác tấm nệm",
+      "t0": 98.271,
+      "t1": 98.965
+    },
+    {
+      "w": "lớn chạy lại",
+      "t0": 98.845,
+      "t1": 99.551
+    },
+    {
+      "w": "chân tháp nhưng",
+      "t0": 99.431,
+      "t1": 100.457
+    },
+    {
+      "w": "vừa định thả",
+      "t0": 100.337,
+      "t1": 100.932
+    },
+    {
+      "w": "xuống thì khựng",
+      "t0": 100.812,
+      "t1": 101.518
+    },
+    {
+      "w": "phắt lại",
+      "t0": 101.398,
+      "t1": 101.982
+    },
+    {
+      "w": "Thằng Quân tái",
+      "t0": 102.6,
+      "t1": 103.338
+    },
+    {
+      "w": "mét hét lên",
+      "t0": 103.218,
+      "t1": 104.069
+    },
+    {
+      "w": "Đừng thả",
+      "t0": 104.069,
+      "t1": 104.808,
+      "emphasis": true
+    },
+    {
+      "w": "Nệm này chạm",
+      "t0": 105.428,
+      "t1": 106.321
+    },
+    {
+      "w": "đất sẽ to",
+      "t0": 106.201,
+      "t1": 106.785
+    },
+    {
+      "w": "bằng tòa chung",
+      "t0": 106.665,
+      "t1": 107.371
+    },
+    {
+      "w": "cư đập sập",
+      "t0": 107.251,
+      "t1": 108.255
+    },
+    {
+      "w": "luôn tháp đồng",
+      "t0": 108.135,
+      "t1": 108.807
+    },
+    {
+      "w": "hồ đấy",
+      "t0": 108.687,
+      "t1": 109.238
+    },
+    {
+      "w": "Thanh xà nứt",
+      "t0": 109.963,
+      "t1": 110.768
+    },
+    {
+      "w": "toác làm đôi",
+      "t0": 110.648,
+      "t1": 111.487
+    },
+    {
+      "w": "Chỉ còn mười",
+      "t0": 112.104,
+      "t1": 112.842
+    },
+    {
+      "w": "giây",
+      "t0": 112.722,
+      "t1": 113.141
+    },
+    {
+      "w": "Tôi sờ vội",
+      "t0": 113.853,
+      "t1": 114.637
+    },
+    {
+      "w": "vào túi áo",
+      "t0": 114.517,
+      "t1": 115.334
+    },
+    {
+      "w": "chạm trúng chiếc",
+      "t0": 115.334,
+      "t1": 116.117
+    },
+    {
+      "w": "hộp thiếc của",
+      "t0": 115.997,
+      "t1": 116.594,
+      "emphasis": true
+    },
+    {
+      "w": "ông nội",
+      "t0": 116.594,
+      "t1": 117.155,
+      "emphasis": true
+    },
+    {
+      "w": "Tôi rút chiếc",
+      "t0": 117.774,
+      "t1": 118.512
+    },
+    {
+      "w": "gối bông bé",
+      "t0": 118.392,
+      "t1": 119.153,
+      "emphasis": true
+    },
+    {
+      "w": "bằng đốt ngón",
+      "t0": 119.033,
+      "t1": 119.727
+    },
+    {
+      "w": "tay ra rồi",
+      "t0": 119.607,
+      "t1": 120.555
+    },
+    {
+      "w": "giật phăng đôi",
+      "t0": 120.435,
+      "t1": 121.064,
+      "emphasis": true
+    },
+    {
+      "w": "găng tay dính",
+      "t0": 120.944,
+      "t1": 121.606
+    },
+    {
+      "w": "keo",
+      "t0": 121.486,
+      "t1": 121.871
+    },
+    {
+      "w": "Lần đầu tiên",
+      "t0": 122.601,
+      "t1": 123.362
+    },
+    {
+      "w": "trong đời tôi",
+      "t0": 123.242,
+      "t1": 124.179
+    },
+    {
+      "w": "không cố giữ",
+      "t0": 124.059,
+      "t1": 124.809
+    },
+    {
+      "w": "chặt nữa",
+      "t0": 124.689,
+      "t1": 125.361
+    },
+    {
+      "w": "Tôi cố tình",
+      "t0": 125.979,
+      "t1": 126.795
+    },
+    {
+      "w": "thả tay",
+      "t0": 126.675,
+      "t1": 127.225,
+      "emphasis": true
+    },
+    {
+      "w": "Chiếc gối tí",
+      "t0": 127.952,
+      "t1": 128.691
+    },
+    {
+      "w": "hon chạm gạch",
+      "t0": 128.571,
+      "t1": 129.31
+    },
+    {
+      "w": "liền phình to",
+      "t0": 129.19,
+      "t1": 129.862
+    },
+    {
+      "w": "gấp mười lần",
+      "t0": 129.742,
+      "t1": 130.493,
+      "emphasis": true
+    },
+    {
+      "w": "thành một chiếc",
+      "t0": 130.493,
+      "t1": 131.111
+    },
+    {
+      "w": "gối thật mềm",
+      "t0": 130.991,
+      "t1": 131.641
+    },
+    {
+      "w": "nhẹ",
+      "t0": 131.521,
+      "t1": 131.962
+    },
+    {
+      "w": "Tôi ôm chặt",
+      "t0": 132.579,
+      "t1": 133.395
+    },
+    {
+      "w": "lấy nó cắm",
+      "t0": 133.275,
+      "t1": 134.191
+    },
+    {
+      "w": "đầu chạy thẳng",
+      "t0": 134.071,
+      "t1": 134.743
+    },
+    {
+      "w": "vào khoảng sân",
+      "t0": 134.623,
+      "t1": 135.295
+    },
+    {
+      "w": "dưới chân tháp",
+      "t0": 135.175,
+      "t1": 135.936
+    },
+    {
+      "w": "Tôi giơ chiếc",
+      "t0": 136.655,
+      "t1": 137.404
+    },
+    {
+      "w": "gối lên ngang",
+      "t0": 137.284,
+      "t1": 137.913
+    },
+    {
+      "w": "ngực hít sâu",
+      "t0": 137.793,
+      "t1": 138.697
+    },
+    {
+      "w": "một hơi rồi",
+      "t0": 138.577,
+      "t1": 139.26
+    },
+    {
+      "w": "thả rơi lần",
+      "t0": 139.14,
+      "t1": 139.813
+    },
+    {
+      "w": "thứ hai",
+      "t0": 139.693,
+      "t1": 140.244
+    },
+    {
+      "w": "Rầm",
+      "t0": 140.972,
+      "t1": 141.457
+    },
+    {
+      "w": "Chiếc gối bùng",
+      "t0": 142.074,
+      "t1": 142.791
+    },
+    {
+      "w": "lên gấp mười",
+      "t0": 142.671,
+      "t1": 143.277
+    },
+    {
+      "w": "lần nữa hóa",
+      "t0": 143.157,
+      "t1": 143.986
+    },
+    {
+      "w": "thành tấm nệm",
+      "t0": 143.986,
+      "t1": 144.702
+    },
+    {
+      "w": "bông rộng ba",
+      "t0": 144.582,
+      "t1": 145.244
+    },
+    {
+      "w": "mét êm như",
+      "t0": 145.124,
+      "t1": 145.995
+    },
+    {
+      "w": "mây và vừa",
+      "t0": 145.875,
+      "t1": 146.459
+    },
+    {
+      "w": "khít lòng sân",
+      "t0": 146.339,
+      "t1": 147.056
+    },
+    {
+      "w": "không hề chạm",
+      "t0": 146.936,
+      "t1": 147.619
+    },
+    {
+      "w": "vào thân tháp",
+      "t0": 147.499,
+      "t1": 148.16
+    },
+    {
+      "w": "Đúng giây cuối",
+      "t0": 148.887,
+      "t1": 149.648
+    },
+    {
+      "w": "cùng thanh xà",
+      "t0": 149.528,
+      "t1": 150.598
+    },
+    {
+      "w": "gãy phựt",
+      "t0": 150.478,
+      "t1": 151.018
+    },
+    {
+      "w": "Ông nội rơi",
+      "t0": 151.636,
+      "t1": 152.297,
+      "emphasis": true
+    },
+    {
+      "w": "thẳng vào giữa",
+      "t0": 152.177,
+      "t1": 152.806
+    },
+    {
+      "w": "lòng gối trắng",
+      "t0": 152.686,
+      "t1": 153.548
+    },
+    {
+      "w": "lún êm xuống",
+      "t0": 153.548,
+      "t1": 154.353
+    },
+    {
+      "w": "rồi nảy nhẹ",
+      "t0": 154.233,
+      "t1": 154.861
+    },
+    {
+      "w": "hai cái bình",
+      "t0": 154.741,
+      "t1": 155.778
+    },
+    {
+      "w": "an vô sự",
+      "t0": 155.658,
+      "t1": 156.386
+    },
+    {
+      "w": "Cả quảng trường",
+      "t0": 157.095,
+      "t1": 157.889
+    },
+    {
+      "w": "vỡ òa tiếng",
+      "t0": 157.769,
+      "t1": 158.464
+    },
+    {
+      "w": "vỗ tay",
+      "t0": 158.344,
+      "t1": 158.905
+    },
+    {
+      "w": "Thằng Quân trố",
+      "t0": 159.524,
+      "t1": 160.195
+    },
+    {
+      "w": "mắt nhìn đôi",
+      "t0": 160.075,
+      "t1": 160.726
+    },
+    {
+      "w": "tay trần của",
+      "t0": 160.606,
+      "t1": 161.212
+    },
+    {
+      "w": "tôi còn ông",
+      "t0": 161.092,
+      "t1": 162.03
+    },
+    {
+      "w": "nội chui khỏi",
+      "t0": 161.91,
+      "t1": 162.549
+    },
+    {
+      "w": "đống bông cười",
+      "t0": 162.429,
+      "t1": 163.102
+    },
+    {
+      "w": "khà khà Thấy",
+      "t0": 162.982,
+      "t1": 163.93
+    },
+    {
+      "w": "chưa hậu đậu",
+      "t0": 163.81,
+      "t1": 164.814
+    },
+    {
+      "w": "đúng lúc cũng",
+      "t0": 164.694,
+      "t1": 165.334
+    },
+    {
+      "w": "cứu được mạng",
+      "t0": 165.214,
+      "t1": 165.886
+    },
+    {
+      "w": "người",
+      "t0": 165.766,
+      "t1": 166.151
+    },
+    {
+      "w": "Chỉ có một",
+      "t0": 166.877,
+      "t1": 167.505
+    },
+    {
+      "w": "rắc rối nhỏ",
+      "t0": 167.385,
+      "t1": 168.124
+    },
+    {
+      "w": "thôi",
+      "t0": 168.004,
+      "t1": 168.433
+    },
+    {
+      "w": "Vì chiếc gối",
+      "t0": 169.05,
+      "t1": 169.79
+    },
+    {
+      "w": "vĩnh viễn không",
+      "t0": 169.67,
+      "t1": 170.397
+    },
+    {
+      "w": "thu nhỏ lại",
+      "t0": 170.277,
+      "t1": 170.894
+    },
+    {
+      "w": "được thị trấn",
+      "t0": 170.774,
+      "t1": 171.646
+    },
+    {
+      "w": "tôi có thêm",
+      "t0": 171.526,
+      "t1": 172.098
+    },
+    {
+      "w": "chiếc giường công",
+      "t0": 171.978,
+      "t1": 172.728
+    },
+    {
+      "w": "cộng lớn nhất",
+      "t0": 172.608,
+      "t1": 173.303
+    },
+    {
+      "w": "thế giới",
+      "t0": 173.183,
+      "t1": 173.778
+    },
+    {
+      "w": "Và ông Thị",
+      "t0": 174.398,
+      "t1": 175.093
+    },
+    {
+      "w": "Trưởng thì tuần",
+      "t0": 174.973,
+      "t1": 175.701
+    },
+    {
+      "w": "nào cũng trốn",
+      "t0": 175.581,
+      "t1": 176.286
+    },
+    {
+      "w": "họp ra đó",
+      "t0": 176.166,
+      "t1": 176.817
+    },
+    {
+      "w": "ngủ trưa",
+      "t0": 176.697,
+      "t1": 177.377,
+      "emphasis": true
+    }
+  ],
+  "quizzes": [],
+  "stamps": [
+    {
+      "text": "RƠI = TO ×10!",
+      "t0": 1.0,
+      "t1": 2.6,
+      "cx": 540,
+      "cy": 370,
+      "rotDeg": -6
+    },
+    {
+      "text": "500K = SÂN BÓNG!",
+      "t0": 15.247,
+      "t1": 16.847,
+      "cx": 540,
+      "cy": 370,
+      "rotDeg": 6
+    },
+    {
+      "text": "NAM TAY KEO",
+      "t0": 51.201,
+      "t1": 52.801,
+      "cx": 540,
+      "cy": 380,
+      "rotDeg": -5
+    },
+    {
+      "text": "CÒN 20 GIÂY!",
+      "t0": 90.635,
+      "t1": 92.235,
+      "cx": 540,
+      "cy": 360,
+      "rotDeg": -8
+    },
+    {
+      "text": "CÒN 10 GIÂY!",
+      "t0": 110.463,
+      "t1": 111.963,
+      "cx": 540,
+      "cy": 360,
+      "rotDeg": 8
+    },
+    {
+      "text": "GỐI ×100 = NỆM 3M!",
+      "t0": 141.222,
+      "t1": 142.872,
+      "cx": 540,
+      "cy": 360,
+      "rotDeg": -5
+    }
+  ],
+  "endIris": {
+    "start": 177.131,
+    "end": 177.981,
+    "cx": 540,
+    "cy": 880
+  },
+  "qaTimes": [
+    2.2,
+    18.08,
+    25.79,
+    35.77,
+    54.47,
+    70.59,
+    87.63,
+    94.93,
+    103.82,
+    120.9,
+    144.93,
+    175.78
+  ]
+}
