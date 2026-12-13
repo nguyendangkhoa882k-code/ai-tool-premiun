@@ -1,8 +1,0 @@
-file 'C:/CongViec/video-tool-premium/episodes/lang-day-chen/audio/_cache/p1_c0_4e66aa8222.wav'
-file 'C:/CongViec/video-tool-premium/episodes/lang-day-chen/audio/_cache/p1_c1_0aa373e1f9.wav'
-file 'C:/CongViec/video-tool-premium/episodes/lang-day-chen/audio/_cache/p1_c2_e023305548.wav'
-file 'C:/CongViec/video-tool-premium/episodes/lang-day-chen/audio/_cache/p1_c3_5810cc9804.wav'
-file 'C:/CongViec/video-tool-premium/episodes/lang-day-chen/audio/_cache/p1_c4_ebd25174c6.wav'
-file 'C:/CongViec/video-tool-premium/episodes/lang-day-chen/audio/_cache/p1_c5_510a67ab0e.wav'
-file 'C:/CongViec/video-tool-premium/episodes/lang-day-chen/audio/_cache/p1_c6_2544ba0f2f.wav'
-file 'C:/CongViec/video-tool-premium/episodes/lang-day-chen/audio/_cache/p1_c7_efed5a20a3.wav'

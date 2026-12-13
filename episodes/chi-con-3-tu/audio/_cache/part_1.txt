@@ -1,7 +1,0 @@
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/p1_c0_a875f80c06.wav'
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/p1_c1_4fdd7dd542.wav'
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/p1_c2_7a34fbe4e3.wav'
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/p1_c3_1c8903b366.wav'
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/p1_c4_6077236235.wav'
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/p1_c5_639dc966d2.wav'
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/p1_c6_fcee48fec9.wav'

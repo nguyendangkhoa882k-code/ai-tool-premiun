@@ -1,5 +1,0 @@
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/part_0_tempo.wav'
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/silence_5.0.wav'
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/part_1_tempo.wav'
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/silence_5.0.wav'
-file 'C:/CongViec/video-tool-premium/episodes/chi-con-3-tu/audio/_cache/part_2_tempo.wav'

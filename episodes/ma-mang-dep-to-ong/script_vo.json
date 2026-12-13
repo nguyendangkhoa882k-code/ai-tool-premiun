@@ -1,0 +1,14 @@
+{
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+6%",
+  "pause_sec": 0.0,
+  "max_duration": 178.0,
+  "_note": "DEMO (Hồi 1 + gag quả trứng). Bản đầy đủ sẽ nối thêm chunk phía sau, giữ nguyên 3 chunk đầu để tái dùng cache.",
+  "parts": [
+    [
+      "Ở làng tôi, ma không bao giờ hiện hình. Nó chỉ để lại lời nhắn.",
+      "Mà suốt ba tháng nay, lời nhắn nào cũng chỉ có bốn chữ: bán đất mà đi.",
+      "Sáng thứ Hai, gà nhà bà Năm đẻ ra một quả trứng có chữ đi đi. Bà Năm sợ quá, đem luộc ăn luôn cho phi tang."
+    ]
+  ]
+}
